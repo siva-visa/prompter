@@ -1,0 +1,388 @@
+<!doctype html>
+<html lang="ru">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover,user-scalable=no">
+<title>Суфлёр</title>
+<meta name="apple-mobile-web-app-capable" content="yes">
+<meta name="mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-status-bar-style" content="black-translucent">
+<meta name="apple-mobile-web-app-title" content="Суфлёр">
+<meta name="theme-color" content="#0d0f14">
+<link rel="apple-touch-icon" href="icon.png">
+<link rel="manifest" href="manifest.json">
+<style>
+/* Тёмный экран, текст у верхнего края рядом с фронтальной камерой */
+:root{
+  --bg:#0d0f14; --panel:#171a22; --line:#2a2f3b; --fg:#f4f1ea; --dim:#8d93a3;
+  --accent:#ffd23f; --rec:#ff3b30; --ok:#34c759;
+  --font:-apple-system,BlinkMacSystemFont,"SF Pro Text","Helvetica Neue",Arial,sans-serif;
+  color-scheme:dark;
+}
+*{box-sizing:border-box;-webkit-tap-highlight-color:transparent}
+html,body{height:100%;margin:0;background:var(--bg);color:var(--fg);font-family:var(--font);overscroll-behavior:none}
+button{font:inherit;color:inherit;background:var(--panel);border:1px solid var(--line);border-radius:12px;padding:10px 14px;cursor:pointer}
+button:active{transform:scale(.97)}
+button:focus-visible,textarea:focus-visible,input:focus-visible{outline:2px solid var(--accent);outline-offset:2px}
+[hidden]{display:none!important}
+
+/* ---------- Библиотека ---------- */
+#lib{min-height:100%;padding:calc(env(safe-area-inset-top) + 18px) max(16px,env(safe-area-inset-right)) calc(env(safe-area-inset-bottom) + 24px) max(16px,env(safe-area-inset-left));max-width:720px;margin:0 auto;display:flex;flex-direction:column;gap:16px}
+.top{display:flex;align-items:center;justify-content:space-between;gap:12px}
+h1{font-size:28px;margin:0;letter-spacing:-.02em}
+.row{display:flex;gap:8px;flex-wrap:wrap}
+.primary{background:var(--accent);color:#16130a;border-color:var(--accent);font-weight:600}
+.list{display:flex;flex-direction:column;gap:10px}
+.item{background:var(--panel);border:1px solid var(--line);border-radius:14px;padding:14px;display:flex;flex-direction:column;gap:8px}
+.item h3{margin:0;font-size:17px}
+.item p{margin:0;color:var(--dim);font-size:14px;line-height:1.4;display:-webkit-box;-webkit-line-clamp:2;-webkit-box-orient:vertical;overflow:hidden}
+.item .meta{font-size:12px;color:var(--dim)}
+.item .row button{padding:8px 12px;font-size:14px}
+.item .go{background:var(--accent);color:#16130a;border-color:var(--accent);font-weight:600}
+.danger{color:var(--rec)}
+.hint{color:var(--dim);font-size:13px;line-height:1.5}
+
+/* ---------- Редактор ---------- */
+#edit{position:fixed;inset:0;background:var(--bg);display:flex;flex-direction:column;gap:10px;padding:calc(env(safe-area-inset-top) + 12px) max(16px,env(safe-area-inset-right)) calc(env(safe-area-inset-bottom) + 12px) max(16px,env(safe-area-inset-left));z-index:20}
+#edit input,#edit textarea{width:100%;background:var(--panel);color:var(--fg);border:1px solid var(--line);border-radius:12px;padding:12px;font:inherit;font-size:16px}
+#edit textarea{flex:1;line-height:1.5;resize:none}
+
+/* ---------- Суфлёр ---------- */
+#pr{position:fixed;inset:0;background:#000;overflow:hidden;z-index:10;touch-action:none}
+#cam{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;transform:scaleX(-1)}
+#shade{position:absolute;left:0;right:0;top:0;height:var(--zone,48%);background:linear-gradient(rgba(0,0,0,.82) 75%,rgba(0,0,0,0));pointer-events:none}
+#pr.nocam #shade{background:none}
+#zone{position:absolute;left:0;right:0;top:0;height:var(--zone,48%);overflow:hidden;
+  -webkit-mask-image:linear-gradient(transparent 0,#000 calc(env(safe-area-inset-top) + 8px),#000 78%,transparent);
+  mask-image:linear-gradient(transparent 0,#000 calc(env(safe-area-inset-top) + 8px),#000 78%,transparent)}
+#text{position:absolute;left:0;right:0;top:0;padding:0 max(22px,env(safe-area-inset-right)) 0 max(22px,env(safe-area-inset-left));max-width:900px;margin:0 auto;will-change:transform;
+  font-size:var(--fs,34px);line-height:1.38;font-weight:600;letter-spacing:-.005em;text-wrap:pretty}
+#text.mirror{transform-origin:center}
+#text p{margin:0 0 .55em}
+#text .lbl{font-size:.45em;font-weight:600;color:var(--accent);letter-spacing:.06em;text-transform:uppercase;margin:1.2em 0 .5em;opacity:.85}
+#text .note{color:var(--dim);font-style:italic;font-weight:500;font-size:.7em}
+#text mark{background:none;color:var(--accent)}
+#text .end{color:var(--dim);font-size:.6em;text-align:center;padding-bottom:60vh}
+#marker{position:absolute;left:6px;width:10px;height:10px;border-radius:50%;background:var(--accent);box-shadow:0 0 0 3px rgba(255,210,63,.25);pointer-events:none;top:var(--mk,90px)}
+#count{position:absolute;inset:0;display:flex;align-items:center;justify-content:center;font-size:140px;font-weight:700;color:#fff;text-shadow:0 4px 30px rgba(0,0,0,.6);pointer-events:none}
+#badge{position:absolute;top:calc(env(safe-area-inset-top) + 8px);right:max(12px,env(safe-area-inset-right));background:var(--rec);color:#fff;font-size:13px;font-weight:700;padding:4px 10px;border-radius:99px;font-variant-numeric:tabular-nums;z-index:3}
+#paused{position:absolute;left:50%;top:calc(var(--zone,48%) - 10px);transform:translate(-50%,-100%);font-size:13px;color:var(--dim);background:rgba(0,0,0,.6);padding:4px 10px;border-radius:99px;pointer-events:none}
+#bar{position:absolute;left:0;right:0;bottom:0;padding:12px max(12px,env(safe-area-inset-right)) calc(env(safe-area-inset-bottom) + 12px) max(12px,env(safe-area-inset-left));display:flex;flex-direction:column;gap:10px;background:linear-gradient(transparent,rgba(0,0,0,.75) 35%)}
+#bar .ctl{display:flex;align-items:center;justify-content:space-between;gap:6px;flex-wrap:wrap}
+#bar button{background:rgba(23,26,34,.82);backdrop-filter:blur(8px);-webkit-backdrop-filter:blur(8px);border-color:rgba(255,255,255,.12);min-width:44px;min-height:44px;padding:8px 10px;white-space:nowrap;font-size:15px}
+.grp{display:flex;align-items:center;gap:4px}
+.val{min-width:34px;text-align:center;font-variant-numeric:tabular-nums;font-size:15px}
+.cap{font-size:11px;color:var(--dim);text-transform:uppercase;letter-spacing:.06em}
+#recbtn{flex:0 0 72px;width:72px;height:72px;border-radius:50%;padding:0;border:4px solid #fff!important;background:transparent!important;display:flex;align-items:center;justify-content:center}
+#recbtn i{display:block;width:54px;height:54px;border-radius:50%;background:var(--rec);transition:all .2s}
+#recbtn.on i{width:28px;height:28px;border-radius:6px}
+#bar.hide .ctl.sec{display:none}
+#bar .main{justify-content:space-between;flex-wrap:nowrap}
+
+/* ---------- Готовое видео ---------- */
+#done{position:fixed;inset:0;background:rgba(0,0,0,.92);z-index:30;display:flex;flex-direction:column;gap:12px;align-items:center;justify-content:center;padding:calc(env(safe-area-inset-top) + 16px) max(16px,env(safe-area-inset-right)) calc(env(safe-area-inset-bottom) + 16px) max(16px,env(safe-area-inset-left))}
+#done video{max-width:100%;max-height:55vh;border-radius:14px;background:#000}
+#done .row{justify-content:center}
+#msg{position:fixed;left:50%;bottom:calc(env(safe-area-inset-bottom) + 110px);transform:translateX(-50%);background:var(--panel);border:1px solid var(--line);padding:10px 14px;border-radius:12px;font-size:14px;z-index:40;max-width:90%;text-align:center}
+@media (prefers-reduced-motion:reduce){*{transition:none!important}}
+</style>
+</head>
+<body>
+
+<!-- Библиотека текстов -->
+<section id="lib">
+  <div class="top">
+    <h1>Суфлёр</h1>
+    <button class="primary" id="newBtn">+ Текст</button>
+  </div>
+  <div class="row">
+    <button id="importBtn">Открыть файлы .txt / .md</button>
+    <input type="file" id="fileIn" accept=".txt,.md,text/plain,text/markdown" multiple hidden>
+  </div>
+  <div class="list" id="list"></div>
+  <p class="hint">Тексты хранятся только в этом телефоне. Строка с # в начале станет подзаголовком, [скобки] подсветятся жёлтым, (пометки в круглых скобках) будут мелкими серыми. Нажмите на текст во время чтения, чтобы поставить паузу, и проведите пальцем, чтобы отмотать.</p>
+</section>
+
+<!-- Редактор -->
+<section id="edit" hidden>
+  <div class="top">
+    <button id="edCancel">Отмена</button>
+    <button class="primary" id="edSave">Сохранить</button>
+  </div>
+  <input id="edTitle" placeholder="Название, например «Рилс про зиму»" autocomplete="off">
+  <textarea id="edBody" placeholder="Вставьте сюда текст"></textarea>
+</section>
+
+<!-- Экран суфлёра -->
+<section id="pr" hidden>
+  <video id="cam" playsinline muted autoplay></video>
+  <div id="shade"></div>
+  <div id="zone"><div id="text"></div></div>
+  <div id="marker"></div>
+  <div id="paused" hidden>пауза · нажмите на текст</div>
+  <div id="badge" hidden>● 00:00</div>
+  <div id="count" hidden></div>
+  <div id="bar">
+    <div class="ctl sec">
+      <div class="grp"><span class="cap">Скорость</span><button id="spdDn">−</button><span class="val" id="spdV">5</span><button id="spdUp">+</button></div>
+      <div class="grp"><span class="cap">Шрифт</span><button id="fsDn">A−</button><button id="fsUp">A+</button></div>
+    </div>
+    <div class="ctl sec">
+      <div class="grp"><span class="cap">Высота</span><button id="znDn">▲</button><button id="znUp">▼</button></div>
+      <button id="camBtn">Камера: вкл</button>
+      <button id="mirBtn">Зеркало</button>
+    </div>
+    <div class="ctl main">
+      <button id="exitBtn">Назад</button>
+      <button id="restartBtn" aria-label="В начало">⟲</button>
+      <button id="recbtn" aria-label="Запись"><i></i></button>
+      <button id="playBtn" aria-label="Пуск или пауза текста">▶</button>
+      <button id="hideBtn" aria-label="Скрыть настройки">⋯</button>
+    </div>
+  </div>
+</section>
+
+<!-- Результат записи -->
+<section id="done" hidden>
+  <video id="outVid" controls playsinline></video>
+  <div class="row">
+    <button class="primary" id="saveBtn">Сохранить в Фото</button>
+    <button id="againBtn">Ещё дубль</button>
+  </div>
+  <div class="row"><button id="toLibBtn">К текстам</button></div>
+  <p class="hint" style="text-align:center;max-width:420px">В меню «Поделиться» выберите «Сохранить видео». Если записали несколько дублей, сохраняйте каждый сразу: после закрытия этого окна видео пропадёт.</p>
+</section>
+
+<div id="msg" hidden></div>
+
+<script>
+(function(){
+"use strict";
+var $=function(id){return document.getElementById(id)};
+var LS={get:function(k,d){try{var v=localStorage.getItem(k);return v==null?d:JSON.parse(v)}catch(e){return d}},
+        set:function(k,v){try{localStorage.setItem(k,JSON.stringify(v))}catch(e){}}};
+
+var SAMPLE={id:"sample",title:"Пример: как пользоваться",body:
+"# Начало\nПривет! Это пример текста для суфлёра.\nТекст едет вверх сам, а читать удобнее всего строку рядом с жёлтой точкой: так взгляд почти не уходит от камеры.\n(Пометка для себя: эта строка мелкая и серая, вслух её не читаем.)\n# Скорость и шрифт\nЕсли текст бежит слишком быстро, нажмите минус у скорости. Если буквы мелкие, нажмите A+.\nЦифры в квадратных скобках, например [пять месяцев], подсвечены жёлтым: их нужно заменить своими.\n# Запись\nКрасная кнопка включает запись. Сначала отсчёт три, два, один, потом текст начинает двигаться.\nНажмите ещё раз, и запись остановится. Видео можно сразу сохранить в Фото.",
+updated:0};
+
+var state={
+  texts:LS.get("sf_texts",null),
+  speed:LS.get("sf_speed",5), fs:LS.get("sf_fs",34), zone:LS.get("sf_zone",48),
+  cam:LS.get("sf_cam",true), mirror:false,
+  cur:null, y:0, playing:false, last:0, raf:0,
+  stream:null, rec:null, chunks:[], recStart:0, blob:null, mime:"", timer:0, wake:null, editing:null
+};
+if(!Array.isArray(state.texts)||!state.texts.length){state.texts=[SAMPLE]}
+function saveTexts(){LS.set("sf_texts",state.texts)}
+
+function toast(t,ms){var m=$("msg");m.textContent=t;m.hidden=false;clearTimeout(toast._t);toast._t=setTimeout(function(){m.hidden=true},ms||2600)}
+function esc(s){return s.replace(/[&<>"']/g,function(c){return{"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;","'":"&#39;"}[c]})}
+
+/* ---------- библиотека ---------- */
+function words(s){return (s.match(/[A-Za-zА-Яа-яЁё0-9]+/g)||[]).length}
+function renderList(){
+  var L=$("list");L.innerHTML="";
+  state.texts.slice().sort(function(a,b){return (b.updated||0)-(a.updated||0)}).forEach(function(t){
+    var d=document.createElement("div");d.className="item";
+    var w=words(t.body),min=Math.max(1,Math.round(w/130));
+    d.innerHTML='<h3></h3><p></p><div class="meta"></div><div class="row"><button class="go">Читать</button><button class="ed">Изменить</button><button class="del danger">Удалить</button></div>';
+    d.querySelector("h3").textContent=t.title||"Без названия";
+    d.querySelector("p").textContent=t.body.replace(/^#+\s*/gm,"").replace(/\s+/g," ").slice(0,200);
+    d.querySelector(".meta").textContent=w+" слов · около "+min+" мин";
+    d.querySelector(".go").onclick=function(){openPrompter(t)};
+    d.querySelector(".ed").onclick=function(){openEditor(t)};
+    var del=d.querySelector(".del");
+    del.onclick=function(){
+      if(del.dataset.sure){state.texts=state.texts.filter(function(x){return x.id!==t.id});saveTexts();renderList();}
+      else{del.dataset.sure=1;del.textContent="Точно удалить?";setTimeout(function(){if(del.isConnected){delete del.dataset.sure;del.textContent="Удалить"}},3000)}
+    };
+    L.appendChild(d);
+  });
+}
+function openEditor(t){
+  state.editing=t||null;
+  $("edTitle").value=t?t.title:"";$("edBody").value=t?t.body:"";
+  $("edit").hidden=false;setTimeout(function(){(t?$("edBody"):$("edTitle")).focus()},50);
+}
+$("newBtn").onclick=function(){openEditor(null)};
+$("edCancel").onclick=function(){$("edit").hidden=true};
+$("edSave").onclick=function(){
+  var title=$("edTitle").value.trim(),body=$("edBody").value.replace(/\r/g,"").trim();
+  if(!body){toast("Текст пустой: вставьте или напишите что-нибудь");return}
+  if(!title)title=body.split("\n")[0].replace(/^#+\s*/,"").slice(0,40);
+  if(state.editing){state.editing.title=title;state.editing.body=body;state.editing.updated=Date.now()}
+  else state.texts.push({id:"t"+Date.now(),title:title,body:body,updated:Date.now()});
+  saveTexts();renderList();$("edit").hidden=true;
+};
+$("importBtn").onclick=function(){$("fileIn").click()};
+$("fileIn").onchange=function(e){
+  var files=[].slice.call(e.target.files||[]),n=0;
+  files.forEach(function(f){var r=new FileReader();r.onload=function(){
+    var body=String(r.result).replace(/\r/g,"").trim();
+    var title=f.name.replace(/\.(txt|md)$/i,"");
+    var ex=state.texts.find(function(x){return x.title===title});
+    if(ex){ex.body=body;ex.updated=Date.now()}else state.texts.push({id:"t"+Date.now()+Math.random(),title:title,body:body,updated:Date.now()});
+    if(++n===files.length){saveTexts();renderList();toast("Добавлено: "+n)}
+  };r.readAsText(f)});
+  e.target.value="";
+};
+
+/* ---------- разметка текста ---------- */
+function fmt(body){
+  var out=[];
+  body.split(/\n/).forEach(function(line){
+    var s=line.trim(); if(!s)return;
+    s=s.replace(/^>\s?/,"").replace(/\*\*/g,"");
+    if(/^#+\s*/.test(s)){out.push('<div class="lbl">'+esc(s.replace(/^#+\s*/,""))+'</div>');return}
+    var h=esc(s).replace(/\[([^\]]+)\]/g,'<mark>[$1]</mark>').replace(/\(([^)]*)\)/g,function(m,inner){
+      return /^(в кадре|пауза|показать|b-roll|вставка|титр|пометка)/i.test(inner)||inner.length>25?'<span class="note">('+inner+')</span>':m});
+    out.push("<p>"+h+"</p>");
+  });
+  out.push('<p class="end">Конец текста</p>');
+  return out.join("");
+}
+
+/* ---------- суфлёр ---------- */
+var T=$("text"),PR=$("pr");
+function applyView(){
+  PR.style.setProperty("--fs",state.fs+"px");
+  PR.style.setProperty("--zone",state.zone+"%");
+  var zh=PR.clientHeight*state.zone/100;
+  PR.style.setProperty("--mk",(Math.min(zh*0.32,state.fs*1.9)+state.fs*0.45)+"px");
+  $("spdV").textContent=state.speed;
+  $("camBtn").textContent="Камера "+(state.cam?"вкл":"выкл");
+  PR.classList.toggle("nocam",!state.cam);
+  $("cam").hidden=!state.cam;
+  $("mirBtn").style.borderColor=state.mirror?"var(--accent)":"";
+  draw();
+}
+function startY(){var zh=PR.clientHeight*state.zone/100;return Math.min(zh*0.32,state.fs*1.9)}
+function draw(){T.style.transform="translateY("+(-state.y+startY())+"px)"+(state.mirror?" scaleX(-1)":"")}
+function pxPerSec(){return state.speed*state.fs*0.11}
+function tick(ts){
+  if(!state.playing)return;
+  if(state.last){state.y+=pxPerSec()*(ts-state.last)/1000;
+    var max=T.scrollHeight-PR.clientHeight*0.2; if(state.y>max){state.y=max}}
+  state.last=ts;draw();state.raf=requestAnimationFrame(tick);
+}
+function play(on){
+  state.playing=on;state.last=0;cancelAnimationFrame(state.raf);
+  if(on)state.raf=requestAnimationFrame(tick);
+  $("playBtn").textContent=on?"❚❚":"▶";
+  $("paused").hidden=on||state.y<=0;
+}
+function openPrompter(t){
+  state.cur=t;state.y=0;
+  T.innerHTML=fmt(t.body);
+  $("lib").hidden=true;PR.hidden=false;
+  applyView();play(false);
+  if(state.cam)startCam();
+  keepAwake();
+}
+function closePrompter(){
+  if(state.rec&&state.rec.state==="recording"){toast("Сначала остановите запись");return}
+  play(false);stopCam();PR.hidden=true;$("lib").hidden=false;releaseWake();
+}
+
+/* касание: пауза, свайп: перемотка */
+var touch=null;
+$("zone").addEventListener("pointerdown",function(e){touch={y:e.clientY,y0:state.y,moved:false,was:state.playing};if(state.playing)play(false)});
+window.addEventListener("pointermove",function(e){if(!touch)return;var dy=e.clientY-touch.y;if(Math.abs(dy)>6)touch.moved=true;if(touch.moved){state.y=Math.max(0,touch.y0-dy);draw()}});
+window.addEventListener("pointerup",function(){if(!touch)return;var t=touch;touch=null;
+  if(t.moved){if(t.was)play(true);else $("paused").hidden=state.y<=0}else play(!t.was)});
+
+$("playBtn").onclick=function(){play(!state.playing)};
+$("restartBtn").onclick=function(){state.y=0;play(false);draw()};
+$("spdUp").onclick=function(){state.speed=Math.min(20,state.speed+1);LS.set("sf_speed",state.speed);applyView()};
+$("spdDn").onclick=function(){state.speed=Math.max(1,state.speed-1);LS.set("sf_speed",state.speed);applyView()};
+$("fsUp").onclick=function(){state.fs=Math.min(72,state.fs+3);LS.set("sf_fs",state.fs);applyView()};
+$("fsDn").onclick=function(){state.fs=Math.max(18,state.fs-3);LS.set("sf_fs",state.fs);applyView()};
+$("znUp").onclick=function(){state.zone=Math.min(80,state.zone+6);LS.set("sf_zone",state.zone);applyView()};
+$("znDn").onclick=function(){state.zone=Math.max(24,state.zone-6);LS.set("sf_zone",state.zone);applyView()};
+$("mirBtn").onclick=function(){state.mirror=!state.mirror;applyView()};
+$("camBtn").onclick=function(){if(state.rec&&state.rec.state==="recording")return;state.cam=!state.cam;LS.set("sf_cam",state.cam);applyView();state.cam?startCam():stopCam()};
+$("hideBtn").onclick=function(){$("bar").classList.toggle("hide")};
+$("exitBtn").onclick=closePrompter;
+window.addEventListener("resize",applyView);
+
+/* ---------- камера и запись ---------- */
+function startCam(){
+  if(state.stream)return Promise.resolve(state.stream);
+  if(!navigator.mediaDevices||!navigator.mediaDevices.getUserMedia){toast("Камера здесь недоступна. Откройте суфлёр в Safari.");return Promise.reject()}
+  var portrait=window.innerHeight>window.innerWidth;
+  return navigator.mediaDevices.getUserMedia({
+    video:{facingMode:"user",width:{ideal:portrait?1080:1920},height:{ideal:portrait?1920:1080},frameRate:{ideal:30}},
+    audio:{echoCancellation:false,autoGainControl:false,noiseSuppression:true}
+  }).then(function(s){state.stream=s;var v=$("cam");v.srcObject=s;v.play().catch(function(){});return s})
+   .catch(function(err){toast("Нет доступа к камере. Разрешите камеру и микрофон для этого сайта в настройках Safari.",5000);state.cam=false;applyView();throw err});
+}
+function stopCam(){if(state.stream){state.stream.getTracks().forEach(function(t){t.stop()});state.stream=null;$("cam").srcObject=null}}
+function pickMime(){
+  var c=["video/mp4;codecs=avc1.640028,mp4a.40.2","video/mp4;codecs=avc1","video/mp4","video/webm;codecs=vp9,opus","video/webm"];
+  if(!window.MediaRecorder)return null;
+  for(var i=0;i<c.length;i++){if(MediaRecorder.isTypeSupported&&MediaRecorder.isTypeSupported(c[i]))return c[i]}
+  return "";
+}
+function countdown(n,cb){var c=$("count");c.hidden=false;(function step(k){if(k===0){c.hidden=true;cb();return}c.textContent=k;setTimeout(function(){step(k-1)},850)})(n)}
+function fmtTime(ms){var s=Math.floor(ms/1000);return String(Math.floor(s/60)).padStart(2,"0")+":"+String(s%60).padStart(2,"0")}
+
+$("recbtn").onclick=function(){
+  if(state.rec&&state.rec.state==="recording"){stopRec();return}
+  if(!state.cam){state.cam=true;LS.set("sf_cam",true);applyView()}
+  startCam().then(function(s){
+    var mime=pickMime();
+    if(mime===null){toast("Этот браузер не умеет записывать видео. Обновите iOS.");return}
+    var opts={videoBitsPerSecond:10000000,audioBitsPerSecond:192000};if(mime)opts.mimeType=mime;
+    var rec;try{rec=new MediaRecorder(s,opts)}catch(e){rec=new MediaRecorder(s)}
+    state.rec=rec;state.chunks=[];state.mime=rec.mimeType||mime||"video/mp4";
+    rec.ondataavailable=function(e){if(e.data&&e.data.size)state.chunks.push(e.data)};
+    rec.onstop=finishRec;
+    state.y=0;draw();
+    $("recbtn").classList.add("on");$("bar").classList.add("hide");
+    rec.start(1000);state.recStart=Date.now();
+    $("badge").hidden=false;$("badge").textContent="● 00:00";
+    state.timer=setInterval(function(){$("badge").textContent="● "+fmtTime(Date.now()-state.recStart)},500);
+    countdown(3,function(){if(state.rec===rec&&rec.state==="recording")play(true)});
+  }).catch(function(){});
+};
+function stopRec(){
+  play(false);clearInterval(state.timer);$("badge").hidden=true;
+  $("recbtn").classList.remove("on");$("bar").classList.remove("hide");
+  try{state.rec.stop()}catch(e){}
+}
+function finishRec(){
+  var blob=new Blob(state.chunks,{type:state.mime.split(";")[0]});
+  state.blob=blob;
+  var v=$("outVid");if(v.src)URL.revokeObjectURL(v.src);v.src=URL.createObjectURL(blob);
+  $("done").hidden=false;
+}
+function fileName(){
+  var d=new Date(),p=function(n){return String(n).padStart(2,"0")};
+  var ext=/webm/.test(state.mime)?"webm":"mp4";
+  var base=(state.cur&&state.cur.title||"дубль").replace(/[^\wА-Яа-яЁё -]/g,"").trim().slice(0,30)||"дубль";
+  return base+" "+d.getFullYear()+"-"+p(d.getMonth()+1)+"-"+p(d.getDate())+" "+p(d.getHours())+"-"+p(d.getMinutes())+"."+ext;
+}
+$("saveBtn").onclick=function(){
+  if(!state.blob)return;
+  var f=new File([state.blob],fileName(),{type:state.blob.type||"video/mp4"});
+  if(navigator.canShare&&navigator.canShare({files:[f]})){
+    navigator.share({files:[f]}).catch(function(e){if(e&&e.name!=="AbortError")toast("Не получилось открыть меню. Нажмите и удерживайте видео, чтобы сохранить.")});
+  }else{
+    var a=document.createElement("a");a.href=URL.createObjectURL(state.blob);a.download=f.name;document.body.appendChild(a);a.click();a.remove();
+    toast("Видео скачано в «Файлы» → «Загрузки»",4000);
+  }
+};
+$("againBtn").onclick=function(){$("done").hidden=true;state.y=0;draw()};
+$("toLibBtn").onclick=function(){$("done").hidden=true;closePrompter()};
+
+/* ---------- экран не гаснет ---------- */
+function keepAwake(){try{if(navigator.wakeLock)navigator.wakeLock.request("screen").then(function(w){state.wake=w}).catch(function(){})}catch(e){}}
+function releaseWake(){try{state.wake&&state.wake.release()}catch(e){}state.wake=null}
+document.addEventListener("visibilitychange",function(){if(!document.hidden&&!PR.hidden)keepAwake()});
+
+renderList();
+})();
+</script>
+</body>
+</html>
