@@ -37,6 +37,9 @@ h1{font-size:28px;margin:0;letter-spacing:-.02em}
 .item h3{margin:0;font-size:17px}
 .item p{margin:0;color:var(--dim);font-size:14px;line-height:1.4;display:-webkit-box;-webkit-line-clamp:2;-webkit-box-orient:vertical;overflow:hidden}
 .item .meta{font-size:12px;color:var(--dim)}
+.item.shot{opacity:.55}
+.item .shotb{color:var(--ok);font-weight:600}
+.item .sh{border-color:var(--ok);color:var(--ok)}
 .item .row button{padding:8px 12px;font-size:14px}
 .item .go{background:var(--accent);color:#16130a;border-color:var(--accent);font-weight:600}
 .danger{color:var(--rec)}
@@ -162,11 +165,11 @@ h1{font-size:28px;margin:0;letter-spacing:-.02em}
 <section id="done" hidden>
   <video id="outVid" controls playsinline></video>
   <div class="row">
-    <button class="primary" id="saveBtn">Сохранить в Фото</button>
+    <button class="primary" id="saveBtn">Сохранить видео</button>
     <button id="againBtn">Ещё дубль</button>
   </div>
-  <div class="row"><button id="toLibBtn">К текстам</button></div>
-  <p class="hint" style="text-align:center;max-width:420px">В меню «Поделиться» выберите «Сохранить видео». Если записали несколько дублей, сохраняйте каждый сразу: после закрытия этого окна видео пропадёт.</p>
+  <div class="row"><button id="shotBtn">✓ Отметить «снято»</button><button id="toLibBtn">К текстам</button></div>
+  <p class="hint" style="text-align:center;max-width:420px">В меню выберите «Сохранить в Файлы» → iCloud Drive → Суфлёр → Видео: так видео само окажется на Mac с названием текста. Сохраняйте каждый дубль сразу: после закрытия этого окна видео пропадёт.</p>
 </section>
 
 <div id="msg" hidden></div>
@@ -265,13 +268,16 @@ function esc(s){return s.replace(/[&<>"']/g,function(c){return{"&":"&amp;","<":"
 function words(s){return (s.match(/[A-Za-zА-Яа-яЁё0-9]+/g)||[]).length}
 function renderList(){
   var L=$("list");L.innerHTML="";
-  state.texts.filter(function(x){return !x.deleted}).sort(function(a,b){return (a.title||"").localeCompare(b.title||"","ru",{numeric:true})}).forEach(function(t){
+  state.texts.filter(function(x){return !x.deleted}).sort(function(a,b){return (a.shot?1:0)-(b.shot?1:0)||(a.title||"").localeCompare(b.title||"","ru",{numeric:true})}).forEach(function(t){
     var d=document.createElement("div");d.className="item";
     var w=words(t.body),min=Math.max(1,Math.round(w/130));
-    d.innerHTML='<h3></h3><p></p><div class="meta"></div><div class="row"><button class="go">Читать</button><button class="ed">Изменить</button><button class="del danger">Удалить</button></div>';
+    d.innerHTML='<h3></h3><p></p><div class="meta"></div><div class="row"><button class="go">Читать</button><button class="sh">Снято</button><button class="ed">Изменить</button><button class="del danger">Удалить</button></div>';
     d.querySelector("h3").textContent=t.title||"Без названия";
     d.querySelector("p").textContent=t.body.replace(/^#+\s*/gm,"").replace(/\s+/g," ").slice(0,200);
-    d.querySelector(".meta").textContent=w+" слов · около "+min+" мин";
+    var meta=d.querySelector(".meta");meta.textContent=w+" слов · около "+min+" мин";
+    if(t.shot){d.classList.add("shot");var b=document.createElement("span");b.className="shotb";b.textContent=" · снято "+new Date(t.shot).toLocaleDateString("ru-RU",{day:"numeric",month:"short"});meta.appendChild(b)}
+    var sh=d.querySelector(".sh");sh.textContent=t.shot?"Не снято":"✓ Снято";
+    sh.onclick=function(){markShot(t,!t.shot)};
     d.querySelector(".go").onclick=function(){openPrompter(t)};
     d.querySelector(".ed").onclick=function(){openEditor(t)};
     var del=d.querySelector(".del");
@@ -281,6 +287,10 @@ function renderList(){
     };
     L.appendChild(d);
   });
+}
+function markShot(t,on){
+  t.shot=on?Date.now():null;t.updated=Date.now();saveTexts();renderList();
+  toast(on?"Отмечено: снято. Claude увидит это в брифе":"Отметка снята");
 }
 function openEditor(t){
   state.editing=t||null;
@@ -467,12 +477,13 @@ function finishRec(){
   var blob=new Blob(state.chunks,{type:state.mime.split(";")[0]});
   state.blob=blob;
   var v=$("outVid");if(v.src)URL.revokeObjectURL(v.src);v.src=URL.createObjectURL(blob);
+  $("shotBtn").textContent=state.cur&&state.cur.shot?"✓ Снято":"✓ Отметить «снято»";
   $("done").hidden=false;
 }
 function fileName(){
   var d=new Date(),p=function(n){return String(n).padStart(2,"0")};
   var ext=/webm/.test(state.mime)?"webm":"mp4";
-  var base=(state.cur&&state.cur.title||"дубль").replace(/[^\wА-Яа-яЁё -]/g,"").trim().slice(0,30)||"дубль";
+  var base=(state.cur&&state.cur.title||"дубль").split(" · ")[0].replace(/[^\wА-Яа-яЁё -]/g,"").trim().slice(0,30)||"дубль";
   return base+" "+d.getFullYear()+"-"+p(d.getMonth()+1)+"-"+p(d.getDate())+" "+p(d.getHours())+"-"+p(d.getMinutes())+"."+ext;
 }
 $("saveBtn").onclick=function(){
@@ -485,6 +496,7 @@ $("saveBtn").onclick=function(){
     toast("Видео скачано в «Файлы» → «Загрузки»",4000);
   }
 };
+$("shotBtn").onclick=function(){if(state.cur&&state.cur.id!=="sample"){markShot(state.cur,true)}$("shotBtn").textContent="✓ Снято";};
 $("againBtn").onclick=function(){$("done").hidden=true;state.y=0;draw()};
 $("toLibBtn").onclick=function(){$("done").hidden=true;closePrompter()};
 
