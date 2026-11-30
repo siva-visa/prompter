@@ -56,7 +56,11 @@ h1{font-size:28px;margin:0;letter-spacing:-.02em}
 #pr{position:fixed;inset:0;background:#000;overflow:hidden;z-index:10;touch-action:none}
 #cam{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;transform:scaleX(-1)}
 #shade{position:absolute;left:0;right:0;top:0;height:var(--zone,48%);background:linear-gradient(rgba(0,0,0,.82) 75%,rgba(0,0,0,0));pointer-events:none}
-#pr.nocam #shade{background:none}
+#pr.nocam #shade,#pr.v-small #shade,#pr.v-hide #shade{background:none}
+#pr.v-small #cam{inset:auto;right:max(12px,env(safe-area-inset-right));top:calc(var(--zone,48%) + 8px);width:84px;height:150px;border-radius:14px;border:1px solid rgba(255,255,255,.25);z-index:2}
+@media (orientation:landscape){#pr.v-small #cam{width:150px;height:84px}}
+#pr.v-hide #cam{inset:auto;left:0;top:0;width:2px;height:2px;opacity:0}
+#safeProbe{position:absolute;top:0;left:0;width:0;height:env(safe-area-inset-top,0px);pointer-events:none}
 #zone{position:absolute;left:0;right:0;top:0;height:var(--zone,48%);overflow:hidden;
   -webkit-mask-image:linear-gradient(transparent 0,#000 calc(env(safe-area-inset-top) + 8px),#000 78%,transparent);
   mask-image:linear-gradient(transparent 0,#000 calc(env(safe-area-inset-top) + 8px),#000 78%,transparent)}
@@ -122,6 +126,7 @@ h1{font-size:28px;margin:0;letter-spacing:-.02em}
 <!-- Экран суфлёра -->
 <section id="pr" hidden>
   <video id="cam" playsinline muted autoplay></video>
+  <div id="safeProbe"></div>
   <div id="shade"></div>
   <div id="zone"><div id="text"></div></div>
   <div id="marker"></div>
@@ -135,7 +140,7 @@ h1{font-size:28px;margin:0;letter-spacing:-.02em}
     </div>
     <div class="ctl sec">
       <div class="grp"><span class="cap">Высота</span><button id="znDn">▲</button><button id="znUp">▼</button></div>
-      <button id="camBtn">Камера: вкл</button>
+      <button id="camBtn">Я: окошко</button>
       <button id="mirBtn">Зеркало</button>
     </div>
     <div class="ctl main">
@@ -181,7 +186,7 @@ updated:0};
 var state={
   texts:LS.get("sf_texts",null),
   speed:LS.get("sf_speed",5), fs:LS.get("sf_fs",34), zone:LS.get("sf_zone",48),
-  cam:LS.get("sf_cam",true), mirror:false,
+  cam:true, view:LS.get("sf_view","small"), mirror:false,
   cur:null, y:0, playing:false, last:0, raf:0,
   stream:null, rec:null, chunks:[], recStart:0, blob:null, mime:"", timer:0, wake:null, editing:null
 };
@@ -320,16 +325,14 @@ var T=$("text"),PR=$("pr");
 function applyView(){
   PR.style.setProperty("--fs",state.fs+"px");
   PR.style.setProperty("--zone",state.zone+"%");
-  var zh=PR.clientHeight*state.zone/100;
-  PR.style.setProperty("--mk",(Math.min(zh*0.32,state.fs*1.9)+state.fs*0.45)+"px");
+  PR.style.setProperty("--mk",(startY()+state.fs*0.69-5)+"px");
   $("spdV").textContent=state.speed;
-  $("camBtn").textContent="Камера "+(state.cam?"вкл":"выкл");
-  PR.classList.toggle("nocam",!state.cam);
-  $("cam").hidden=!state.cam;
+  $("camBtn").textContent="Я: "+{full:"весь экран",small:"окошко",hide:"скрыть"}[state.view];
+  PR.classList.remove("v-full","v-small","v-hide");PR.classList.add("v-"+state.view);
   $("mirBtn").style.borderColor=state.mirror?"var(--accent)":"";
   draw();
 }
-function startY(){var zh=PR.clientHeight*state.zone/100;return Math.min(zh*0.32,state.fs*1.9)}
+function startY(){return ($("safeProbe").offsetHeight||0)+Math.max(10,state.fs*0.35)}
 function draw(){T.style.transform="translateY("+(-state.y+startY())+"px)"+(state.mirror?" scaleX(-1)":"")}
 function pxPerSec(){return state.speed*state.fs*0.11}
 function tick(ts){
@@ -349,7 +352,7 @@ function openPrompter(t){
   T.innerHTML=fmt(t.body);
   $("lib").hidden=true;PR.hidden=false;
   applyView();play(false);
-  if(state.cam)startCam();
+  if(state.view!=="hide")startCam().catch(function(){});
   keepAwake();
 }
 function closePrompter(){
@@ -373,7 +376,10 @@ $("fsDn").onclick=function(){state.fs=Math.max(18,state.fs-3);LS.set("sf_fs",sta
 $("znUp").onclick=function(){state.zone=Math.min(80,state.zone+6);LS.set("sf_zone",state.zone);applyView()};
 $("znDn").onclick=function(){state.zone=Math.max(24,state.zone-6);LS.set("sf_zone",state.zone);applyView()};
 $("mirBtn").onclick=function(){state.mirror=!state.mirror;applyView()};
-$("camBtn").onclick=function(){if(state.rec&&state.rec.state==="recording")return;state.cam=!state.cam;LS.set("sf_cam",state.cam);applyView();state.cam?startCam():stopCam()};
+$("camBtn").onclick=function(){
+  var order=["small","hide","full"];state.view=order[(order.indexOf(state.view)+1)%3];LS.set("sf_view",state.view);applyView();
+  if(state.view!=="hide")startCam().catch(function(){});
+};
 $("hideBtn").onclick=function(){$("bar").classList.toggle("hide")};
 $("exitBtn").onclick=closePrompter;
 window.addEventListener("resize",applyView);
@@ -387,7 +393,7 @@ function startCam(){
     video:{facingMode:"user",width:{ideal:portrait?1080:1920},height:{ideal:portrait?1920:1080},frameRate:{ideal:30}},
     audio:{echoCancellation:false,autoGainControl:false,noiseSuppression:true}
   }).then(function(s){state.stream=s;var v=$("cam");v.srcObject=s;v.play().catch(function(){});return s})
-   .catch(function(err){toast("Нет доступа к камере. Разрешите камеру и микрофон для этого сайта в настройках Safari.",5000);state.cam=false;applyView();throw err});
+   .catch(function(err){toast("Нет доступа к камере. Разрешите камеру и микрофон для этого сайта в настройках Safari.",5000);throw err});
 }
 function stopCam(){if(state.stream){state.stream.getTracks().forEach(function(t){t.stop()});state.stream=null;$("cam").srcObject=null}}
 function pickMime(){
@@ -396,13 +402,34 @@ function pickMime(){
   for(var i=0;i<c.length;i++){if(MediaRecorder.isTypeSupported&&MediaRecorder.isTypeSupported(c[i]))return c[i]}
   return "";
 }
+/* Кадр для записи: 9:16, если телефон стоит вертикально, 16:9, если лежит. */
+function framedStream(s){
+  var v=$("cam"),portrait=window.innerHeight>=window.innerWidth;
+  var W=portrait?1080:1920,H=portrait?1920:1080;
+  var c=document.createElement("canvas");c.width=W;c.height=H;
+  c.style.cssText="position:fixed;left:-4px;top:0;width:2px;height:2px;opacity:0;pointer-events:none";
+  if(!c.captureStream||!window.requestAnimationFrame)return {stream:s,stop:function(){}};
+  document.body.appendChild(c);
+  var ctx=c.getContext("2d"),on=true;
+  (function frame(){
+    if(!on)return;
+    var vw=v.videoWidth,vh=v.videoHeight;
+    if(vw&&vh){var ta=W/H,va=vw/vh,sx,sy,sw,sh;
+      if(va>ta){sh=vh;sw=vh*ta;sx=(vw-sw)/2;sy=0}else{sw=vw;sh=vw/ta;sx=0;sy=(vh-sh)/2}
+      ctx.drawImage(v,sx,sy,sw,sh,0,0,W,H)}
+    requestAnimationFrame(frame);
+  })();
+  var out=c.captureStream(30);
+  s.getAudioTracks().forEach(function(t){out.addTrack(t)});
+  return {stream:out,stop:function(){on=false;out.getVideoTracks().forEach(function(t){t.stop()});c.remove()}};
+}
 function countdown(n,cb){var c=$("count");c.hidden=false;(function step(k){if(k===0){c.hidden=true;cb();return}c.textContent=k;setTimeout(function(){step(k-1)},850)})(n)}
 function fmtTime(ms){var s=Math.floor(ms/1000);return String(Math.floor(s/60)).padStart(2,"0")+":"+String(s%60).padStart(2,"0")}
 
 $("recbtn").onclick=function(){
   if(state.rec&&state.rec.state==="recording"){stopRec();return}
-  if(!state.cam){state.cam=true;LS.set("sf_cam",true);applyView()}
-  startCam().then(function(s){
+  startCam().then(function(raw){
+    state.framed=framedStream(raw);var s=state.framed.stream;
     var mime=pickMime();
     if(mime===null){toast("Этот браузер не умеет записывать видео. Обновите iOS.");return}
     var opts={videoBitsPerSecond:10000000,audioBitsPerSecond:192000};if(mime)opts.mimeType=mime;
@@ -422,6 +449,7 @@ function stopRec(){
   play(false);clearInterval(state.timer);$("badge").hidden=true;
   $("recbtn").classList.remove("on");$("bar").classList.remove("hide");
   try{state.rec.stop()}catch(e){}
+  setTimeout(function(){if(state.framed){state.framed.stop();state.framed=null}},500);
 }
 function finishRec(){
   var blob=new Blob(state.chunks,{type:state.mime.split(";")[0]});
