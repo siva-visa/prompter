@@ -255,7 +255,7 @@ function esc(s){return s.replace(/[&<>"']/g,function(c){return{"&":"&amp;","<":"
 function words(s){return (s.match(/[A-Za-zА-Яа-яЁё0-9]+/g)||[]).length}
 function renderList(){
   var L=$("list");L.innerHTML="";
-  state.texts.filter(function(x){return !x.deleted}).sort(function(a,b){return (b.updated||0)-(a.updated||0)}).forEach(function(t){
+  state.texts.filter(function(x){return !x.deleted}).sort(function(a,b){return (a.title||"").localeCompare(b.title||"","ru",{numeric:true})}).forEach(function(t){
     var d=document.createElement("div");d.className="item";
     var w=words(t.body),min=Math.max(1,Math.round(w/130));
     d.innerHTML='<h3></h3><p></p><div class="meta"></div><div class="row"><button class="go">Читать</button><button class="ed">Изменить</button><button class="del danger">Удалить</button></div>';
