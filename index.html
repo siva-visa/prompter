@@ -41,6 +41,11 @@ h1{font-size:28px;margin:0;letter-spacing:-.02em}
 .item .go{background:var(--accent);color:#16130a;border-color:var(--accent);font-weight:600}
 .danger{color:var(--rec)}
 .hint{color:var(--dim);font-size:13px;line-height:1.5}
+.sync{display:flex;align-items:center;justify-content:space-between;gap:8px;flex-wrap:wrap;font-size:13px;color:var(--dim)}
+.sync button{padding:6px 10px;font-size:13px}
+#syncSt.ok{color:var(--ok)} #syncSt.err{color:var(--rec)}
+#qr{position:fixed;inset:0;background:rgba(0,0,0,.9);z-index:50;display:flex;flex-direction:column;align-items:center;justify-content:center;gap:14px;padding:24px;text-align:center}
+#qrBox{background:#fff;padding:14px;border-radius:12px}
 
 /* ---------- Редактор ---------- */
 #edit{position:fixed;inset:0;background:var(--bg);display:flex;flex-direction:column;gap:10px;padding:calc(env(safe-area-inset-top) + 12px) max(16px,env(safe-area-inset-right)) calc(env(safe-area-inset-bottom) + 12px) max(16px,env(safe-area-inset-left));z-index:20}
@@ -99,6 +104,7 @@ h1{font-size:28px;margin:0;letter-spacing:-.02em}
     <button id="importBtn">Открыть файлы .txt / .md</button>
     <input type="file" id="fileIn" accept=".txt,.md,text/plain,text/markdown" multiple hidden>
   </div>
+  <div class="sync"><span id="syncSt">Синхронизация не подключена</span><span class="row"><button id="syncBtn" hidden>Обновить</button><button id="qrBtn" hidden>Подключить телефон</button></span></div>
   <div class="list" id="list"></div>
   <p class="hint">Тексты хранятся только в этом телефоне. Строка с # в начале станет подзаголовком, [скобки] подсветятся жёлтым, (пометки в круглых скобках) будут мелкими серыми. Нажмите на текст во время чтения, чтобы поставить паузу, и проведите пальцем, чтобы отмотать.</p>
 </section>
@@ -154,6 +160,12 @@ h1{font-size:28px;margin:0;letter-spacing:-.02em}
 </section>
 
 <div id="msg" hidden></div>
+<section id="qr" hidden>
+  <div id="qrBox"></div>
+  <p class="hint" style="max-width:340px">Наведите камеру iPhone на код и откройте ссылку в Safari. Тексты появятся на телефоне сами. Код никому не показывайте: это ключ к вашим текстам.</p>
+  <button id="qrClose">Закрыть</button>
+</section>
+<script src="https://cdnjs.cloudflare.com/ajax/libs/qrcodejs/1.0.0/qrcode.min.js"></script>
 
 <script>
 (function(){
@@ -174,7 +186,67 @@ var state={
   stream:null, rec:null, chunks:[], recStart:0, blob:null, mime:"", timer:0, wake:null, editing:null
 };
 if(!Array.isArray(state.texts)||!state.texts.length){state.texts=[SAMPLE]}
-function saveTexts(){LS.set("sf_texts",state.texts)}
+function saveTexts(){LS.set("sf_texts",state.texts);scheduleSync()}
+
+/* ---------- синхронизация через закрытое хранилище GitHub ---------- */
+var API="https://api.github.com/repos/siva-visa/prompter-texts/contents/texts.json";
+var token=LS.get("sf_token",null);
+(function(){var m=location.hash.match(/^#k=([A-Za-z0-9_]+)/);
+  if(m){token=m[1];LS.set("sf_token",token);history.replaceState(null,"",location.pathname)}})();
+function setSt(t,c){var e=$("syncSt");e.textContent=t;e.className=c||""}
+function b64e(str){var b=new TextEncoder().encode(str),s="";for(var i=0;i<b.length;i+=8192)s+=String.fromCharCode.apply(null,b.subarray(i,i+8192));return btoa(s)}
+function b64d(b64){var bin=atob(b64.replace(/\s/g,"")),u=new Uint8Array(bin.length);for(var i=0;i<bin.length;i++)u[i]=bin.charCodeAt(i);return new TextDecoder().decode(u)}
+function gh(method,body){return fetch(API+(method==="GET"?"?t="+Date.now():""),{method:method,cache:"no-store",headers:{"Authorization":"Bearer "+token,"Accept":"application/vnd.github+json"},body:body?JSON.stringify(body):undefined})}
+function merge(local,remote){
+  var map={};
+  remote.forEach(function(t){map[t.id]=t});
+  local.forEach(function(t){if(t.id==="sample")return;var r=map[t.id];if(!r||(t.updated||0)>(r.updated||0))map[t.id]=t});
+  return Object.keys(map).map(function(k){return map[k]});
+}
+var syncing=false,again=false,syncT=0;
+function scheduleSync(){if(!token)return;clearTimeout(syncT);syncT=setTimeout(sync,800)}
+function sync(){
+  if(!token)return Promise.resolve();
+  if(syncing){again=true;return Promise.resolve()}
+  syncing=true;setSt("Синхронизация…");
+  var tries=0;
+  function attempt(){
+    return gh("GET").then(function(r){
+      if(r.status===404)return {list:[],sha:null};
+      if(r.status===401||r.status===403)throw {auth:true};
+      if(!r.ok)throw {};
+      return r.json().then(function(j){return {list:JSON.parse(b64d(j.content)||"[]"),sha:j.sha}});
+    }).then(function(rem){
+      var merged=merge(state.texts,rem.list);
+      var remStr=JSON.stringify(rem.list),newStr=JSON.stringify(merged);
+      var sample=state.texts.find(function(x){return x.id==="sample"&&!x.deleted});
+      state.texts=merged.length?merged:(sample?[sample]:[]);
+      LS.set("sf_texts",state.texts);renderList();
+      if(remStr===newStr)return;
+      var body={message:"Суфлёр: тексты",content:b64e(JSON.stringify(merged,null,1))};if(rem.sha)body.sha=rem.sha;
+      return gh("PUT",body).then(function(r){if(r.status===409||r.status===422){if(++tries<3)return attempt();throw {}}if(!r.ok)throw {}});
+    });
+  }
+  return attempt().then(function(){
+    var d=new Date();setSt("Синхронизировано "+String(d.getHours()).padStart(2,"0")+":"+String(d.getMinutes()).padStart(2,"0"),"ok");
+  }).catch(function(e){
+    setSt(e&&e.auth?"Ключ не подходит: подключите заново по QR-коду":"Нет связи, тексты сохранены в телефоне","err");
+  }).then(function(){syncing=false;if(again){again=false;scheduleSync()}});
+}
+function initSync(){
+  $("syncBtn").hidden=!token;$("qrBtn").hidden=!token||/iPhone|iPad|Android/.test(navigator.userAgent);
+  if(token)sync();
+}
+$("syncBtn").onclick=function(){sync()};
+$("qrBtn").onclick=function(){
+  var box=$("qrBox");box.innerHTML="";
+  var url=location.origin+location.pathname+"#k="+token;
+  if(window.QRCode){new QRCode(box,{text:url,width:260,height:260,correctLevel:QRCode.CorrectLevel.M})}
+  else box.textContent="Не загрузилась библиотека QR. Обновите страницу.";
+  $("qr").hidden=false;
+};
+$("qrClose").onclick=function(){$("qr").hidden=true;$("qrBox").innerHTML=""};
+document.addEventListener("visibilitychange",function(){if(!document.hidden&&token&&$("pr").hidden)sync()});
 
 function toast(t,ms){var m=$("msg");m.textContent=t;m.hidden=false;clearTimeout(toast._t);toast._t=setTimeout(function(){m.hidden=true},ms||2600)}
 function esc(s){return s.replace(/[&<>"']/g,function(c){return{"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;","'":"&#39;"}[c]})}
@@ -183,7 +255,7 @@ function esc(s){return s.replace(/[&<>"']/g,function(c){return{"&":"&amp;","<":"
 function words(s){return (s.match(/[A-Za-zА-Яа-яЁё0-9]+/g)||[]).length}
 function renderList(){
   var L=$("list");L.innerHTML="";
-  state.texts.slice().sort(function(a,b){return (b.updated||0)-(a.updated||0)}).forEach(function(t){
+  state.texts.filter(function(x){return !x.deleted}).sort(function(a,b){return (b.updated||0)-(a.updated||0)}).forEach(function(t){
     var d=document.createElement("div");d.className="item";
     var w=words(t.body),min=Math.max(1,Math.round(w/130));
     d.innerHTML='<h3></h3><p></p><div class="meta"></div><div class="row"><button class="go">Читать</button><button class="ed">Изменить</button><button class="del danger">Удалить</button></div>';
@@ -194,7 +266,7 @@ function renderList(){
     d.querySelector(".ed").onclick=function(){openEditor(t)};
     var del=d.querySelector(".del");
     del.onclick=function(){
-      if(del.dataset.sure){state.texts=state.texts.filter(function(x){return x.id!==t.id});saveTexts();renderList();}
+      if(del.dataset.sure){t.deleted=true;t.body="";t.updated=Date.now();saveTexts();renderList();}
       else{del.dataset.sure=1;del.textContent="Точно удалить?";setTimeout(function(){if(del.isConnected){delete del.dataset.sure;del.textContent="Удалить"}},3000)}
     };
     L.appendChild(d);
@@ -382,6 +454,7 @@ function releaseWake(){try{state.wake&&state.wake.release()}catch(e){}state.wake
 document.addEventListener("visibilitychange",function(){if(!document.hidden&&!PR.hidden)keepAwake()});
 
 renderList();
+initSync();
 })();
 </script>
 </body>
