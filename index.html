@@ -54,12 +54,14 @@ h1{font-size:28px;margin:0;letter-spacing:-.02em}
 
 /* ---------- Суфлёр ---------- */
 #pr{position:fixed;inset:0;background:#000;overflow:hidden;z-index:10;touch-action:none}
-#cam{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;transform:scaleX(-1)}
+#cam{position:absolute;left:0;top:0;width:2px;height:2px;opacity:0;pointer-events:none}
+#view{position:absolute;inset:0;width:100%;height:100%;object-fit:contain;transform:scaleX(-1);background:#000}
+#res{position:absolute;right:max(12px,env(safe-area-inset-right));bottom:calc(env(safe-area-inset-bottom) + 190px);font-size:11px;color:var(--dim);background:rgba(0,0,0,.5);padding:2px 8px;border-radius:99px;pointer-events:none}
 #shade{position:absolute;left:0;right:0;top:0;height:var(--zone,48%);background:linear-gradient(rgba(0,0,0,.82) 75%,rgba(0,0,0,0));pointer-events:none}
 #pr.nocam #shade,#pr.v-small #shade,#pr.v-hide #shade{background:none}
-#pr.v-small #cam{inset:auto;right:max(12px,env(safe-area-inset-right));top:calc(var(--zone,48%) + 8px);width:84px;height:150px;border-radius:14px;border:1px solid rgba(255,255,255,.25);z-index:2}
-@media (orientation:landscape){#pr.v-small #cam{width:150px;height:84px}}
-#pr.v-hide #cam{inset:auto;left:0;top:0;width:2px;height:2px;opacity:0}
+#pr.v-small #view{inset:auto;right:max(12px,env(safe-area-inset-right));top:calc(var(--zone,48%) + 8px);width:96px;height:170px;border-radius:14px;border:1px solid rgba(255,255,255,.25);z-index:2}
+@media (orientation:landscape){#pr.v-small #view{width:170px;height:96px}}
+#pr.v-hide #view{inset:auto;left:0;top:0;width:2px;height:2px;opacity:0}
 #safeProbe{position:absolute;top:0;left:0;width:0;height:env(safe-area-inset-top,0px);pointer-events:none}
 #zone{position:absolute;left:0;right:0;top:0;height:var(--zone,48%);overflow:hidden;
   -webkit-mask-image:linear-gradient(transparent 0,#000 calc(env(safe-area-inset-top) + 8px),#000 78%,transparent);
@@ -126,6 +128,8 @@ h1{font-size:28px;margin:0;letter-spacing:-.02em}
 <!-- Экран суфлёра -->
 <section id="pr" hidden>
   <video id="cam" playsinline muted autoplay></video>
+  <canvas id="view" width="1080" height="1920"></canvas>
+  <div id="res" hidden></div>
   <div id="safeProbe"></div>
   <div id="shade"></div>
   <div id="zone"><div id="text"></div></div>
@@ -141,6 +145,7 @@ h1{font-size:28px;margin:0;letter-spacing:-.02em}
     <div class="ctl sec">
       <div class="grp"><span class="cap">Высота</span><button id="znDn">▲</button><button id="znUp">▼</button></div>
       <button id="camBtn">Я: окошко</button>
+      <button id="fmtBtn">Кадр: как камера</button>
       <button id="mirBtn">Зеркало</button>
     </div>
     <div class="ctl main">
@@ -186,7 +191,7 @@ updated:0};
 var state={
   texts:LS.get("sf_texts",null),
   speed:LS.get("sf_speed",5), fs:LS.get("sf_fs",34), zone:LS.get("sf_zone",48),
-  cam:true, view:LS.get("sf_view","small"), mirror:false,
+  cam:true, view:LS.get("sf_view","small"), crop:LS.get("sf_crop",false), mirror:false,
   cur:null, y:0, playing:false, last:0, raf:0,
   stream:null, rec:null, chunks:[], recStart:0, blob:null, mime:"", timer:0, wake:null, editing:null
 };
@@ -328,6 +333,7 @@ function applyView(){
   PR.style.setProperty("--mk",(startY()+state.fs*0.69-5)+"px");
   $("spdV").textContent=state.speed;
   $("camBtn").textContent="Я: "+{full:"весь экран",small:"окошко",hide:"скрыть"}[state.view];
+  $("fmtBtn").textContent="Кадр: "+(state.crop?"9:16":"как камера");
   PR.classList.remove("v-full","v-small","v-hide");PR.classList.add("v-"+state.view);
   $("mirBtn").style.borderColor=state.mirror?"var(--accent)":"";
   draw();
@@ -380,6 +386,7 @@ $("camBtn").onclick=function(){
   var order=["small","hide","full"];state.view=order[(order.indexOf(state.view)+1)%3];LS.set("sf_view",state.view);applyView();
   if(state.view!=="hide")startCam().catch(function(){});
 };
+$("fmtBtn").onclick=function(){if(state.rec&&state.rec.state==="recording")return;state.crop=!state.crop;LS.set("sf_crop",state.crop);applyView()};
 $("hideBtn").onclick=function(){$("bar").classList.toggle("hide")};
 $("exitBtn").onclick=closePrompter;
 window.addEventListener("resize",applyView);
@@ -388,40 +395,45 @@ window.addEventListener("resize",applyView);
 function startCam(){
   if(state.stream)return Promise.resolve(state.stream);
   if(!navigator.mediaDevices||!navigator.mediaDevices.getUserMedia){toast("Камера здесь недоступна. Откройте суфлёр в Safari.");return Promise.reject()}
-  var portrait=window.innerHeight>window.innerWidth;
   return navigator.mediaDevices.getUserMedia({
-    video:{facingMode:"user",width:{ideal:portrait?1080:1920},height:{ideal:portrait?1920:1080},frameRate:{ideal:30}},
+    video:{facingMode:"user",width:{ideal:1920},height:{ideal:1080},frameRate:{ideal:30}},
     audio:{echoCancellation:false,autoGainControl:false,noiseSuppression:true}
-  }).then(function(s){state.stream=s;var v=$("cam");v.srcObject=s;v.play().catch(function(){});return s})
+  }).then(function(s){state.stream=s;var v=$("cam");v.srcObject=s;v.play().catch(function(){});startLoop();return s})
    .catch(function(err){toast("Нет доступа к камере. Разрешите камеру и микрофон для этого сайта в настройках Safari.",5000);throw err});
 }
-function stopCam(){if(state.stream){state.stream.getTracks().forEach(function(t){t.stop()});state.stream=null;$("cam").srcObject=null}}
+function stopCam(){if(state.stream){state.stream.getTracks().forEach(function(t){t.stop()});state.stream=null;$("cam").srcObject=null;$("res").hidden=true}}
 function pickMime(){
   var c=["video/mp4;codecs=avc1.640028,mp4a.40.2","video/mp4;codecs=avc1","video/mp4","video/webm;codecs=vp9,opus","video/webm"];
   if(!window.MediaRecorder)return null;
   for(var i=0;i<c.length;i++){if(MediaRecorder.isTypeSupported&&MediaRecorder.isTypeSupported(c[i]))return c[i]}
   return "";
 }
-/* Кадр для записи: 9:16, если телефон стоит вертикально, 16:9, если лежит. */
-function framedStream(s){
-  var v=$("cam"),portrait=window.innerHeight>=window.innerWidth;
-  var W=portrait?1080:1920,H=portrait?1920:1080;
-  var c=document.createElement("canvas");c.width=W;c.height=H;
-  c.style.cssText="position:fixed;left:-4px;top:0;width:2px;height:2px;opacity:0;pointer-events:none";
-  if(!c.captureStream||!window.requestAnimationFrame)return {stream:s,stop:function(){}};
-  document.body.appendChild(c);
-  var ctx=c.getContext("2d"),on=true;
+/* Камера рисуется в #view без обрезки: что видно на экране, то и пишется.
+   «как камера» = весь кадр фронталки; «9:16» = вырезать вертикальный кадр по центру. */
+var loopOn=false;
+function startLoop(){
+  if(loopOn)return;loopOn=true;
+  var v=$("cam"),c=$("view"),ctx=c.getContext("2d"),shown="";
   (function frame(){
-    if(!on)return;
+    if(!state.stream){loopOn=false;return}
     var vw=v.videoWidth,vh=v.videoHeight;
-    if(vw&&vh){var ta=W/H,va=vw/vh,sx,sy,sw,sh;
-      if(va>ta){sh=vh;sw=vh*ta;sx=(vw-sw)/2;sy=0}else{sw=vw;sh=vw/ta;sx=0;sy=(vh-sh)/2}
-      ctx.drawImage(v,sx,sy,sw,sh,0,0,W,H)}
+    if(vw&&vh){
+      var sx=0,sy=0,sw=vw,sh=vh;
+      if(state.crop){var portrait=window.innerHeight>=window.innerWidth,ta=portrait?9/16:16/9,va=vw/vh;
+        if(va>ta){sw=Math.round(vh*ta);sx=Math.round((vw-sw)/2)}else{sh=Math.round(vw/ta);sy=Math.round((vh-sh)/2)}}
+      if(c.width!==sw||c.height!==sh){c.width=sw;c.height=sh}
+      ctx.drawImage(v,sx,sy,sw,sh,0,0,sw,sh);
+      var lbl=sw+"×"+sh;if(lbl!==shown){shown=lbl;$("res").textContent="кадр "+lbl;$("res").hidden=false}
+    }
     requestAnimationFrame(frame);
   })();
+}
+function framedStream(s){
+  var c=$("view");
+  if(!c.captureStream)return {stream:s,stop:function(){}};
   var out=c.captureStream(30);
   s.getAudioTracks().forEach(function(t){out.addTrack(t)});
-  return {stream:out,stop:function(){on=false;out.getVideoTracks().forEach(function(t){t.stop()});c.remove()}};
+  return {stream:out,stop:function(){out.getVideoTracks().forEach(function(t){t.stop()})}};
 }
 function countdown(n,cb){var c=$("count");c.hidden=false;(function step(k){if(k===0){c.hidden=true;cb();return}c.textContent=k;setTimeout(function(){step(k-1)},850)})(n)}
 function fmtTime(ms){var s=Math.floor(ms/1000);return String(Math.floor(s/60)).padStart(2,"0")+":"+String(s%60).padStart(2,"0")}
