@@ -98,6 +98,18 @@ h1{font-size:28px;margin:0;letter-spacing:-.02em}
 #done video{max-width:100%;max-height:55vh;border-radius:14px;background:#000}
 #done .row{justify-content:center}
 #msg{position:fixed;left:50%;bottom:calc(env(safe-area-inset-bottom) + 110px);transform:translateX(-50%);background:var(--panel);border:1px solid var(--line);padding:10px 14px;border-radius:12px;font-size:14px;z-index:40;max-width:90%;text-align:center}
+/* ---------- Только текст (1.6) ---------- */
+#pr.ro #view,#pr.ro #shade,#pr.ro #bar,#pr.ro #res,#pr.ro #badge{display:none!important}
+#pr.ro #zone{-webkit-mask-image:linear-gradient(transparent 0,#000 calc(env(safe-area-inset-top) + 8px),#000 88%,transparent);mask-image:linear-gradient(transparent 0,#000 calc(env(safe-area-inset-top) + 8px),#000 88%,transparent)}
+#pr.ro #paused{top:auto;bottom:calc(env(safe-area-inset-bottom) + 14px);transform:translateX(-50%)}
+
+/* ---------- Поверх камеры (1.6) ---------- */
+#pip{position:fixed;inset:0;background:rgba(0,0,0,.94);z-index:35;display:flex;flex-direction:column;gap:14px;align-items:center;justify-content:center;padding:calc(env(safe-area-inset-top) + 16px) max(18px,env(safe-area-inset-right)) calc(env(safe-area-inset-bottom) + 16px) max(18px,env(safe-area-inset-left));text-align:center}
+#pip h2{margin:0;font-size:22px}
+#pip video{width:100%;max-width:420px;aspect-ratio:16/9;background:#000;border-radius:12px;border:1px solid var(--line)}
+#pip .hint{max-width:420px}
+#pip ol{max-width:420px;text-align:left;color:var(--fg);font-size:15px;line-height:1.5;margin:0;padding-left:22px}
+#pipProg{font-variant-numeric:tabular-nums;color:var(--accent)}
 @media (prefers-reduced-motion:reduce){*{transition:none!important}}
 </style>
 </head>
@@ -115,7 +127,7 @@ h1{font-size:28px;margin:0;letter-spacing:-.02em}
   </div>
   <div class="sync"><span id="syncSt">Синхронизация не подключена</span><span class="row"><button id="syncBtn" hidden>Обновить</button><button id="qrBtn" hidden>Подключить телефон</button></span></div>
   <div class="list" id="list"></div>
-  <p class="hint">Тексты хранятся только в этом телефоне. Строка с # в начале станет подзаголовком, [скобки] подсветятся жёлтым, (пометки в круглых скобках) будут мелкими серыми. Нажмите на текст во время чтения, чтобы поставить паузу, и проведите пальцем, чтобы отмотать.</p>
+  <p class="hint">«Текст» открывает текст на весь экран без камеры и кнопок (двойное касание: выход). Отмотайте текст пальцем до нужного места и нажмите запись: съёмка пойдёт с этого места. Строка с # в начале станет подзаголовком, [скобки] подсветятся жёлтым, (пометки в круглых скобках) будут мелкими серыми. Нажмите на текст во время чтения, чтобы поставить паузу, и проведите пальцем, чтобы отмотать.</p>
 </section>
 
 <!-- Редактор -->
@@ -151,6 +163,10 @@ h1{font-size:28px;margin:0;letter-spacing:-.02em}
       <button id="fmtBtn">Кадр: как камера</button>
       <button id="mirBtn">Зеркало</button>
     </div>
+    <div class="ctl sec">
+      <button id="roBtn">Только текст</button>
+      <button id="pipBtn">Поверх камеры (синематик)</button>
+    </div>
     <div class="ctl main">
       <button id="exitBtn">Назад</button>
       <button id="restartBtn" aria-label="В начало">⟲</button>
@@ -172,6 +188,24 @@ h1{font-size:28px;margin:0;letter-spacing:-.02em}
   <p class="hint" style="text-align:center;max-width:420px">В меню выберите «Сохранить в Файлы» → iCloud Drive → Суфлёр → Видео: так видео само окажется на Mac с названием текста. Сохраняйте каждый дубль сразу: после закрытия этого окна видео пропадёт.</p>
 </section>
 
+<!-- Текст поверх обычной Камеры: видео с бегущим текстом в окошке «картинка в картинке» -->
+<section id="pip" hidden>
+  <h2>Текст поверх камеры</h2>
+  <p class="hint" id="pipInfo"></p>
+  <div class="row" id="pipSpd"><span class="cap" style="align-self:center">Скорость</span><button id="pSpdDn">−</button><span class="val" id="pSpdV" style="align-self:center">5</span><button id="pSpdUp">+</button></div>
+  <button class="primary" id="pipMake">Подготовить окошко</button>
+  <div id="pipProg" hidden></div>
+  <video id="pipVid" playsinline muted autopictureinpicture hidden></video>
+  <button class="primary" id="pipOpen" hidden>Открыть окошко</button>
+  <ol id="pipSteps" hidden>
+    <li>Окошко с текстом появится поверх экрана.</li>
+    <li>Смахните вверх и откройте Камеру → «Киноэффект», фронтальная камера.</li>
+    <li>Включите запись, потом нажмите ▶ в окошке. Пауза и перемотка на 15 секунд там же.</li>
+    <li>Окошко можно растянуть двумя пальцами и перетащить к камере.</li>
+  </ol>
+  <button id="pipClose">Закрыть</button>
+</section>
+
 <div id="msg" hidden></div>
 <section id="qr" hidden>
   <div id="qrBox"></div>
@@ -179,6 +213,7 @@ h1{font-size:28px;margin:0;letter-spacing:-.02em}
   <button id="qrClose">Закрыть</button>
 </section>
 <script src="https://cdnjs.cloudflare.com/ajax/libs/qrcodejs/1.0.0/qrcode.min.js"></script>
+<script src="https://cdn.jsdelivr.net/npm/mp4-muxer@5.1.3/build/mp4-muxer.min.js"></script>
 
 <script>
 (function(){
@@ -271,7 +306,7 @@ function renderList(){
   state.texts.filter(function(x){return !x.deleted}).sort(function(a,b){return (a.shot?1:0)-(b.shot?1:0)||(a.title||"").localeCompare(b.title||"","ru",{numeric:true})}).forEach(function(t){
     var d=document.createElement("div");d.className="item";
     var w=words(t.body),min=Math.max(1,Math.round(w/130));
-    d.innerHTML='<h3></h3><p></p><div class="meta"></div><div class="row"><button class="go">Читать</button><button class="sh">Снято</button><button class="ed">Изменить</button><button class="del danger">Удалить</button></div>';
+    d.innerHTML='<h3></h3><p></p><div class="meta"></div><div class="row"><button class="go">Читать</button><button class="rd">Текст</button><button class="sh">Снято</button><button class="ed">Изменить</button><button class="del danger">Удалить</button></div>';
     d.querySelector("h3").textContent=t.title||"Без названия";
     d.querySelector("p").textContent=t.body.replace(/^#+\s*/gm,"").replace(/\s+/g," ").slice(0,200);
     var meta=d.querySelector(".meta");meta.textContent=w+" слов · около "+min+" мин";
@@ -279,6 +314,7 @@ function renderList(){
     var sh=d.querySelector(".sh");sh.textContent=t.shot?"Не снято":"✓ Снято";
     sh.onclick=function(){markShot(t,!t.shot)};
     d.querySelector(".go").onclick=function(){openPrompter(t)};
+    d.querySelector(".rd").onclick=function(){openPrompter(t,true)};
     d.querySelector(".ed").onclick=function(){openEditor(t)};
     var del=d.querySelector(".del");
     del.onclick=function(){
@@ -339,7 +375,8 @@ function fmt(body){
 var T=$("text"),PR=$("pr");
 function applyView(){
   PR.style.setProperty("--fs",state.fs+"px");
-  PR.style.setProperty("--zone",state.zone+"%");
+  PR.style.setProperty("--zone",(state.ro?100:state.zone)+"%");
+  PR.classList.toggle("ro",!!state.ro);
   PR.style.setProperty("--mk",(startY()+state.fs*0.69-5)+"px");
   $("spdV").textContent=state.speed;
   $("camBtn").textContent="Я: "+{full:"весь экран",small:"окошко",hide:"скрыть"}[state.view];
@@ -363,25 +400,41 @@ function play(on){
   $("playBtn").textContent=on?"❚❚":"▶";
   $("paused").hidden=on||state.y<=0;
 }
-function openPrompter(t){
-  state.cur=t;state.y=0;
+function openPrompter(t,ro){
+  state.cur=t;state.y=0;state.ro=!!ro;state.fromLib=!!ro;state.recFrom=0;
   T.innerHTML=fmt(t.body);
   $("lib").hidden=true;PR.hidden=false;
   applyView();play(false);
-  if(state.view!=="hide")startCam().catch(function(){});
+  if(!state.ro&&state.view!=="hide")startCam().catch(function(){});
+  if(state.ro)toast("Касание: пуск и пауза. Палец: листать. Двойное касание: выход",3500);
   keepAwake();
 }
 function closePrompter(){
   if(state.rec&&state.rec.state==="recording"){toast("Сначала остановите запись");return}
-  play(false);stopCam();PR.hidden=true;$("lib").hidden=false;releaseWake();
+  play(false);stopCam();state.ro=false;PR.classList.remove("ro");PR.hidden=true;$("lib").hidden=false;releaseWake();
+}
+/* «Только текст»: весь экран под текст, без камеры и кнопок. Двойное касание: назад. */
+function enterRO(){
+  if(state.rec&&state.rec.state==="recording")return;
+  state.ro=true;stopCam();applyView();
+  toast("Касание: пуск и пауза. Палец: листать. Двойное касание: выход",3500);
+}
+function exitRO(){
+  play(false);
+  if(state.fromLib){closePrompter();return}
+  state.ro=false;applyView();
+  if(state.view!=="hide")startCam().catch(function(){});
 }
 
 /* касание: пауза, свайп: перемотка */
-var touch=null;
+var touch=null,lastTap=0;
 $("zone").addEventListener("pointerdown",function(e){touch={y:e.clientY,y0:state.y,moved:false,was:state.playing};if(state.playing)play(false)});
 window.addEventListener("pointermove",function(e){if(!touch)return;var dy=e.clientY-touch.y;if(Math.abs(dy)>6)touch.moved=true;if(touch.moved){state.y=Math.max(0,touch.y0-dy);draw()}});
 window.addEventListener("pointerup",function(){if(!touch)return;var t=touch;touch=null;
-  if(t.moved){if(t.was)play(true);else $("paused").hidden=state.y<=0}else play(!t.was)});
+  if(t.moved){lastTap=0;if(t.was)play(true);else $("paused").hidden=state.y<=0;return}
+  var now=Date.now();
+  if(state.ro&&now-lastTap<380){lastTap=0;exitRO();return}
+  lastTap=now;play(!t.was)});
 
 $("playBtn").onclick=function(){play(!state.playing)};
 $("restartBtn").onclick=function(){state.y=0;play(false);draw()};
@@ -398,6 +451,7 @@ $("camBtn").onclick=function(){
 };
 $("fmtBtn").onclick=function(){if(state.rec&&state.rec.state==="recording")return;state.crop=!state.crop;LS.set("sf_crop",state.crop);applyView()};
 $("hideBtn").onclick=function(){$("bar").classList.toggle("hide")};
+$("roBtn").onclick=function(){state.fromLib=false;enterRO()};
 $("exitBtn").onclick=closePrompter;
 window.addEventListener("resize",applyView);
 
@@ -459,7 +513,8 @@ $("recbtn").onclick=function(){
     state.rec=rec;state.chunks=[];state.mime=rec.mimeType||mime||"video/mp4";
     rec.ondataavailable=function(e){if(e.data&&e.data.size)state.chunks.push(e.data)};
     rec.onstop=finishRec;
-    state.y=0;draw();
+    state.recFrom=state.y;draw(); /* 1.6: запись идёт с того места, куда отмотан текст */
+    $("paused").hidden=true;
     $("recbtn").classList.add("on");$("bar").classList.add("hide");
     rec.start(1000);state.recStart=Date.now();
     $("badge").hidden=false;$("badge").textContent="● 00:00";
@@ -497,8 +552,119 @@ $("saveBtn").onclick=function(){
   }
 };
 $("shotBtn").onclick=function(){if(state.cur&&state.cur.id!=="sample"){markShot(state.cur,true)}$("shotBtn").textContent="✓ Снято";};
-$("againBtn").onclick=function(){$("done").hidden=true;state.y=0;draw()};
+$("againBtn").onclick=function(){$("done").hidden=true;state.y=state.recFrom||0;draw();if(state.y>0)toast("Текст вернулся туда, откуда начинали дубль. ⟲ в начало")};
 $("toLibBtn").onclick=function(){$("done").hidden=true;closePrompter()};
+
+/* ---------- Поверх камеры (1.6) ----------
+   Браузер не может включить «Киноэффект». Поэтому текст превращается в короткое видео
+   (бегущие строки), и оно играет в окошке «картинка в картинке» поверх обычной Камеры. */
+var PW=960,PH=540,PFPS=24,PFS=46,pipUrl=null;
+function pipLines(body,ctx){
+  var maxW=PW-80,lines=[],F={p:"600 "+PFS+"px -apple-system,Helvetica,Arial,sans-serif",
+    n:"italic 500 "+Math.round(PFS*0.68)+"px -apple-system,Helvetica,Arial,sans-serif",
+    l:"700 "+Math.round(PFS*0.5)+"px -apple-system,Helvetica,Arial,sans-serif"};
+  var LH={p:PFS*1.32,n:PFS*0.9,l:PFS*0.8};
+  body.split(/\n/).forEach(function(line){
+    var s=line.trim();if(!s)return;
+    s=s.replace(/^>\s?/,"").replace(/\*\*/g,"");
+    var toks=[];
+    if(/^#+\s*/.test(s)){s.replace(/^#+\s*/,"").toUpperCase().split(/\s+/).forEach(function(w){toks.push({t:w,k:"l",c:"#ffd23f"})})}
+    else s.split(/(\([^)]*\))/).forEach(function(part){
+      if(!part)return;
+      var inner=part.replace(/^\(|\)$/g,"");
+      var note=/^\(.*\)$/.test(part)&&(/^(в кадре|пауза|показать|b-roll|вставка|титр|пометка)/i.test(inner)||inner.length>25);
+      var hl=false;
+      part.split(/\s+/).forEach(function(w){if(!w)return;
+        if(note){toks.push({t:w,k:"n",c:"#8d93a3"});return}
+        if(w.indexOf("[")>=0)hl=true;
+        toks.push({t:w,k:"p",c:hl?"#ffd23f":"#f4f1ea"});
+        if(w.indexOf("]")>=0)hl=false});
+    });
+    if(!toks.length)return;
+    var kind=toks[0].k==="l"?"l":(toks.every(function(t){return t.k==="n"})?"n":"p");
+    var cur=null,x=0;
+    toks.forEach(function(tk){
+      ctx.font=F[tk.k];var w=ctx.measureText(tk.t).width,sp=ctx.measureText(" ").width;
+      if(!cur||(x+w>maxW&&cur.items.length)){cur={k:kind,items:[]};lines.push(cur);x=0}
+      cur.items.push({t:tk.t,x:x,f:F[tk.k],c:tk.c});x+=w+sp;
+    });
+    cur.gap=PFS*0.35;
+  });
+  var y=0;lines.forEach(function(l){l.y=y;y+=LH[l.k]+(l.gap||0)});
+  return {lines:lines,h:y};
+}
+function pipDraw(ctx,L,off){
+  ctx.fillStyle="#000";ctx.fillRect(0,0,PW,PH);
+  var top=40;ctx.textBaseline="top";
+  for(var i=0;i<L.lines.length;i++){var l=L.lines[i],y=top+l.y-off;
+    if(y<-PFS*1.5)continue;if(y>PH)break;
+    for(var j=0;j<l.items.length;j++){var it=l.items[j];ctx.font=it.f;ctx.fillStyle=it.c;ctx.fillText(it.t,40+it.x,y)}}
+  ctx.fillStyle="#ffd23f";ctx.beginPath();ctx.arc(16,top+PFS*0.66,7,0,7);ctx.fill();
+}
+function pipInfo(){
+  var c=document.createElement("canvas").getContext("2d"),L=pipLines(state.cur.body,c);
+  var from=state.y>5&&T.scrollHeight?L.h*state.y/T.scrollHeight:0;
+  var pps=state.speed*PFS*0.11,dur=2+(Math.max(0,L.h-from-PFS))/pps+2;
+  $("pSpdV").textContent=state.speed;
+  $("pipInfo").textContent="«"+(state.cur.title||"")+"»"+(from?" с того места, куда отмотан текст":"")+". Видео-подсказка на "+fmtTime(dur*1000)+".";
+  return {L:L,from:from,pps:pps,dur:dur};
+}
+function pipReset(){
+  var v=$("pipVid");v.pause();v.removeAttribute("src");v.load();v.hidden=true;
+  if(pipUrl){URL.revokeObjectURL(pipUrl);pipUrl=null}
+  $("pipOpen").hidden=true;$("pipSteps").hidden=true;$("pipProg").hidden=true;$("pipMake").hidden=false;$("pipMake").disabled=false;
+}
+$("pipBtn").onclick=function(){
+  if(state.rec&&state.rec.state==="recording")return;
+  play(false);pipReset();pipInfo();$("pip").hidden=false;
+};
+$("pSpdUp").onclick=function(){state.speed=Math.min(20,state.speed+1);LS.set("sf_speed",state.speed);applyView();pipReset();pipInfo()};
+$("pSpdDn").onclick=function(){state.speed=Math.max(1,state.speed-1);LS.set("sf_speed",state.speed);applyView();pipReset();pipInfo()};
+$("pipClose").onclick=function(){
+  var v=$("pipVid");try{if(document.pictureInPictureElement)document.exitPictureInPicture()}catch(e){}
+  pipReset();$("pip").hidden=true;
+};
+$("pipMake").onclick=function(){
+  if(!window.VideoEncoder||!window.VideoFrame||!window.Mp4Muxer){toast("Этот iPhone не умеет готовить окошко. Нужна iOS 17 или новее.",5000);return}
+  var I=pipInfo(),cv=document.createElement("canvas");cv.width=PW;cv.height=PH;var ctx=cv.getContext("2d");
+  var total=Math.ceil(I.dur*PFPS),btn=$("pipMake"),prog=$("pipProg");
+  btn.disabled=true;prog.hidden=false;prog.textContent="Готовлю… 0%";
+  var muxer=new Mp4Muxer.Muxer({target:new Mp4Muxer.ArrayBufferTarget(),video:{codec:"avc",width:PW,height:PH,frameRate:PFPS},fastStart:"in-memory"});
+  var failed=null;
+  var enc=new VideoEncoder({output:function(ch,meta){muxer.addVideoChunk(ch,meta)},error:function(e){failed=e}});
+  enc.configure({codec:"avc1.42001f",width:PW,height:PH,bitrate:700000,framerate:PFPS});
+  var i=0;
+  (function step(){
+    if(failed){prog.textContent="Не получилось: "+(failed.message||failed);btn.disabled=false;return}
+    var until=Math.min(total,i+48);
+    if(enc.encodeQueueSize>20){setTimeout(step,5);return}
+    for(;i<until;i++){
+      var t=i/PFPS,off=I.from+Math.max(0,t-2)*I.pps;
+      pipDraw(ctx,I.L,Math.min(off,I.L.h));
+      var fr=new VideoFrame(cv,{timestamp:Math.round(i*1e6/PFPS),duration:Math.round(1e6/PFPS)});
+      enc.encode(fr,{keyFrame:i%(PFPS*2)===0});fr.close();
+    }
+    prog.textContent="Готовлю… "+Math.round(i/total*100)+"%";
+    if(i<total){setTimeout(step,0);return}
+    enc.flush().then(function(){
+      muxer.finalize();
+      var blob=new Blob([muxer.target.buffer],{type:"video/mp4"});
+      pipUrl=URL.createObjectURL(blob);var v=$("pipVid");v.src=pipUrl;v.hidden=false;v.load();
+      prog.textContent="Готово";btn.hidden=true;$("pipOpen").hidden=false;$("pipSteps").hidden=false;
+    }).catch(function(e){prog.textContent="Не получилось: "+(e&&e.message||e);btn.disabled=false});
+  })();
+};
+$("pipOpen").onclick=function(){
+  var v=$("pipVid");v.muted=true;v.currentTime=0;
+  var p=v.play();if(p&&p.catch)p.catch(function(){});
+  var ok=function(){setTimeout(function(){v.pause();v.currentTime=0},300);toast("Окошко открыто. Теперь откройте Камеру",4000)};
+  var fail=function(){toast("Окошко не открылось. Нажмите на видео, потом на значок «картинка в картинке».",6000);v.controls=true};
+  try{
+    if(v.webkitSupportsPresentationMode&&v.webkitSupportsPresentationMode("picture-in-picture")){v.webkitSetPresentationMode("picture-in-picture");ok()}
+    else if(v.requestPictureInPicture){v.requestPictureInPicture().then(ok,fail)}
+    else fail();
+  }catch(e){fail()}
+};
 
 /* ---------- экран не гаснет ---------- */
 function keepAwake(){try{if(navigator.wakeLock)navigator.wakeLock.request("screen").then(function(w){state.wake=w}).catch(function(){})}catch(e){}}
