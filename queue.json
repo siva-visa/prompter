@@ -29,14 +29,18 @@
    "source_video": "02 Работодатель обещал спонсорство 1.4.mp4",
    "source_caption": "02 Работодатель обещал спонсорство 1.2 подпись.md",
    "source_cover": "02 Работодатель обещал спонсорство 2.0 обложка.png",
-   "status": "publishing",
+   "status": "published",
    "key": "02 Работодатель обещал спонсорство",
    "order": [
     0,
     2
    ],
    "added": "2026-12-04 20:43",
-   "locked_at": "2026-12-05 15:53"
+   "locked_at": "2026-12-05 15:53",
+   "published_at_melbourne": "2026-12-05 15:57",
+   "instagram_url": "https://www.instagram.com/reel/DgjeFS1hgqc/",
+   "instagram_media_id": "17919471846511695",
+   "youtube_url": "https://youtube.com/shorts/Hvzt9MOOQ_0"
   },
   {
    "video_url": "https://github.com/siva-visa/prompter/releases/download/reels/reel-03-ce704a35.mp4",
