@@ -91,14 +91,18 @@
    "source_video": "05 Я хотела сдаться 1.4.mp4",
    "source_caption": "05 Я хотела сдаться 1.2 подпись.md",
    "source_cover": "05 Я хотела сдаться 2.0 обложка.png",
-   "status": "publishing",
+   "status": "published",
    "key": "05 Я хотела сдаться",
    "order": [
     0,
     5
    ],
    "added": "2026-12-04 20:59",
-   "locked_at": "2026-12-05 20:53"
+   "locked_at": "2026-12-05 20:53",
+   "published_at_melbourne": "2026-12-05 20:56",
+   "instagram_url": "https://www.instagram.com/reel/DgkAXZOhg9k/",
+   "instagram_media_id": "18091085906707880",
+   "youtube_url": "https://youtube.com/shorts/4f1e03hxRJo"
   },
   {
    "video_url": "https://github.com/siva-visa/prompter/releases/download/reels/reel-07-eafa2d1a.mp4",
