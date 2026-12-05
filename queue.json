@@ -71,13 +71,14 @@
    "source_video": "04 7 попыток сдать английский 1.4.mp4",
    "source_caption": "04 7 попыток сдать английский 1.2 подпись.md",
    "source_cover": "04 7 попыток сдать английский 2.0 обложка.png",
-   "status": "queued",
+   "status": "publishing",
    "key": "04 7 попыток сдать английский",
    "order": [
     0,
     4
    ],
-   "added": "2026-12-04 20:59"
+   "added": "2026-12-04 20:59",
+   "locked_at": "2026-12-05 19:53"
   },
   {
    "video_url": "https://github.com/siva-visa/prompter/releases/download/reels/reel-05-b0a255b9.mp4",
