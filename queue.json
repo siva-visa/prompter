@@ -71,14 +71,18 @@
    "source_video": "04 7 попыток сдать английский 1.4.mp4",
    "source_caption": "04 7 попыток сдать английский 1.2 подпись.md",
    "source_cover": "04 7 попыток сдать английский 2.0 обложка.png",
-   "status": "publishing",
+   "status": "published",
    "key": "04 7 попыток сдать английский",
    "order": [
     0,
     4
    ],
    "added": "2026-12-04 20:59",
-   "locked_at": "2026-12-05 19:53"
+   "locked_at": "2026-12-05 19:53",
+   "published_at_melbourne": "2026-12-05 19:55",
+   "instagram_url": "https://www.instagram.com/reel/Dgj5QhJIaMz/",
+   "instagram_media_id": "18452115352193596",
+   "youtube_url": "https://youtube.com/shorts/X6fSApIOHvA"
   },
   {
    "video_url": "https://github.com/siva-visa/prompter/releases/download/reels/reel-05-b0a255b9.mp4",
