@@ -175,14 +175,18 @@
       "source_video": "10 Я до сих пор не верю 1.4.mp4",
       "source_caption": "10 Я до сих пор не верю 1.2 подпись.md",
       "source_cover": "10 Я до сих пор не верю 2.0 обложка.png",
-      "status": "publishing",
+      "status": "published",
       "key": "10 Я до сих пор не верю",
       "order": [
         0,
         10
       ],
       "added": "2026-12-04 20:59",
-      "locked_at": "2026-12-07 17:53"
+      "locked_at": "2026-12-07 17:53",
+      "published_at_melbourne": "2026-12-07 17:55",
+      "instagram_url": "https://www.instagram.com/reel/Dgo1Jdfqa1l/",
+      "instagram_media_id": "18132711628850606",
+      "youtube_note": "YouTube 429: исчерпана дневная квота загрузок видео (Video Uploads per day) проекта Composio, Shorts не загружен, нужно загрузить позже"
     },
     {
       "video_url": "https://github.com/siva-visa/prompter/releases/download/reels/reel-11-fa2e7104.mp4",
