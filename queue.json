@@ -133,13 +133,14 @@
       "source_video": "08 Сколько мы тратим на продукты 1.4.mp4",
       "source_caption": "08 Сколько мы тратим на продукты 1.2 подпись.md",
       "source_cover": "08 Сколько мы тратим на продукты 2.0 обложка.png",
-      "status": "queued",
+      "status": "publishing",
       "key": "08 Сколько мы тратим на продукты",
       "order": [
         0,
         8
       ],
-      "added": "2026-12-04 20:59"
+      "added": "2026-12-04 20:59",
+      "locked_at": "2026-12-07 15:52"
     },
     {
       "video_url": "https://github.com/siva-visa/prompter/releases/download/reels/reel-09-f960d1ab.mp4",
