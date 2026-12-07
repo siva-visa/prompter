@@ -155,14 +155,18 @@
       "source_video": "09 Финны молчат в лифте 1.4.mp4",
       "source_caption": "09 Финны молчат в лифте 1.2 подпись.md",
       "source_cover": "09 Финны молчат в лифте 2.0 обложка.png",
-      "status": "publishing",
+      "status": "published",
       "key": "09 Финны молчат в лифте",
       "order": [
         0,
         9
       ],
       "added": "2026-12-04 20:59",
-      "locked_at": "2026-12-07 16:53"
+      "locked_at": "2026-12-07 16:53",
+      "published_at_melbourne": "2026-12-07 16:56",
+      "instagram_url": "https://www.instagram.com/reel/DgouhNhsQu4/",
+      "instagram_media_id": "18030369521871405",
+      "youtube_note": "YouTube не загружен: 429 quotaExceeded, дневной лимит загрузок (Video Uploads per day) у проекта Composio исчерпан"
     },
     {
       "video_url": "https://github.com/siva-visa/prompter/releases/download/reels/reel-10-3f07c6bb.mp4",
