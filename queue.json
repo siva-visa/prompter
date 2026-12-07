@@ -175,13 +175,14 @@
       "source_video": "10 Я до сих пор не верю 1.4.mp4",
       "source_caption": "10 Я до сих пор не верю 1.2 подпись.md",
       "source_cover": "10 Я до сих пор не верю 2.0 обложка.png",
-      "status": "queued",
+      "status": "publishing",
       "key": "10 Я до сих пор не верю",
       "order": [
         0,
         10
       ],
-      "added": "2026-12-04 20:59"
+      "added": "2026-12-04 20:59",
+      "locked_at": "2026-12-07 17:53"
     },
     {
       "video_url": "https://github.com/siva-visa/prompter/releases/download/reels/reel-11-fa2e7104.mp4",
