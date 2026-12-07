@@ -113,14 +113,18 @@
       "source_video": "07 В Австралии мне впервые показали фак 1.4.mp4",
       "source_caption": "07 В Австралии мне впервые показали фак 1.2 подпись.md",
       "source_cover": "07 В Австралии мне впервые показали фак 2.0 обложка.png",
-      "status": "publishing",
+      "status": "published",
       "key": "07 В Австралии мне впервые показали фак",
       "order": [
         0,
         7
       ],
       "added": "2026-12-04 20:59",
-      "locked_at": "2026-12-07 13:52"
+      "locked_at": "2026-12-07 13:52",
+      "published_at_melbourne": "2026-12-07 13:56",
+      "instagram_url": "https://www.instagram.com/reel/DgoZ8Q7gIQm/",
+      "instagram_media_id": "18139923415729110",
+      "youtube_url": "https://youtube.com/shorts/0hhPYJf_EI4"
     },
     {
       "video_url": "https://github.com/siva-visa/prompter/releases/download/reels/reel-08-7065da59.mp4",
