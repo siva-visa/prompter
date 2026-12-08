@@ -240,14 +240,18 @@
       "source_video": "13 Экзамен в 3 часа ночи 1.3.mp4",
       "source_caption": "13 Экзамен в 3 часа ночи 1.2 подпись.md",
       "source_cover": "13 Экзамен в 3 часа ночи 2.0 обложка.png",
-      "status": "publishing",
+      "status": "published",
       "key": "13 Экзамен в 3 часа ночи",
       "order": [
         0,
         13
       ],
       "added": "2026-12-04 20:59",
-      "locked_at": "2026-12-08 16:52"
+      "locked_at": "2026-12-08 16:52",
+      "published_at_melbourne": "2026-12-08 16:56",
+      "instagram_url": "https://www.instagram.com/reel/DgrTSOIJNEs/",
+      "instagram_media_id": "18508704262099765",
+      "youtube_note": "YouTube не загружен: ошибка 429, исчерпана дневная квота загрузок Google API у приложения Composio (Video Uploads per day). Нужно загрузить Shorts позже."
     },
     {
       "video_url": "https://github.com/siva-visa/prompter/releases/download/reels/reel-14-0ad39e7b.mp4",
