@@ -219,14 +219,18 @@
       "source_video": "12 Северное сияние и подтверждение 1.3.mp4",
       "source_caption": "12 Северное сияние и подтверждение 1.2 подпись.md",
       "source_cover": "12 Северное сияние и подтверждение 2.0 обложка.png",
-      "status": "publishing",
+      "status": "published",
       "key": "12 Северное сияние и подтверждение",
       "order": [
         0,
         12
       ],
       "added": "2026-12-04 20:59",
-      "locked_at": "2026-12-08 15:52"
+      "locked_at": "2026-12-08 15:52",
+      "published_at_melbourne": "2026-12-08 15:56",
+      "instagram_url": "https://www.instagram.com/reel/DgrMd4zh3Ad/",
+      "instagram_media_id": "18114641087223177",
+      "youtube_url": "https://youtube.com/shorts/1etWBWpAGnw"
     },
     {
       "video_url": "https://github.com/siva-visa/prompter/releases/download/reels/reel-13-4574bad1.mp4",
