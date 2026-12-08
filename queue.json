@@ -272,7 +272,8 @@
    "published_at_melbourne": "2026-12-08 17:56",
    "instagram_url": "https://www.instagram.com/reel/DgraKBfOP1T/",
    "instagram_media_id": "18114684104230327",
-   "youtube_note": "YouTube не загружен: 429, превышена дневная квота загрузок (Video Uploads per day) у API-проекта Composio. Нужно залить Shorts вручную или повторить позже."
+   "youtube_note": "YouTube не загружен: 429, превышена дневная квота загрузок (Video Uploads per day) у API-проекта Composio. Нужно залить Shorts вручную или повторить позже.",
+   "mac_synced": true
   },
   {
    "video_url": "https://github.com/siva-visa/prompter/releases/download/reels/reel-15-5753a4e9.mp4",
