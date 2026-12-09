@@ -339,13 +339,14 @@
       "source_video": "15 4000 сообщений работодателям 1.3.mp4",
       "source_caption": "15 4000 сообщений работодателям 1.2 подпись.md",
       "source_cover": "15 4000 сообщений работодателям 2.0 обложка.png",
-      "status": "queued",
+      "status": "publishing",
       "key": "15 4000 сообщений работодателям",
       "order": [
         0,
         15
       ],
-      "added": "2026-12-04 20:59"
+      "added": "2026-12-04 20:59",
+      "locked_at": "2026-12-09 17:53"
     },
     {
       "video_url": "https://github.com/siva-visa/prompter/releases/download/reels/reel-16-ab40039f.mp4",
