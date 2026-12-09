@@ -132,14 +132,17 @@
    "source_video": "06 Повтор 2 Сколько приглашений на ПМЖ 1.0.mp4",
    "source_caption": "06 Повтор 2 Сколько приглашений на ПМЖ 1.0 подпись.md",
    "source_cover": "06 Повтор 2 Сколько приглашений на ПМЖ 1.0 обложка.png",
-   "status": "publishing",
+   "status": "published",
    "key": "06 Повтор 2 Сколько приглашений на ПМЖ",
    "order": [
     0,
     6
    ],
    "added": "2026-12-09 12:59",
-   "locked_at": "2026-12-09 15:54"
+   "published_at_melbourne": "2026-12-09 15:55",
+   "instagram_url": "https://www.instagram.com/reel/Dgtw90QTr3R/",
+   "instagram_media_id": "17987185977066855",
+   "youtube_note": "YouTube: 429, дневная квота загрузок проекта исчерпана, Shorts не загружен"
   },
   {
    "video_url": "https://github.com/siva-visa/prompter/releases/download/reels/reel-07-eafa2d1a.mp4",
