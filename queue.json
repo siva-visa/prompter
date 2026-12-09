@@ -29,14 +29,17 @@
    "source_video": "01 Повтор 1 Кого пригласили на ПМЖ 1.0.mp4",
    "source_caption": "01 Повтор 1 Кого пригласили на ПМЖ 1.0 подпись.md",
    "source_cover": "01 Повтор 1 Кого пригласили на ПМЖ 1.0 обложка.png",
-   "status": "publishing",
+   "status": "published",
    "key": "01 Повтор 1 Кого пригласили на ПМЖ",
    "order": [
     0,
     1
    ],
    "added": "2026-12-09 12:59",
-   "locked_at": "2026-12-09 13:53"
+   "published_at_melbourne": "2026-12-09 13:56",
+   "instagram_url": "https://www.instagram.com/reel/Dgtjd1gh-L7/",
+   "instagram_media_id": "18124751225043836",
+   "youtube_note": "YouTube 429: превышена дневная квота загрузок проекта (Video Uploads per day), Shorts не загружен"
   },
   {
    "video_url": "https://github.com/siva-visa/prompter/releases/download/reels/reel-02-569619ae.mp4",
