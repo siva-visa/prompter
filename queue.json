@@ -29,13 +29,14 @@
    "source_video": "01 Повтор 1 Кого пригласили на ПМЖ 1.0.mp4",
    "source_caption": "01 Повтор 1 Кого пригласили на ПМЖ 1.0 подпись.md",
    "source_cover": "01 Повтор 1 Кого пригласили на ПМЖ 1.0 обложка.png",
-   "status": "queued",
+   "status": "publishing",
    "key": "01 Повтор 1 Кого пригласили на ПМЖ",
    "order": [
     0,
     1
    ],
-   "added": "2026-12-09 12:59"
+   "added": "2026-12-09 12:59",
+   "locked_at": "2026-12-09 13:53"
   },
   {
    "video_url": "https://github.com/siva-visa/prompter/releases/download/reels/reel-02-569619ae.mp4",
