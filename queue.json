@@ -257,14 +257,17 @@
       "source_video": "11 Повтор 3 Такого бума на ПМЖ я не видела 1.0.mp4",
       "source_caption": "11 Повтор 3 Такого бума на ПМЖ я не видела 1.0 подпись.md",
       "source_cover": "11 Повтор 3 Такого бума на ПМЖ я не видела 1.0 обложка.png",
-      "status": "publishing",
+      "status": "published",
       "key": "11 Повтор 3 Такого бума на ПМЖ я не видела",
       "order": [
         0,
         11
       ],
       "added": "2026-12-09 12:59",
-      "locked_at": "2026-12-09 16:53"
+      "published_at_melbourne": "2026-12-09 16:55",
+      "instagram_url": "https://www.instagram.com/reel/Dgt33WENTui/",
+      "instagram_media_id": "18109685039637418",
+      "youtube_note": "YouTube 429: исчерпана дневная квота загрузки видео проекта (Video Uploads per day). Shorts не загружены."
     },
     {
       "video_url": "https://github.com/siva-visa/prompter/releases/download/reels/reel-12-64c49444.mp4",
