@@ -423,14 +423,17 @@
       "source_video": "18 Тревожный сигнал от работодателя 1.3.mp4",
       "source_caption": "18 Тревожный сигнал от работодателя 1.2 подпись.md",
       "source_cover": "18 Тревожный сигнал от работодателя 2.0 обложка.png",
-      "status": "publishing",
+      "status": "published",
       "key": "18 Тревожный сигнал от работодателя",
       "order": [
         0,
         18
       ],
       "added": "2026-12-04 20:59",
-      "locked_at": "2026-12-10 17:54"
+      "published_at_melbourne": "2026-12-10 17:57",
+      "instagram_url": "https://www.instagram.com/reel/DgwjfZ1BR5V/",
+      "instagram_media_id": "18012959813991330",
+      "youtube_note": "YouTube: 429, дневная квота загрузок проекта исчерпана (Video Uploads per day). Shorts не загружен."
     },
     {
       "video_url": "https://github.com/siva-visa/prompter/releases/download/reels/reel-19-c823dd22.mp4",
