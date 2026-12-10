@@ -363,13 +363,14 @@
    "source_video": "16 Повтор Эти профессии получают ПМЖ 1.0.mp4",
    "source_caption": "16 Повтор Эти профессии получают ПМЖ 1.0 подпись.md",
    "source_cover": "16 Повтор Эти профессии получают ПМЖ 1.0 обложка.png",
-   "status": "queued",
+   "status": "publishing",
    "key": "16 Повтор Эти профессии получают ПМЖ",
    "order": [
     0,
     16
    ],
-   "added": "2026-12-09 12:59"
+   "added": "2026-12-09 12:59",
+   "locked_at": "2026-12-10 13:54"
   },
   {
    "video_url": "https://github.com/siva-visa/prompter/releases/download/reels/reel-16-1a94afdf.mp4",
