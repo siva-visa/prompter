@@ -485,14 +485,17 @@
    "source_video": "21 Повтор Твоя профессия в списке 1.0.mp4",
    "source_caption": "21 Повтор Твоя профессия в списке 1.0 подпись.md",
    "source_cover": "21 Повтор Твоя профессия в списке 1.0 обложка.png",
-   "status": "publishing",
+   "status": "published",
    "key": "21 Повтор Твоя профессия в списке",
    "order": [
     0,
     21
    ],
    "added": "2026-12-09 12:59",
-   "locked_at": "2026-12-11 16:54"
+   "published_at_melbourne": "2026-12-11 16:54",
+   "instagram_url": "https://www.instagram.com/reel/DgzBbQpPiKj/",
+   "instagram_media_id": "17984932833169104",
+   "youtube_note": "YouTube 429: дневная квота загрузок проекта исчерпана (Video Uploads per day)"
   },
   {
    "video_url": "https://github.com/siva-visa/prompter/releases/download/reels/reel-21-13bebdba.mp4",
