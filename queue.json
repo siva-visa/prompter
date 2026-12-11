@@ -465,14 +465,18 @@
    "source_video": "20 Платили за учёбу ради переезда 1.3.mp4",
    "source_caption": "20 Платили за учёбу ради переезда 1.2 подпись.md",
    "source_cover": "20 Платили за учёбу ради переезда 2.0 обложка.png",
-   "status": "publishing",
+   "status": "published",
    "key": "20 Платили за учёбу ради переезда",
    "order": [
     0,
     20
    ],
    "added": "2026-12-04 20:59",
-   "locked_at": "2026-12-11 15:53"
+   "locked_at": "2026-12-11 15:53",
+   "published_at_melbourne": "2026-12-11 15:55",
+   "instagram_url": "https://www.instagram.com/reel/Dgy6rd-Ph9_/",
+   "instagram_media_id": "18134939605699314",
+   "youtube_note": "YouTube 429: дневная квота загрузок проекта исчерпана, Shorts не загружен"
   },
   {
    "video_url": "https://github.com/siva-visa/prompter/releases/download/reels/reel-21-279fa02c.mp4",
