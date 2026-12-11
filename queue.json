@@ -446,14 +446,17 @@
    "source_video": "19 Мой дневник 2024 года 1.3.mp4",
    "source_caption": "19 Мой дневник 2024 года 1.2 подпись.md",
    "source_cover": "19 Мой дневник 2024 года 2.0 обложка.png",
-   "status": "publishing",
+   "status": "published",
    "key": "19 Мой дневник 2024 года",
    "order": [
     0,
     19
    ],
    "added": "2026-12-04 20:59",
-   "locked_at": "2026-12-11 13:54"
+   "published_at_melbourne": "2026-12-11 13:56",
+   "instagram_url": "https://www.instagram.com/reel/Dgys1Nmh4ob/",
+   "instagram_media_id": "17975803944188615",
+   "youtube_note": "YouTube 429: дневная квота загрузок видео исчерпана, Shorts не загружен"
   },
   {
    "video_url": "https://github.com/siva-visa/prompter/releases/download/reels/reel-20-1876f3e4.mp4",
