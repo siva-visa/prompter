@@ -485,13 +485,14 @@
    "source_video": "21 Повтор Твоя профессия в списке 1.0.mp4",
    "source_caption": "21 Повтор Твоя профессия в списке 1.0 подпись.md",
    "source_cover": "21 Повтор Твоя профессия в списке 1.0 обложка.png",
-   "status": "queued",
+   "status": "publishing",
    "key": "21 Повтор Твоя профессия в списке",
    "order": [
     0,
     21
    ],
-   "added": "2026-12-09 12:59"
+   "added": "2026-12-09 12:59",
+   "locked_at": "2026-12-11 16:54"
   },
   {
    "video_url": "https://github.com/siva-visa/prompter/releases/download/reels/reel-21-13bebdba.mp4",
