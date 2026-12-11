@@ -465,13 +465,14 @@
    "source_video": "20 Платили за учёбу ради переезда 1.3.mp4",
    "source_caption": "20 Платили за учёбу ради переезда 1.2 подпись.md",
    "source_cover": "20 Платили за учёбу ради переезда 2.0 обложка.png",
-   "status": "queued",
+   "status": "publishing",
    "key": "20 Платили за учёбу ради переезда",
    "order": [
     0,
     20
    ],
-   "added": "2026-12-04 20:59"
+   "added": "2026-12-04 20:59",
+   "locked_at": "2026-12-11 15:53"
   },
   {
    "video_url": "https://github.com/siva-visa/prompter/releases/download/reels/reel-21-279fa02c.mp4",
