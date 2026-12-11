@@ -101,6 +101,8 @@ h1{font-size:28px;margin:0;letter-spacing:-.02em}
 /* ---------- Только текст (1.6) ---------- */
 #pr.ro #view,#pr.ro #shade,#pr.ro #bar,#pr.ro #res,#pr.ro #badge{display:none!important}
 #pr.ro #zone{-webkit-mask-image:linear-gradient(transparent 0,#000 calc(env(safe-area-inset-top) + 8px),#000 88%,transparent);mask-image:linear-gradient(transparent 0,#000 calc(env(safe-area-inset-top) + 8px),#000 88%,transparent)}
+#roBack{display:none;position:absolute;top:calc(env(safe-area-inset-top) + 10px);right:max(12px,env(safe-area-inset-right));z-index:6;background:rgba(23,26,34,.85);border:1px solid rgba(255,255,255,.2);border-radius:99px;padding:10px 16px;font-size:16px;min-height:44px}
+#pr.ro #roBack{display:block}
 #pr.ro #paused{top:auto;bottom:calc(env(safe-area-inset-bottom) + 14px);transform:translateX(-50%)}
 
 /* ---------- Поверх камеры (1.6) ---------- */
@@ -127,7 +129,7 @@ h1{font-size:28px;margin:0;letter-spacing:-.02em}
   </div>
   <div class="sync"><span id="syncSt">Синхронизация не подключена</span><span class="row"><button id="syncBtn" hidden>Обновить</button><button id="qrBtn" hidden>Подключить телефон</button></span></div>
   <div class="list" id="list"></div>
-  <p class="hint">«Текст» открывает текст на весь экран без камеры и кнопок (двойное касание: выход). Отмотайте текст пальцем до нужного места и нажмите запись: съёмка пойдёт с этого места. Строка с # в начале станет подзаголовком, [скобки] подсветятся жёлтым, (пометки в круглых скобках) будут мелкими серыми. Нажмите на текст во время чтения, чтобы поставить паузу, и проведите пальцем, чтобы отмотать.</p>
+  <p class="hint">«Текст» открывает текст на весь экран без камеры и кнопок (выход: кнопка «← Назад» вверху справа). Отмотайте текст пальцем до нужного места и нажмите запись: съёмка пойдёт с этого места. Строка с # в начале станет подзаголовком, [скобки] подсветятся жёлтым, (пометки в круглых скобках) будут мелкими серыми. Нажмите на текст во время чтения, чтобы поставить паузу, и проведите пальцем, чтобы отмотать.</p>
 </section>
 
 <!-- Редактор -->
@@ -148,6 +150,7 @@ h1{font-size:28px;margin:0;letter-spacing:-.02em}
   <div id="safeProbe"></div>
   <div id="shade"></div>
   <div id="zone"><div id="text"></div></div>
+  <button id="roBack" type="button">← Назад</button>
   <div id="marker"></div>
   <div id="paused" hidden>пауза · нажмите на текст</div>
   <div id="badge" hidden>● 00:00</div>
@@ -406,7 +409,7 @@ function openPrompter(t,ro){
   $("lib").hidden=true;PR.hidden=false;
   applyView();play(false);
   if(!state.ro&&state.view!=="hide")startCam().catch(function(){});
-  if(state.ro)toast("Касание: пуск и пауза. Палец: листать. Двойное касание: выход",3500);
+  if(state.ro)toast("Касание: пуск и пауза. Палец: листать. Выход: кнопка «Назад» вверху",3500);
   keepAwake();
 }
 function closePrompter(){
@@ -417,7 +420,7 @@ function closePrompter(){
 function enterRO(){
   if(state.rec&&state.rec.state==="recording")return;
   state.ro=true;stopCam();applyView();
-  toast("Касание: пуск и пауза. Палец: листать. Двойное касание: выход",3500);
+  toast("Касание: пуск и пауза. Палец: листать. Выход: кнопка «Назад» вверху",3500);
 }
 function exitRO(){
   play(false);
@@ -453,6 +456,8 @@ $("fmtBtn").onclick=function(){if(state.rec&&state.rec.state==="recording")retur
 $("hideBtn").onclick=function(){$("bar").classList.toggle("hide")};
 $("roBtn").onclick=function(){state.fromLib=false;enterRO()};
 $("exitBtn").onclick=closePrompter;
+$("roBack").addEventListener("pointerdown",function(e){e.stopPropagation()});
+$("roBack").onclick=function(e){e.stopPropagation();touch=null;exitRO()};
 window.addEventListener("resize",applyView);
 
 /* ---------- камера и запись ---------- */
