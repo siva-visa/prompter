@@ -504,13 +504,14 @@
    "source_video": "21 Я больше не хочу лабрадора 1.3.mp4",
    "source_caption": "21 Я больше не хочу лабрадора 1.2 подпись.md",
    "source_cover": "21 Я больше не хочу лабрадора 2.0 обложка.png",
-   "status": "queued",
+   "status": "publishing",
    "key": "21 Я больше не хочу лабрадора",
    "order": [
     0,
     21
    ],
-   "added": "2026-12-04 20:59"
+   "added": "2026-12-04 20:59",
+   "locked_at": "2026-12-11 17:52"
   },
   {
    "video_url": "https://github.com/siva-visa/prompter/releases/download/reels/reel-22-8fb13c9d.mp4",
