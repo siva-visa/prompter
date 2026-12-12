@@ -607,13 +607,14 @@
    "source_video": "23 Почему Мельбурн, а не Сидней 1.7.mp4",
    "source_caption": "23 Почему Мельбурн, а не Сидней 1.2 подпись.md",
    "source_cover": "23 Почему Мельбурн, а не Сидней 2.0 обложка.png",
-   "status": "queued",
+   "status": "publishing",
    "key": "23 Почему Мельбурн, а не Сидней",
    "order": [
     0,
     23
    ],
-   "added": "2026-12-04 20:59"
+   "added": "2026-12-04 20:59",
+   "locked_at": "2026-12-12 15:54"
   },
   {
    "video_url": "https://github.com/siva-visa/prompter/releases/download/reels/reel-24-c01d1d35.mp4",
