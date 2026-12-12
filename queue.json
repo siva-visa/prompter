@@ -627,14 +627,19 @@
    "source_video": "24 Первые недели я почти не выходила 1.3.mp4",
    "source_caption": "24 Первые недели я почти не выходила 1.2 подпись.md",
    "source_cover": "24 Первые недели я почти не выходила 2.0 обложка.png",
-   "status": "publishing",
+   "status": "published",
    "key": "24 Первые недели я почти не выходила",
    "order": [
     0,
     24
    ],
    "added": "2026-12-04 20:59",
-   "locked_at": "2026-12-12 16:54"
+   "locked_at": "2026-12-12 16:54",
+   "published_at_melbourne": "2026-12-12 16:56",
+   "instagram_url": "https://www.instagram.com/reel/Dg1mQ2nhrO1/",
+   "instagram_media_id": "18132565285879175",
+   "youtube_url": "https://youtube.com/shorts/QAGeoZ0T1WM",
+   "youtube_note": "Обложка Shorts не ставилась: у элемента нет frame_url. Канал подтвержден по ответу загрузки."
   },
   {
    "video_url": "https://github.com/siva-visa/prompter/releases/download/reels/reel-25-6a788178.mp4",
