@@ -648,14 +648,19 @@
    "source_video": "25 Такой роскоши в Финляндии не было 1.3.mp4",
    "source_caption": "25 Такой роскоши в Финляндии не было 1.2 подпись.md",
    "source_cover": "25 Такой роскоши в Финляндии не было 2.0 обложка.png",
-   "status": "publishing",
+   "status": "published",
    "key": "25 Такой роскоши в Финляндии не было",
    "order": [
     0,
     25
    ],
    "added": "2026-12-04 20:59",
-   "locked_at": "2026-12-12 17:53"
+   "locked_at": "2026-12-12 17:53",
+   "published_at_melbourne": "2026-12-12 17:54",
+   "instagram_url": "https://www.instagram.com/reel/Dg1tEQJKlqQ/",
+   "instagram_media_id": "18123208867957516",
+   "youtube_url": "https://youtube.com/shorts/iCyoPlXC1CE",
+   "youtube_note": "Обложка Shorts не поставлена: квота YouTube API исчерпана (403). Видео загружено на канал emiliiazemskova."
   },
   {
    "video_url": "https://github.com/siva-visa/prompter/releases/download/reels/reel-26-933870f5.mp4",
