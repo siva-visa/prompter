@@ -587,14 +587,18 @@
    "source_video": "22 Уехала от дождей Финляндии 1.3.mp4",
    "source_caption": "22 Уехала от дождей Финляндии 1.2 подпись.md",
    "source_cover": "22 Уехала от дождей Финляндии 2.0 обложка.png",
-   "status": "publishing",
+   "status": "published",
    "key": "22 Уехала от дождей Финляндии",
    "order": [
     0,
     22
    ],
    "added": "2026-12-04 20:59",
-   "locked_at": "2026-12-12 13:53"
+   "published_at_melbourne": "2026-12-12 13:56",
+   "instagram_url": "https://www.instagram.com/reel/Dg1R3XyJo-f/",
+   "instagram_media_id": "18118987640163681",
+   "youtube_url": "https://youtube.com/shorts/9v5Wk46XsjI",
+   "youtube_note": "Обложка Shorts (первый кадр) не поставлена: квота YouTube API исчерпана (403)"
   },
   {
    "video_url": "https://github.com/siva-visa/prompter/releases/download/reels/reel-23-f487d615.mp4",
