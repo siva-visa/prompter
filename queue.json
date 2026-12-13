@@ -694,14 +694,18 @@
    "source_video": "26 Повтор Нашла работодателя не выезжая 1.0.mp4",
    "source_caption": "26 Повтор Нашла работодателя не выезжая 1.0 подпись.md",
    "source_cover": "26 Повтор Нашла работодателя не выезжая 1.0 обложка.png",
-   "status": "publishing",
+   "status": "published",
    "key": "26 Повтор Нашла работодателя не выезжая",
    "order": [
     0,
     26
    ],
    "added": "2026-12-09 12:59",
-   "locked_at": "2026-12-13 15:54"
+   "published_at_melbourne": "2026-12-13 15:55",
+   "instagram_url": "https://www.instagram.com/reel/Dg4EKv9h4aq/",
+   "instagram_media_id": "17956473375347439",
+   "youtube_url": "https://youtube.com/shorts/dN9AL79ms2M",
+   "youtube_note": "обложка Shorts не поставлена: YouTube API quota exceeded (403)"
   },
   {
    "video_url": "https://github.com/siva-visa/prompter/releases/download/reels/reel-27-0429dff0.mp4",
