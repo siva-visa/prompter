@@ -694,13 +694,14 @@
    "source_video": "26 Повтор Нашла работодателя не выезжая 1.0.mp4",
    "source_caption": "26 Повтор Нашла работодателя не выезжая 1.0 подпись.md",
    "source_cover": "26 Повтор Нашла работодателя не выезжая 1.0 обложка.png",
-   "status": "queued",
+   "status": "publishing",
    "key": "26 Повтор Нашла работодателя не выезжая",
    "order": [
     0,
     26
    ],
-   "added": "2026-12-09 12:59"
+   "added": "2026-12-09 12:59",
+   "locked_at": "2026-12-13 15:54"
   },
   {
    "video_url": "https://github.com/siva-visa/prompter/releases/download/reels/reel-27-0429dff0.mp4",
