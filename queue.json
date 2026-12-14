@@ -777,16 +777,15 @@
    "source_video": "30 Как австралийцы сбегают от зимы 1.3.mp4",
    "source_caption": "30 Как австралийцы сбегают от зимы 1.2 подпись.md",
    "source_cover": "30 Как австралийцы сбегают от зимы 2.0 обложка.png",
-   "status": "publishing",
+   "status": "problem",
    "key": "30 Как австралийцы сбегают от зимы",
    "order": [
     0,
     30
    ],
    "added": "2026-12-04 20:59",
-   "attempts": 1,
-   "note": "2026-12-14 15:55 Instagram POST /me/media вернул 500 unknown error (code 1) 3 раза подряд, YouTube не загружался",
-   "locked_at": "2026-12-14 16:53"
+   "attempts": 2,
+   "note": "2026-12-14 16:55 Instagram POST /me/media снова 500 unknown error (code 1), с cover_url и без него, обе попытки с trial_params. 2 неудачные попытки, YouTube не загружался. Вероятно проблема с самим видеофайлом."
   },
   {
    "video_url": "https://github.com/siva-visa/prompter/releases/download/reels/reel-31-018f1e2b.mp4",
