@@ -768,7 +768,8 @@
    "instagram_url": "https://www.instagram.com/reel/Dg6bdUUOgjH/",
    "instagram_media_id": "18661531957017721",
    "youtube_url": "https://youtube.com/shorts/yc7hIMpWfCo",
-   "youtube_note": "Канал проверен по ответу загрузки (UCirYrMRfEx2yRlJ5_tt-Ebw). Обложка Shorts не поставлена: нет frame_url в очереди."
+   "youtube_note": "Канал проверен по ответу загрузки (UCirYrMRfEx2yRlJ5_tt-Ebw). Обложка Shorts не поставлена: нет frame_url в очереди.",
+   "mac_synced": true
   },
   {
    "video_url": "https://github.com/siva-visa/prompter/releases/download/reels/reel-30-d665eda2.mp4",
@@ -816,7 +817,26 @@
     0,
     31
    ],
-   "added": "2026-12-09 12:59"
+   "added": "2026-12-09 12:59",
+   "format": "repeat"
+  },
+  {
+   "video_url": "https://github.com/siva-visa/prompter/releases/download/reels/reel-33-88f33cba.mp4",
+   "cover_url": "https://github.com/siva-visa/prompter/releases/download/reels/reel-33-88f33cba.jpg",
+   "caption": "Карина честно рассказала, что было самым сложным после переезда к партнёру-немцу: ожидания.\n\nМужчина должен всё обеспечивать? А он говорит: давай, работай.\n\nСогласны с Кариной? Пишите в комментариях.\n\nПолное видео «Миграция не всегда идёт по плану: история Карины» на моём YouTube, ссылка в профиле.\n\nПереезд в Австралию. Пишите нам.\n\nБольше про переезд и жизнь в Австралии в моём блоге @emiliiazemskova 🇦🇺\n\n#австралия #переездвавстралию #жизньвавстралии #эмиграция",
+   "source_video": "33 Славянские ожидания и муж-немец 1.4.mp4",
+   "source_caption": "33 Славянские ожидания и муж-немец 1.2 подпись.md",
+   "source_cover": "33 Славянские ожидания и муж-немец 2.0 обложка.png",
+   "status": "queued",
+   "frame_url": "https://github.com/siva-visa/prompter/releases/download/reels/reel-33-88f33cba-frame.jpg",
+   "key": "33 Славянские ожидания и муж-немец",
+   "order": [
+    0,
+    33
+   ],
+   "added": "2026-12-14 17:54",
+   "format": "cut",
+   "source_youtube_id": "ShNpfwjjW9c"
   },
   {
    "video_url": "https://github.com/siva-visa/prompter/releases/download/reels/reel-36-b65912ac.mp4",
@@ -831,7 +851,9 @@
     0,
     36
    ],
-   "added": "2026-12-04 20:59"
+   "added": "2026-12-04 20:59",
+   "format": "cut",
+   "source_youtube_id": "ejuCEKeXqw8"
   },
   {
    "video_url": "https://github.com/siva-visa/prompter/releases/download/reels/reel-36-338dc6bc.mp4",
@@ -846,7 +868,8 @@
     0,
     36
    ],
-   "added": "2026-12-09 12:59"
+   "added": "2026-12-09 12:59",
+   "format": "repeat"
   },
   {
    "video_url": "https://github.com/siva-visa/prompter/releases/download/reels/mem-01-48b02166.mp4",
@@ -861,7 +884,8 @@
     1,
     1
    ],
-   "added": "2026-12-04 20:59"
+   "added": "2026-12-04 20:59",
+   "format": "meme"
   }
  ]
 }
