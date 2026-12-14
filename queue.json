@@ -1042,6 +1042,23 @@
    ],
    "added": "2026-12-14 17:54",
    "format": "meme"
+  },
+  {
+   "video_url": "https://github.com/siva-visa/prompter/releases/download/reels/mem-04-f8976306.mp4",
+   "cover_url": "https://github.com/siva-visa/prompter/releases/download/reels/mem-04-f8976306.jpg",
+   "caption": "«How are you going?» Я начинаю рассказывать про свою жизнь, а это было просто «привет» 😅\n\nНа самом деле австралийцы не ждут подробного ответа. Это вежливое приветствие, как «как оно?». Правильно ответить коротко: «Good, thanks! How are you?» и всё.\n\nПервое время я честно рассказывала кассирам, как у меня дела. Теперь отвечаю как местная 😄\n\nА вас что удивило в австралийском английском? 👇\n\nПереезд в Австралию. Пишите нам.\n\nПодписывайтесь, если хотите знать, какая Австралия на самом деле. Больше про переезд и жизнь в Австралии в моём блоге @emiliiazemskova 🇦🇺\n\n#австралия #английский #жизньвавстралии #переездвавстралию #мем",
+   "source_video": "Мем 04 How are you going 1.0.mp4",
+   "source_caption": "Мем 04 How are you going 1.0 подпись.md",
+   "source_cover": "Мем 04 How are you going 1.0 обложка.jpg",
+   "status": "queued",
+   "frame_url": "https://github.com/siva-visa/prompter/releases/download/reels/mem-04-f8976306-frame.jpg",
+   "key": "Мем 04 How are you going",
+   "order": [
+    1,
+    4
+   ],
+   "added": "2026-12-14 17:54",
+   "format": "meme"
   }
  ]
 }
