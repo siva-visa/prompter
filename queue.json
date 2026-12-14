@@ -1269,6 +1269,23 @@
    ],
    "added": "2026-12-14 19:07",
    "format": "meme"
+  },
+  {
+   "video_url": "https://github.com/siva-visa/prompter/releases/download/reels/mem-15-1bf7d793.mp4",
+   "cover_url": "https://github.com/siva-visa/prompter/releases/download/reels/mem-15-1bf7d793.jpg",
+   "caption": "Будильник мне в Австралии больше не нужен 🦜\n\nНа самом деле здесь будят птицы. Какаду кричат так громко, что их слышно через закрытые окна, а кукабарры по утрам будто смеются. Начинается всё на рассвете, летом это часов в пять.\n\nТак что если вы жаворонок, Австралия вам понравится.\n\nА вас что будит по утрам? 👇\n\nПереезд в Австралию. Пишите нам.\n\nПодписывайтесь, если хотите знать, какая Австралия на самом деле. Больше про переезд и жизнь в Австралии в моём блоге @emiliiazemskova 🇦🇺\n\n#австралия #переездвавстралию #жизньвавстралии #какаду #мем",
+   "source_video": "Мем 15 Какаду 1.0.mp4",
+   "source_caption": "Мем 15 Какаду 1.0 подпись.md",
+   "source_cover": "Мем 15 Какаду 1.0 обложка.jpg",
+   "status": "queued",
+   "frame_url": "https://github.com/siva-visa/prompter/releases/download/reels/mem-15-1bf7d793-frame.jpg",
+   "key": "Мем 15 Какаду",
+   "order": [
+    1,
+    15
+   ],
+   "added": "2026-12-14 19:07",
+   "format": "meme"
   }
  ]
 }
