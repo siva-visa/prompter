@@ -795,14 +795,18 @@
    "source_video": "31 Карину выгнали и написали в полицию 1.5.mp4",
    "source_caption": "31 Карину выгнали и написали в полицию 1.2 подпись.md",
    "source_cover": "31 Карину выгнали и написали в полицию 2.0 обложка.png",
-   "status": "publishing",
+   "status": "published",
    "key": "31 Карину выгнали и написали в полицию",
    "order": [
     0,
     31
    ],
    "added": "2026-12-04 20:59",
-   "locked_at": "2026-12-14 17:53"
+   "published_at_melbourne": "2026-12-14 17:55",
+   "instagram_url": "https://www.instagram.com/reel/Dg626qOPERN/",
+   "instagram_media_id": "17916626031566019",
+   "youtube_url": "https://youtube.com/shorts/AE1h7WMf4R8",
+   "youtube_note": "обложка (первый кадр) не поставлена: квота YouTube API исчерпана (403)"
   },
   {
    "video_url": "https://github.com/siva-visa/prompter/releases/download/reels/reel-31-36f97d27.mp4",
