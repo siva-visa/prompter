@@ -887,7 +887,7 @@
    "source_video": "35 Английский почти бесплатно 1.5.mp4",
    "source_caption": "35 Английский почти бесплатно 1.3 подпись.md",
    "source_cover": "35 Английский почти бесплатно 3.0 обложка.png",
-   "status": "publishing",
+   "status": "published",
    "frame_url": "https://github.com/siva-visa/prompter/releases/download/reels/reel-35-40efe662-frame.jpg",
    "key": "35 Английский почти бесплатно",
    "order": [
@@ -896,7 +896,10 @@
    ],
    "added": "2026-12-14 19:07",
    "format": "talking",
-   "locked_at": "2026-12-14 19:58"
+   "published_at_melbourne": "2026-12-14 19:55",
+   "instagram_url": "https://www.instagram.com/reel/Dg7EfLCBjCz/",
+   "instagram_media_id": "18082549409427545",
+   "youtube_url": "https://youtube.com/shorts/ZzDmWtCV0uo"
   },
   {
    "video_url": "https://github.com/siva-visa/prompter/releases/download/reels/reel-36-b65912ac.mp4",
