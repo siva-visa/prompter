@@ -757,13 +757,14 @@
    "source_video": "29 Первые дни мы только спали 1.3.mp4",
    "source_caption": "29 Первые дни мы только спали 1.2 подпись.md",
    "source_cover": "29 Первые дни мы только спали 2.0 обложка.png",
-   "status": "queued",
+   "status": "publishing",
    "key": "29 Первые дни мы только спали",
    "order": [
     0,
     29
    ],
-   "added": "2026-12-04 20:59"
+   "added": "2026-12-04 20:59",
+   "locked_at": "2026-12-14 13:52"
   },
   {
    "video_url": "https://github.com/siva-visa/prompter/releases/download/reels/reel-30-d665eda2.mp4",
