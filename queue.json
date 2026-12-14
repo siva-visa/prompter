@@ -757,14 +757,18 @@
    "source_video": "29 Первые дни мы только спали 1.3.mp4",
    "source_caption": "29 Первые дни мы только спали 1.2 подпись.md",
    "source_cover": "29 Первые дни мы только спали 2.0 обложка.png",
-   "status": "publishing",
+   "status": "published",
    "key": "29 Первые дни мы только спали",
    "order": [
     0,
     29
    ],
    "added": "2026-12-04 20:59",
-   "locked_at": "2026-12-14 13:52"
+   "published_at_melbourne": "2026-12-14 13:56",
+   "instagram_url": "https://www.instagram.com/reel/Dg6bdUUOgjH/",
+   "instagram_media_id": "18661531957017721",
+   "youtube_url": "https://youtube.com/shorts/yc7hIMpWfCo",
+   "youtube_note": "Канал проверен по ответу загрузки (UCirYrMRfEx2yRlJ5_tt-Ebw). Обложка Shorts не поставлена: нет frame_url в очереди."
   },
   {
    "video_url": "https://github.com/siva-visa/prompter/releases/download/reels/reel-30-d665eda2.mp4",
