@@ -1085,7 +1085,7 @@
       "source_video": "Мем 02 Погода 1.0.mp4",
       "source_caption": "Мем 02 Погода 1.0 подпись.md",
       "source_cover": "Мем 02 Погода 1.0 обложка.jpg",
-      "status": "queued",
+      "status": "publishing",
       "frame_url": "https://github.com/siva-visa/prompter/releases/download/reels/mem-02-7ff6675a-frame.jpg",
       "key": "Мем 02 Погода",
       "order": [
@@ -1093,7 +1093,8 @@
         2
       ],
       "added": "2026-12-14 17:54",
-      "format": "meme"
+      "format": "meme",
+      "locked_at": "2026-12-15 17:54"
     },
     {
       "video_url": "https://github.com/siva-visa/prompter/releases/download/reels/mem-03-4bf6b171.mp4",
