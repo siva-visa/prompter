@@ -973,7 +973,7 @@
       "source_video": "38 Конференция за 1000 долларов 1.0.mp4",
       "source_caption": "38 Конференция за 1000 долларов 1.0 подпись.md",
       "source_cover": "38 Конференция за 1000 долларов 1.0 обложка.png",
-      "status": "publishing",
+      "status": "published",
       "frame_url": "https://github.com/siva-visa/prompter/releases/download/reels/reel-38-c7e0a083-frame.jpg",
       "key": "38 Конференция за 1000 долларов",
       "order": [
@@ -982,7 +982,11 @@
       ],
       "added": "2026-12-14 17:54",
       "format": "talking",
-      "locked_at": "2026-12-15 16:53"
+      "published_at_melbourne": "2026-12-15 16:54",
+      "instagram_url": "https://www.instagram.com/reel/Dg9Up7pNrzW/",
+      "instagram_media_id": "18518496763098209",
+      "youtube_url": "https://youtube.com/shorts/uGm4BItKXGg",
+      "youtube_note": "канал проверен по ответу загрузки (UCirYrMRfEx2yRlJ5_tt-Ebw). Обложка из первого кадра не поставлена: 502 при загрузке картинки, затем квота YouTube"
     },
     {
       "video_url": "https://github.com/siva-visa/prompter/releases/download/reels/reel-40-00480cc3.mp4",
