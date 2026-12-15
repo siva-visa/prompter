@@ -816,7 +816,7 @@
       "source_video": "31 Повтор Как меня проспонсировали 1.0.mp4",
       "source_caption": "31 Повтор Как меня проспонсировали 1.0 подпись.md",
       "source_cover": "31 Повтор Как меня проспонсировали 1.0 обложка.png",
-      "status": "publishing",
+      "status": "published",
       "key": "31 Повтор Как меня проспонсировали",
       "order": [
         0,
@@ -824,7 +824,11 @@
       ],
       "added": "2026-12-09 12:59",
       "format": "repeat",
-      "locked_at": "2026-12-15 13:53"
+      "published_at_melbourne": "2026-12-15 13:55",
+      "instagram_url": "https://www.instagram.com/reel/Dg9AAw3oApd/",
+      "instagram_media_id": "18128279188977998",
+      "youtube_url": "https://youtube.com/shorts/NxR5om-Tjpw",
+      "youtube_note": "Канал проверен по ответу загрузки (UCirYrMRfEx2yRlJ5_tt-Ebw). Обложка первым кадром не поставилась: квота YouTube API исчерпана (403)."
     },
     {
       "video_url": "https://github.com/siva-visa/prompter/releases/download/reels/reel-33-88f33cba.mp4",
