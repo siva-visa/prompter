@@ -838,7 +838,7 @@
    "source_video": "33 Славянские ожидания и муж-немец 1.5.mp4",
    "source_caption": "33 Славянские ожидания и муж-немец 1.2 подпись.md",
    "source_cover": "33 Славянские ожидания и муж-немец 2.0 обложка.png",
-   "status": "publishing",
+   "status": "published",
    "frame_url": "https://github.com/siva-visa/prompter/releases/download/reels/reel-33-3f6053f0-frame.jpg",
    "key": "33 Славянские ожидания и муж-немец",
    "order": [
@@ -848,7 +848,11 @@
    "added": "2026-12-15 15:52",
    "format": "cut",
    "source_youtube_id": "ShNpfwjjW9c",
-   "locked_at": "2026-12-15 15:53"
+   "published_at_melbourne": "2026-12-15 15:56",
+   "instagram_url": "https://www.instagram.com/reel/Dg9N_C0BbUX/",
+   "instagram_media_id": "18140717170659683",
+   "youtube_url": "https://youtube.com/shorts/xLR_l8B6iis",
+   "youtube_note": "Канал проверен по ответу загрузки (UCirYrMRfEx2yRlJ5_tt-Ebw). Обложка не поставлена: превышена квота YouTube API (403)."
   },
   {
    "video_url": "https://github.com/siva-visa/prompter/releases/download/reels/reel-34-92f6108f.mp4",
