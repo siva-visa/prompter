@@ -852,23 +852,24 @@
    "instagram_url": "https://www.instagram.com/reel/Dg9N_C0BbUX/",
    "instagram_media_id": "18140717170659683",
    "youtube_url": "https://youtube.com/shorts/xLR_l8B6iis",
-   "youtube_note": "Канал проверен по ответу загрузки (UCirYrMRfEx2yRlJ5_tt-Ebw). Обложка не поставлена: превышена квота YouTube API (403)."
+   "youtube_note": "Канал проверен по ответу загрузки (UCirYrMRfEx2yRlJ5_tt-Ebw). Обложка не поставлена: превышена квота YouTube API (403).",
+   "mac_synced": true
   },
   {
-   "video_url": "https://github.com/siva-visa/prompter/releases/download/reels/reel-34-92f6108f.mp4",
-   "cover_url": "https://github.com/siva-visa/prompter/releases/download/reels/reel-34-92f6108f.jpg",
+   "video_url": "https://github.com/siva-visa/prompter/releases/download/reels/reel-34-19f0c01c.mp4",
+   "cover_url": "https://github.com/siva-visa/prompter/releases/download/reels/reel-34-19f0c01c.jpg",
    "caption": "Как изменилось мышление Карины в Австралии: прилетаешь и выдыхаешь.\n\nЗдесь никого не волнует, во что ты одет и кто ты. Полное принятие.\n\nЭто то, за что вы любите Австралию?\n\nПолное видео «Миграция не всегда идёт по плану: история Карины» на моём YouTube, ссылка в профиле.\n\nПереезд в Австралию. Пишите нам.\n\nБольше про переезд и жизнь в Австралии в моём блоге @emiliiazemskova 🇦🇺\n\n#австралия #переездвавстралию #жизньвавстралии #эмиграция",
-   "source_video": "34 Здесь всем всё равно, кто ты 1.5.mp4",
+   "source_video": "34 Здесь всем всё равно, кто ты 1.6.mp4",
    "source_caption": "34 Здесь всем всё равно, кто ты 1.2 подпись.md",
    "source_cover": "34 Здесь всем всё равно, кто ты 2.0 обложка.png",
    "status": "queued",
-   "frame_url": "https://github.com/siva-visa/prompter/releases/download/reels/reel-34-92f6108f-frame.jpg",
+   "frame_url": "https://github.com/siva-visa/prompter/releases/download/reels/reel-34-19f0c01c-frame.jpg",
    "key": "34 Здесь всем всё равно, кто ты",
    "order": [
     0,
     34
    ],
-   "added": "2026-12-15 15:52",
+   "added": "2026-12-15 16:15",
    "format": "cut",
    "source_youtube_id": "ShNpfwjjW9c"
   },
