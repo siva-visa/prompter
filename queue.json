@@ -939,14 +939,15 @@
       "source_video": "36 Повтор Где искать работодателя-спонсора 1.0.mp4",
       "source_caption": "36 Повтор Где искать работодателя-спонсора 1.0 подпись.md",
       "source_cover": "36 Повтор Где искать работодателя-спонсора 1.0 обложка.png",
-      "status": "queued",
+      "status": "publishing",
       "key": "36 Повтор Где искать работодателя-спонсора",
       "order": [
         0,
         36
       ],
       "added": "2026-12-09 12:59",
-      "format": "repeat"
+      "format": "repeat",
+      "locked_at": "2026-12-15 19:53"
     },
     {
       "video_url": "https://github.com/siva-visa/prompter/releases/download/reels/reel-37-8b81fe04.mp4",
