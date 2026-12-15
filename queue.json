@@ -1044,7 +1044,7 @@
       "source_video": "Мем 01 Паук 1.1.mp4",
       "source_caption": "Мем 01 Паук 1.1 подпись.md",
       "source_cover": "Мем 01 Паук 1.0 обложка.jpg",
-      "status": "publishing",
+      "status": "published",
       "key": "Мем 01 Паук",
       "order": [
         1,
@@ -1052,7 +1052,11 @@
       ],
       "added": "2026-12-04 20:59",
       "format": "meme",
-      "locked_at": "2026-12-15 11:53"
+      "published_at_melbourne": "2026-12-15 11:55",
+      "instagram_url": "https://www.instagram.com/reel/Dg8yRjmS14e/",
+      "instagram_media_id": "17940527055417680",
+      "youtube_url": "https://youtube.com/shorts/y6kD7Owvl80",
+      "youtube_note": "Канал подтверждён (UCirYrMRfEx2yRlJ5_tt-Ebw). Обложка не поставлена: квота YouTube API (403)."
     },
     {
       "video_url": "https://github.com/siva-visa/prompter/releases/download/reels/mem-02-7ff6675a.mp4",
