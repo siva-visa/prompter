@@ -838,7 +838,7 @@
       "source_video": "32 Он написал ей в Instagram 1.9.mp4",
       "source_caption": "32 Он написал ей в Instagram 1.3 подпись.md",
       "source_cover": "32 Он написал ей в Instagram 3.0 обложка.png",
-      "status": "publishing",
+      "status": "published",
       "frame_url": "https://github.com/siva-visa/prompter/releases/download/reels/reel-32-d0102245-frame.jpg",
       "key": "32 Он написал ей в Instagram",
       "order": [
@@ -848,7 +848,11 @@
       "added": "2026-12-16 17:17",
       "format": "cut",
       "source_youtube_id": "ShNpfwjjW9c",
-      "locked_at": "2026-12-16 21:53"
+      "published_at_melbourne": "2026-12-16 21:55",
+      "instagram_url": "https://www.instagram.com/reel/DhAbvZ8IJ7_/",
+      "instagram_media_id": "18185627713436711",
+      "youtube_url": "https://youtube.com/shorts/bKPvZ_5iBIs",
+      "youtube_note": "Название сокращено до первой фразы (лимит 100 символов). Обложка Shorts поставлена."
     },
     {
       "video_url": "https://github.com/siva-visa/prompter/releases/download/reels/reel-33-3f6053f0.mp4",
