@@ -832,6 +832,24 @@
    "mac_synced": true
   },
   {
+   "video_url": "https://github.com/siva-visa/prompter/releases/download/reels/reel-32-d0102245.mp4",
+   "cover_url": "https://github.com/siva-visa/prompter/releases/download/reels/reel-32-d0102245.jpg",
+   "caption": "Австралиец написал Карине в Instagram, пока она отдыхала в Таиланде. А теперь у неё партнёрская виза и жизнь в Австралии.\n\nСначала она ему не отвечала: слишком самоуверенный. Первое свидание: тайский бокс, мотоцикл и два кокоса.\n\nВерите в знакомства в директе?\n\nПолное видео «Миграция не всегда идёт по плану: история Карины» на моём YouTube, ссылка в профиле.\n\nПереезд в Австралию. Пишите нам.\n\nБольше про переезд и жизнь в Австралии в моём блоге @emiliiazemskova 🇦🇺\n\n#австралия #переездвавстралию #жизньвавстралии #эмиграция #партнерскаявиза",
+   "source_video": "32 Он написал ей в Instagram 1.9.mp4",
+   "source_caption": "32 Он написал ей в Instagram 1.3 подпись.md",
+   "source_cover": "32 Он написал ей в Instagram 3.0 обложка.png",
+   "status": "queued",
+   "frame_url": "https://github.com/siva-visa/prompter/releases/download/reels/reel-32-d0102245-frame.jpg",
+   "key": "32 Он написал ей в Instagram",
+   "order": [
+    0,
+    32
+   ],
+   "added": "2026-12-16 17:17",
+   "format": "cut",
+   "source_youtube_id": "ShNpfwjjW9c"
+  },
+  {
    "video_url": "https://github.com/siva-visa/prompter/releases/download/reels/reel-33-3f6053f0.mp4",
    "cover_url": "https://github.com/siva-visa/prompter/releases/download/reels/reel-33-3f6053f0.jpg",
    "caption": "Карина честно рассказала, что было самым сложным после переезда к партнёру-немцу: ожидания.\n\nМужчина должен всё обеспечивать? А он говорит: давай, работай.\n\nСогласны с Кариной? Пишите в комментариях.\n\nПолное видео «Миграция не всегда идёт по плану: история Карины» на моём YouTube, ссылка в профиле.\n\nПереезд в Австралию. Пишите нам.\n\nБольше про переезд и жизнь в Австралии в моём блоге @emiliiazemskova 🇦🇺\n\n#австралия #переездвавстралию #жизньвавстралии #эмиграция",
@@ -940,7 +958,8 @@
    "published_at_melbourne": "2026-12-16 16:55",
    "instagram_url": "https://www.instagram.com/reel/Dg_5aiXCa7-/",
    "instagram_media_id": "18034429748925145",
-   "youtube_note": "YouTube не загрузился: 429 квота загрузок видео в сутки (Video Uploads per day) исчерпана на проекте Composio"
+   "youtube_note": "YouTube не загрузился: 429 квота загрузок видео в сутки (Video Uploads per day) исчерпана на проекте Composio",
+   "mac_synced": true
   },
   {
    "video_url": "https://github.com/siva-visa/prompter/releases/download/reels/reel-36-338dc6bc.mp4",
@@ -1025,7 +1044,8 @@
    "instagram_url": "https://www.instagram.com/reel/Dg_lGQnMbL9/",
    "instagram_media_id": "18141213679642397",
    "youtube_url": "https://youtube.com/shorts/WU45vESQjB4",
-   "youtube_note": "обложка Shorts не поставлена: квота YouTube API исчерпана (403)"
+   "youtube_note": "обложка Shorts не поставлена: квота YouTube API исчерпана (403)",
+   "mac_synced": true
   },
   {
    "video_url": "https://github.com/siva-visa/prompter/releases/download/reels/reel-41-dc0b9fa6.mp4",
@@ -1160,7 +1180,8 @@
    "instagram_url": "https://www.instagram.com/reel/Dg_yi0JRKML/",
    "instagram_media_id": "18123471371100369",
    "youtube_url": "https://youtube.com/shorts/_Z6_KwJSqMc",
-   "youtube_note": "обложка Shorts не поставлена: квота YouTube API исчерпана (403)"
+   "youtube_note": "обложка Shorts не поставлена: квота YouTube API исчерпана (403)",
+   "mac_synced": true
   },
   {
    "video_url": "https://github.com/siva-visa/prompter/releases/download/reels/mem-04-f8976306.mp4",
