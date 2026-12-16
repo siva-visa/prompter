@@ -1337,14 +1337,20 @@
    "format": "talking"
   },
   {
-   "status": "problem",
-   "note": "нет видео, подписи или обложки",
+   "video_url": "https://github.com/siva-visa/prompter/releases/download/reels/reel-65-dec0a12a.mp4",
+   "cover_url": "https://github.com/siva-visa/prompter/releases/download/reels/reel-65-dec0a12a.jpg",
+   "caption": "Аня 8 лет живёт в Австралии и честно говорит: «Это самое депрессивное видео на моём канале» 😅\n\nОна переехала из США с хорошим английским и документами и думала: сейчас найду работу, за пару лет встанем на ноги, купим дом. Блогеры обещали дом у моря. А реальность оказалась другой.\n\nГлавный вывод Ани: не верьте одной истории. Смотрите разных людей и разный опыт. У меня переезд в Австралию сложился иначе, поэтому мы с Аней такие разные, и это честно.\n\nПолное интервью на моём YouTube.\nБесплатный чек-лист «Первая работа в Австралии» (резюме, где искать, как не работать без налогов и супера) забирай в моём Telegram t.me/emilia_izobilia (ссылка в профиле).\n\nПодписывайтесь на Аню: Instagram @anna_australiaa, YouTube youtube.com/@anna_australiaa\nБольше про переезд и жизнь в Австралии в моём блоге @emiliiazemskova\n\n#австралия #переездвавстралию #жизньвавстралии #эмиграция #работававстралии",
+   "source_video": "Анна коллаб 1.5.mp4",
+   "source_caption": "Подпись 1.1.txt",
+   "source_cover": "Обложка 1.1.png",
+   "status": "queued",
+   "frame_url": "https://github.com/siva-visa/prompter/releases/download/reels/reel-65-dec0a12a-frame.jpg",
    "key": "65 Анна коллаб",
    "order": [
     0,
     65
    ],
-   "added": "2026-12-16 17:17",
+   "added": "2026-12-16 17:19",
    "format": "talking"
   },
   {
