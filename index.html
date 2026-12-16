@@ -121,7 +121,7 @@ h1{font-size:28px;margin:0;letter-spacing:-.02em}
 <section id="lib">
   <div class="top">
     <h1>Суфлёр</h1>
-    <button class="primary" id="newBtn">+ Текст</button>
+    <span class="row"><button id="takesBtn">Дубли</button><button class="primary" id="newBtn">+ Текст</button></span>
   </div>
   <div class="row">
     <button id="importBtn">Открыть файлы .txt / .md</button>
@@ -129,7 +129,7 @@ h1{font-size:28px;margin:0;letter-spacing:-.02em}
   </div>
   <div class="sync"><span id="syncSt">Синхронизация не подключена</span><span class="row"><button id="syncBtn" hidden>Обновить</button><button id="qrBtn" hidden>Подключить телефон</button></span></div>
   <div class="list" id="list"></div>
-  <div id="takesBox" hidden><h2 style="margin:18px 0 8px;font-size:18px">Дубли в телефоне</h2><p class="hint" style="margin:0 0 8px">Каждый дубль сохраняется сам, пока идёт запись. Если видео не сохранилось, нажмите «Сохранить» здесь. Хранятся 5 последних.</p><div class="list" id="takes"></div></div>
+  <div id="takesBox"><h2 style="margin:18px 0 8px;font-size:18px">Дубли в телефоне</h2><p class="hint" style="margin:0 0 8px">Каждый дубль сохраняется сам, пока идёт запись. Если видео не сохранилось, нажмите «Сохранить» здесь. Хранятся 5 последних.</p><div class="list" id="takes"></div><p class="hint" id="takesEmpty" hidden>Пока нет сохранённых дублей. Они сохраняются сами с 16 декабря (версия 1.7): видео, снятые раньше, тут не появятся.</p></div>
   <p class="hint">«Текст» открывает текст на весь экран без камеры и кнопок (выход: кнопка «← Назад» вверху справа). Отмотайте текст пальцем до нужного места и нажмите запись: съёмка пойдёт с этого места. Строка с # в начале станет подзаголовком, [скобки] подсветятся жёлтым, (пометки в круглых скобках) будут мелкими серыми. Нажмите на текст во время чтения, чтобы поставить паузу, и проведите пальцем, чтобы отмотать.</p>
 </section>
 
@@ -563,7 +563,7 @@ var TK=(function(){
   function save(x){blob(x).then(function(b){var f=new File([b],name(x),{type:b.type});
     if(navigator.canShare&&navigator.canShare({files:[f]})){navigator.share({files:[f]}).catch(function(e){if(e&&e.name!=="AbortError")toast("Не получилось открыть меню, попробуйте ещё раз.")})}
     else{var a=document.createElement("a");a.href=URL.createObjectURL(b);a.download=f.name;document.body.appendChild(a);a.click();a.remove()}})}
-  function render(){all().then(function(a){var box=$("takes");box.innerHTML="";$("takesBox").hidden=!a.length;
+  function render(){all().then(function(a){var box=$("takes");box.innerHTML="";$("takesEmpty").hidden=!!a.length;
     a.forEach(function(x){var d=new Date(x.id),el=document.createElement("div");el.className="item";
       var mb=(x.size/1048576).toFixed(0),t=x.done?(fmtTime(x.dur)+" · "+mb+" МБ"):"запись прервалась, что успело записаться";
       el.innerHTML='<b></b><p></p><div class="row"><button class="primary">Сохранить</button><button>Удалить</button></div>';
@@ -712,6 +712,7 @@ renderList();
 initSync();
 TK.render();
 window.__TK=TK;
+$("takesBtn").onclick=function(){TK.render();$("takesBox").scrollIntoView({behavior:"smooth",block:"start"})};
 })();
 </script>
 </body>
