@@ -1008,7 +1008,7 @@
    "source_video": "40 Сидней или Мельбурн 1.0.mp4",
    "source_caption": "40 Сидней или Мельбурн 1.0 подпись.md",
    "source_cover": "40 Сидней или Мельбурн 1.0 обложка.png",
-   "status": "queued",
+   "status": "publishing",
    "frame_url": "https://github.com/siva-visa/prompter/releases/download/reels/reel-40-00480cc3-frame.jpg",
    "key": "40 Сидней или Мельбурн",
    "order": [
@@ -1016,7 +1016,8 @@
     40
    ],
    "added": "2026-12-14 17:54",
-   "format": "talking"
+   "format": "talking",
+   "locked_at": "2026-12-16 13:54"
   },
   {
    "video_url": "https://github.com/siva-visa/prompter/releases/download/reels/reel-41-dc0b9fa6.mp4",
