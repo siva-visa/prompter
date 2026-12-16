@@ -1303,14 +1303,20 @@
    "format": "talking"
   },
   {
-   "status": "problem",
-   "note": "нет видео, подписи или обложки",
+   "video_url": "https://github.com/siva-visa/prompter/releases/download/reels/reel-63-32684079.mp4",
+   "cover_url": "https://github.com/siva-visa/prompter/releases/download/reels/reel-63-32684079.jpg",
+   "caption": "Самое странное австралийское слово, по версии Ани: «та» 😄\n\nЭто thank you, только австралийцам лень говорить полностью. Звучит как вздох, и новички его просто не замечают. А теперь вы будете слышать его везде.\n\nКакие австралийские словечки удивили вас?\n\nПолное интервью с Аней на моём YouTube: youtube.com/@emiliiazemskova (ссылка в профиле).\nБесплатный гайд «Первая работа в Австралии» забирай в моём Telegram t.me/emilia_izobilia\n\nПодписывайтесь на Аню: Instagram @anna_australiaa\nБольше про переезд и жизнь в Австралии в моём блоге @emiliiazemskova\n\n#австралия #австралийскийанглийский #жизньвавстралии #английский #переездвавстралию",
+   "source_video": "Анна 4 Самое странное слово 1.3.mp4",
+   "source_caption": "Подпись 1.0.txt",
+   "source_cover": "Обложка 1.1.png",
+   "status": "queued",
+   "frame_url": "https://github.com/siva-visa/prompter/releases/download/reels/reel-63-32684079-frame.jpg",
    "key": "63 Анна 4 Самое странное слово",
    "order": [
     0,
     63
    ],
-   "added": "2026-12-16 17:17",
+   "added": "2026-12-16 17:19",
    "format": "talking"
   },
   {
