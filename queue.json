@@ -1080,7 +1080,7 @@
       "source_video": "42 Аэропорт в Австралии и в Финляндии 1.0.mp4",
       "source_caption": "42 Аэропорт в Австралии и в Финляндии 1.0 подпись.md",
       "source_cover": "42 Аэропорт в Австралии и в Финляндии 1.0 обложка.png",
-      "status": "queued",
+      "status": "publishing",
       "frame_url": "https://github.com/siva-visa/prompter/releases/download/reels/reel-42-84e3536a-frame.jpg",
       "key": "42 Аэропорт в Австралии и в Финляндии",
       "order": [
@@ -1088,7 +1088,8 @@
         42
       ],
       "added": "2026-12-14 17:54",
-      "format": "talking"
+      "format": "talking",
+      "locked_at": "2026-12-17 07:53"
     },
     {
       "video_url": "https://github.com/siva-visa/prompter/releases/download/reels/reel-43-55507eb9.mp4",
