@@ -1143,7 +1143,7 @@
    "source_video": "Мем 03 Кофе и помидоры 1.0.mp4",
    "source_caption": "Мем 03 Кофе и помидоры 1.0 подпись.md",
    "source_cover": "Мем 03 Кофе и помидоры 1.0 обложка.jpg",
-   "status": "publishing",
+   "status": "published",
    "frame_url": "https://github.com/siva-visa/prompter/releases/download/reels/mem-03-4bf6b171-frame.jpg",
    "key": "Мем 03 Кофе и помидоры",
    "order": [
@@ -1152,7 +1152,11 @@
    ],
    "added": "2026-12-14 17:54",
    "format": "meme",
-   "locked_at": "2026-12-16 15:54"
+   "published_at_melbourne": "2026-12-16 15:54",
+   "instagram_url": "https://www.instagram.com/reel/Dg_yi0JRKML/",
+   "instagram_media_id": "18123471371100369",
+   "youtube_url": "https://youtube.com/shorts/_Z6_KwJSqMc",
+   "youtube_note": "обложка Shorts не поставлена: квота YouTube API исчерпана (403)"
   },
   {
    "video_url": "https://github.com/siva-visa/prompter/releases/download/reels/mem-04-f8976306.mp4",
