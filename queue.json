@@ -927,7 +927,7 @@
    "source_video": "36 12 Апостолов не 12 1.4.mp4",
    "source_caption": "36 12 Апостолов не 12 1.2 подпись.md",
    "source_cover": "36 12 Апостолов не 12 2.0 обложка.png",
-   "status": "publishing",
+   "status": "published",
    "frame_url": "https://github.com/siva-visa/prompter/releases/download/reels/reel-36-56992a76-frame.jpg",
    "key": "36 12 Апостолов не 12",
    "order": [
@@ -937,7 +937,10 @@
    "added": "2026-12-15 15:52",
    "format": "cut",
    "source_youtube_id": "ejuCEKeXqw8",
-   "locked_at": "2026-12-16 16:53"
+   "published_at_melbourne": "2026-12-16 16:55",
+   "instagram_url": "https://www.instagram.com/reel/Dg_5aiXCa7-/",
+   "instagram_media_id": "18034429748925145",
+   "youtube_note": "YouTube не загрузился: 429 квота загрузок видео в сутки (Video Uploads per day) исчерпана на проекте Composio"
   },
   {
    "video_url": "https://github.com/siva-visa/prompter/releases/download/reels/reel-36-338dc6bc.mp4",
