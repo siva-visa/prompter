@@ -1449,7 +1449,7 @@
       "source_video": "Мем 04 How are you going 1.0.mp4",
       "source_caption": "Мем 04 How are you going 1.0 подпись.md",
       "source_cover": "Мем 04 How are you going 1.0 обложка.jpg",
-      "status": "publishing",
+      "status": "published",
       "frame_url": "https://github.com/siva-visa/prompter/releases/download/reels/mem-04-f8976306-frame.jpg",
       "key": "Мем 04 How are you going",
       "order": [
@@ -1458,7 +1458,10 @@
       ],
       "added": "2026-12-14 17:54",
       "format": "meme",
-      "locked_at": "2026-12-16 19:53"
+      "published_at_melbourne": "2026-12-16 19:57",
+      "instagram_url": "https://www.instagram.com/reel/DhAOJ8Qy9tO/",
+      "instagram_media_id": "18027426560948925",
+      "youtube_url": "https://youtube.com/shorts/OFIdH9y9h40"
     },
     {
       "video_url": "https://github.com/siva-visa/prompter/releases/download/reels/mem-05-33e0b96d.mp4",
