@@ -862,7 +862,7 @@
    "source_video": "34 Здесь всем всё равно, кто ты 1.6.mp4",
    "source_caption": "34 Здесь всем всё равно, кто ты 1.2 подпись.md",
    "source_cover": "34 Здесь всем всё равно, кто ты 2.0 обложка.png",
-   "status": "queued",
+   "status": "publishing",
    "frame_url": "https://github.com/siva-visa/prompter/releases/download/reels/reel-34-19f0c01c-frame.jpg",
    "key": "34 Здесь всем всё равно, кто ты",
    "order": [
@@ -871,7 +871,8 @@
    ],
    "added": "2026-12-15 16:15",
    "format": "cut",
-   "source_youtube_id": "ShNpfwjjW9c"
+   "source_youtube_id": "ShNpfwjjW9c",
+   "locked_at": "2026-12-16 11:54"
   },
   {
    "video_url": "https://github.com/siva-visa/prompter/releases/download/reels/reel-35-906891c6.mp4",
