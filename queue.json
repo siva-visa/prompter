@@ -1286,14 +1286,20 @@
    "format": "talking"
   },
   {
-   "status": "problem",
-   "note": "нет видео, подписи или обложки",
+   "video_url": "https://github.com/siva-visa/prompter/releases/download/reels/reel-62-749937ee.mp4",
+   "cover_url": "https://github.com/siva-visa/prompter/releases/download/reels/reel-62-749937ee.jpg",
+   "caption": "Аня 8 лет в Австралии и пошла учиться на медсестру. Не потому, что мечтала, а потому что устала 💙\n\nУстала от постоянных поисков работы и токсичных коллективов. Медсестра в Австралии это secure job: база, которая даёт спокойствие и работу, что бы ни случилось.\n\nА вы бы сменили профессию ради стабильности?\n\nПолное интервью с Аней на моём YouTube: youtube.com/@emiliiazemskova (ссылка в профиле).\nБесплатный гайд «Первая работа в Австралии» забирай в моём Telegram t.me/emilia_izobilia\n\nПодписывайтесь на Аню: Instagram @anna_australiaa\nБольше про переезд и жизнь в Австралии в моём блоге @emiliiazemskova\n\n#австралия #медсестрававстралии #учёбававстралии #работававстралии #переездвавстралию",
+   "source_video": "Анна 3 Почему медсестра 1.3.mp4",
+   "source_caption": "Подпись 1.0.txt",
+   "source_cover": "Обложка 1.1.png",
+   "status": "queued",
+   "frame_url": "https://github.com/siva-visa/prompter/releases/download/reels/reel-62-749937ee-frame.jpg",
    "key": "62 Анна 3 Почему медсестра",
    "order": [
     0,
     62
    ],
-   "added": "2026-12-16 17:17",
+   "added": "2026-12-16 17:19",
    "format": "talking"
   },
   {
