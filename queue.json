@@ -1320,14 +1320,20 @@
    "format": "talking"
   },
   {
-   "status": "problem",
-   "note": "нет видео, подписи или обложки",
+   "video_url": "https://github.com/siva-visa/prompter/releases/download/reels/reel-64-4334e002.mp4",
+   "cover_url": "https://github.com/siva-visa/prompter/releases/download/reels/reel-64-4334e002.jpg",
+   "caption": "«Я думала, Австралия это Америка номер 2»: Аня переехала из США с хорошим английским и документами и полгода искала первую работу 😳\n\nПочему в Австралии всё оказалось иначе: долгие ответы работодателей, кафе без чаевых, где берут студентов, и вечный вопрос про местный опыт.\n\nПолное интервью с Аней на моём YouTube: youtube.com/@emiliiazemskova (ссылка в профиле).\nБесплатный гайд «Первая работа в Австралии» забирай в моём Telegram t.me/emilia_izobilia\n\nПодписывайтесь на Аню: Instagram @anna_australiaa\nБольше про переезд и жизнь в Австралии в моём блоге @emiliiazemskova\n\n#австралия #работававстралии #переездвавстралию #жизньвавстралии #эмиграция",
+   "source_video": "Анна горизонтально 1 Америка номер 2 1.2.mp4",
+   "source_caption": "Подпись 1.0.txt",
+   "source_cover": "Обложка 1.1.png",
+   "status": "queued",
+   "frame_url": "https://github.com/siva-visa/prompter/releases/download/reels/reel-64-4334e002-frame.jpg",
    "key": "64 Анна горизонтально 1 Америка номер 2",
    "order": [
     0,
     64
    ],
-   "added": "2026-12-16 17:17",
+   "added": "2026-12-16 17:19",
    "format": "talking"
   },
   {
