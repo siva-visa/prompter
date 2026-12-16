@@ -185,7 +185,7 @@ h1{font-size:28px;margin:0;letter-spacing:-.02em}
 <section id="done" hidden>
   <video id="outVid" controls playsinline></video>
   <div class="row">
-    <button class="primary" id="saveBtn">Сохранить видео</button>
+    <button class="primary" id="saveBtn">Сохранить видео</button><a id="dlLink" style="padding:10px 14px;border:1px solid var(--line);border-radius:12px;color:inherit;text-decoration:none">Скачать в Файлы</a>
     <button id="againBtn">Ещё дубль</button>
   </div>
   <div class="row"><button id="shotBtn">✓ Отметить «снято»</button><button id="toLibBtn">К текстам</button></div>
@@ -538,6 +538,7 @@ function stopRec(){
 function finishRec(){
   var blob=new Blob(state.chunks,{type:state.mime.split(";")[0]});
   state.blob=blob;
+  var dl=$("dlLink");if(dl.href&&dl.href.indexOf("blob:")===0)URL.revokeObjectURL(dl.href);dl.href=URL.createObjectURL(blob);dl.download=fileName();dl.onclick=function(){toast("Видео скачивается в Файлы → Загрузки (iCloud Drive). Оттуда оно само появится на Mac.",6000)};
   if(state.take){TK.done(state.take,blob.size,Date.now()-state.recStart);state.take=null}
   var v=$("outVid");if(v.src)URL.revokeObjectURL(v.src);v.src=URL.createObjectURL(blob);
   $("shotBtn").textContent=state.cur&&state.cur.shot?"✓ Снято":"✓ Отметить «снято»";
@@ -560,15 +561,21 @@ var TK=(function(){
   function done(id,size,dur){tx(["takes"],"readwrite",function(t){var st=t.objectStore("takes"),g=st.get(id);g.onsuccess=function(){var r=g.result;if(r){r.done=true;r.size=size;r.dur=dur;st.put(r)}}}).then(render).catch(fail)}
   function blob(x){return tx(["chunks"],"readonly",function(t){return t.objectStore("chunks").index("take").getAll(IDBKeyRange.only(x.id))}).then(function(a){a.sort(function(p,q){return p.i-q.i});return new Blob(a.map(function(c){return c.b}),{type:x.mime.split(";")[0]||"video/mp4"})})}
   function name(x){var d=new Date(x.id),p=function(n){return String(n).padStart(2,"0")};return x.title.replace(/[^\wА-Яа-яЁё -]/g,"").trim().slice(0,30)+" "+d.getFullYear()+"-"+p(d.getMonth()+1)+"-"+p(d.getDate())+" "+p(d.getHours())+"-"+p(d.getMinutes())+(/webm/.test(x.mime)?".webm":".mp4")}
-  function save(x){blob(x).then(function(b){var f=new File([b],name(x),{type:b.type});
-    if(navigator.canShare&&navigator.canShare({files:[f]})){navigator.share({files:[f]}).catch(function(e){if(e&&e.name!=="AbortError")toast("Не получилось открыть меню, попробуйте ещё раз.")})}
-    else{var a=document.createElement("a");a.href=URL.createObjectURL(b);a.download=f.name;document.body.appendChild(a);a.click();a.remove()}})}
+  function prep(x,el){var row=el.querySelector(".row");row.innerHTML='<span class="hint">Готовлю видео…</span>';
+    blob(x).then(function(b){var f=new File([b],name(x),{type:b.type}),url=URL.createObjectURL(b);
+      row.innerHTML='<button class="primary">В Фото / поделиться</button><a class="btn" style="padding:10px 14px;border:1px solid var(--line);border-radius:12px;color:inherit;text-decoration:none">Скачать в Файлы</a>';
+      var a=row.querySelector("a");a.href=url;a.download=f.name;
+      a.onclick=function(){toast("Видео скачивается в Файлы → Загрузки (iCloud Drive). Оттуда оно само появится на Mac.",6000)};
+      row.querySelector("button").onclick=function(){
+        if(navigator.canShare&&navigator.canShare({files:[f]})){navigator.share({files:[f]}).catch(function(e){if(e&&e.name!=="AbortError")toast("Видео слишком большое для этого меню. Нажмите «Скачать в Файлы».",6000)})}
+        else toast("Нажмите «Скачать в Файлы».",4000)};
+    }).catch(function(){row.innerHTML='<span class="hint">Не получилось прочитать видео из памяти телефона.</span>'})}
   function render(){all().then(function(a){var box=$("takes");box.innerHTML="";$("takesEmpty").hidden=!!a.length;
     a.forEach(function(x){var d=new Date(x.id),el=document.createElement("div");el.className="item";
       var mb=(x.size/1048576).toFixed(0),t=x.done?(fmtTime(x.dur)+" · "+mb+" МБ"):"запись прервалась, что успело записаться";
       el.innerHTML='<b></b><p></p><div class="row"><button class="primary">Сохранить</button><button>Удалить</button></div>';
       el.querySelector("b").textContent=x.title;el.querySelector("p").textContent=d.toLocaleString("ru-RU",{day:"numeric",month:"short",hour:"2-digit",minute:"2-digit"})+" · "+t;
-      var bt=el.querySelectorAll("button");bt[0].onclick=function(){save(x)};bt[1].onclick=function(){if(confirm("Удалить этот дубль из телефона?"))del(x.id).then(render)};
+      var bt=el.querySelectorAll("button");bt[0].onclick=function(){prep(x,el)};bt[1].onclick=function(){if(confirm("Удалить этот дубль из телефона?"))del(x.id).then(render)};
       box.appendChild(el)})}).catch(function(){})}
   return {start:start,chunk:chunk,done:done,render:render};
 })();
@@ -582,7 +589,7 @@ $("saveBtn").onclick=function(){
   if(!state.blob)return;
   var f=new File([state.blob],fileName(),{type:state.blob.type||"video/mp4"});
   if(navigator.canShare&&navigator.canShare({files:[f]})){
-    navigator.share({files:[f]}).catch(function(e){if(e&&e.name!=="AbortError")toast("Не получилось открыть меню. Нажмите и удерживайте видео, чтобы сохранить.")});
+    navigator.share({files:[f]}).catch(function(e){if(e&&e.name!=="AbortError")toast("Видео слишком большое для этого меню. Нажмите «Скачать в Файлы».",6000)});
   }else{
     var a=document.createElement("a");a.href=URL.createObjectURL(state.blob);a.download=f.name;document.body.appendChild(a);a.click();a.remove();
     toast("Видео скачано в «Файлы» → «Загрузки»",4000);
