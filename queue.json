@@ -1538,7 +1538,7 @@
    "source_video": "73 Идеальный мигрант 1.3.mp4",
    "source_caption": "Подпись 1.0.txt",
    "source_cover": "73 Идеальный мигрант 1.1 обложка.png",
-   "status": "queued",
+   "status": "publishing",
    "frame_url": "https://github.com/siva-visa/prompter/releases/download/reels/reel-73-9cf00d21-frame.jpg",
    "key": "73 Идеальный мигрант",
    "order": [
@@ -1550,7 +1550,8 @@
    "account": "instagram_adital-cane",
    "ig_username": "emiliiazemskova",
    "format": "talking",
-   "priority": true
+   "priority": true,
+   "locked_at": "2026-12-18 07:53"
   },
   {
    "video_url": "https://github.com/siva-visa/prompter/releases/download/reels/reel-74-7480d7ed.mp4",
