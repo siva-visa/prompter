@@ -1173,7 +1173,7 @@
    "source_video": "46 Сестра грустила, когда я уехала 2.4.mp4",
    "source_caption": "46 Сестра грустила, когда я уехала 1.0 подпись.md",
    "source_cover": "46 Сестра грустила, когда я уехала 2.0 обложка.png",
-   "status": "publishing",
+   "status": "published",
    "frame_url": "https://github.com/siva-visa/prompter/releases/download/reels/reel-46-edd5fb2c-frame.jpg",
    "key": "46 Сестра грустила, когда я уехала",
    "order": [
@@ -1182,7 +1182,10 @@
    ],
    "added": "2026-12-16 17:17",
    "format": "talking",
-   "locked_at": "2026-12-17 21:53"
+   "published_at_melbourne": "2026-12-17 21:56",
+   "instagram_url": "https://www.instagram.com/reel/DhDAldYChGr/",
+   "instagram_media_id": "18109348700411571",
+   "youtube_url": "https://youtube.com/shorts/B3jSNlQ1DYc"
   },
   {
    "video_url": "https://github.com/siva-visa/prompter/releases/download/reels/reel-47-99c487f1.mp4",
