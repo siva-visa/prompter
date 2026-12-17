@@ -1122,7 +1122,8 @@
    "published_at_melbourne": "2026-12-17 13:56",
    "instagram_url": "https://www.instagram.com/reel/DhCJ1_CBjdr/",
    "instagram_media_id": "18163760938513312",
-   "youtube_note": "YouTube quota (429 Video Uploads per day)"
+   "youtube_note": "YouTube quota (429 Video Uploads per day)",
+   "mac_synced": true
   },
   {
    "video_url": "https://github.com/siva-visa/prompter/releases/download/reels/reel-44-46fca1c1.mp4",
@@ -1143,7 +1144,8 @@
    "published_at_melbourne": "2026-12-17 15:55",
    "instagram_url": "https://www.instagram.com/reel/DhCXW8rB8dg/",
    "instagram_media_id": "18007276485042315",
-   "youtube_note": "YouTube quota"
+   "youtube_note": "YouTube quota",
+   "mac_synced": true
   },
   {
    "video_url": "https://github.com/siva-visa/prompter/releases/download/reels/reel-45-ca9b7e72.mp4",
@@ -1164,7 +1166,8 @@
    "published_at_melbourne": "2026-12-17 17:55",
    "instagram_url": "https://www.instagram.com/reel/DhClElsRTW_/",
    "instagram_media_id": "18118779011611427",
-   "youtube_note": "YouTube quota (429 Video Uploads per day)"
+   "youtube_note": "YouTube quota (429 Video Uploads per day)",
+   "mac_synced": true
   },
   {
    "video_url": "https://github.com/siva-visa/prompter/releases/download/reels/reel-46-edd5fb2c.mp4",
@@ -1185,7 +1188,8 @@
    "published_at_melbourne": "2026-12-17 21:56",
    "instagram_url": "https://www.instagram.com/reel/DhDAldYChGr/",
    "instagram_media_id": "18109348700411571",
-   "youtube_url": "https://youtube.com/shorts/B3jSNlQ1DYc"
+   "youtube_url": "https://youtube.com/shorts/B3jSNlQ1DYc",
+   "mac_synced": true
   },
   {
    "video_url": "https://github.com/siva-visa/prompter/releases/download/reels/reel-47-99c487f1.mp4",
@@ -1287,6 +1291,23 @@
     55
    ],
    "added": "2026-12-16 17:17",
+   "format": "talking"
+  },
+  {
+   "video_url": "https://github.com/siva-visa/prompter/releases/download/reels/reel-56-27906775.mp4",
+   "cover_url": "https://github.com/siva-visa/prompter/releases/download/reels/reel-56-27906775.jpg",
+   "caption": "Как я живу бесплатно в Австралии? Ответ у меня на руках 🐶\n\nЯ занимаюсь пэт-ситтингом: хозяева уезжают отдыхать, а я живу у них дома и смотрю за питомцами. Не плачу ни за аренду, ни за электричество, только за свою еду. Корм, вкусняшки и пакетики для собаки дают хозяева.\n\nА вы бы смогли так жить? Пишите в комментариях 👇\n\nХотите попробовать? Напишите мне в личку СИТТЕР, пришлю ссылку со скидкой 30% для новых участников.\n\nПереезд в Австралию. Пишите нам.\n\nБольше про переезд и жизнь в Австралии в моём блоге @emiliiazemskova 🇦🇺\n\n#австралия #пэтситтинг #housesitting #жизньвавстралии #переездвавстралию #собаки",
+   "source_video": "56 Как я живу бесплатно 1.4.mp4",
+   "source_caption": "56 Как я живу бесплатно 1.0 подпись.md",
+   "source_cover": "56 Как я живу бесплатно 1.0 обложка.png",
+   "status": "queued",
+   "frame_url": "https://github.com/siva-visa/prompter/releases/download/reels/reel-56-27906775-frame.jpg",
+   "key": "56 Как я живу бесплатно",
+   "order": [
+    0,
+    56
+   ],
+   "added": "2026-12-17 22:02",
    "format": "talking"
   },
   {
@@ -1539,7 +1560,8 @@
    "published_at_melbourne": "2026-12-17 14:58",
    "instagram_url": "https://www.instagram.com/reel/DhCQy4MhW3j/",
    "instagram_media_id": "17873546544658342",
-   "youtube_note": "YouTube quota"
+   "youtube_note": "YouTube quota",
+   "mac_synced": true
   },
   {
    "video_url": "https://github.com/siva-visa/prompter/releases/download/reels/mem-07-19d385f1.mp4",
@@ -1560,7 +1582,8 @@
    "published_at_melbourne": "2026-12-17 16:55",
    "instagram_url": "https://www.instagram.com/reel/DhCeX6zHjMu/",
    "instagram_media_id": "18003657794822918",
-   "youtube_note": "YouTube quota"
+   "youtube_note": "YouTube quota",
+   "mac_synced": true
   },
   {
    "video_url": "https://github.com/siva-visa/prompter/releases/download/reels/mem-08-6439ecb1.mp4",
@@ -1581,7 +1604,8 @@
    "published_at_melbourne": "2026-12-17 19:55",
    "instagram_url": "https://www.instagram.com/reel/DhCy0Fwvin-/",
    "instagram_media_id": "18459565813193800",
-   "youtube_url": "https://youtube.com/shorts/Myq8x5GIXxw"
+   "youtube_url": "https://youtube.com/shorts/Myq8x5GIXxw",
+   "mac_synced": true
   },
   {
    "video_url": "https://github.com/siva-visa/prompter/releases/download/reels/mem-09-b7a5ea56.mp4",
