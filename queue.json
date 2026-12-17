@@ -1110,7 +1110,7 @@
    "source_video": "43 Где познакомиться с австралийцем 1.6.mp4",
    "source_caption": "43 Где познакомиться с австралийцем 1.1 подпись.md",
    "source_cover": "43 Где познакомиться с австралийцем 3.0 обложка.png",
-   "status": "publishing",
+   "status": "published",
    "frame_url": "https://github.com/siva-visa/prompter/releases/download/reels/reel-43-55507eb9-frame.jpg",
    "key": "43 Где познакомиться с австралийцем",
    "order": [
@@ -1119,7 +1119,10 @@
    ],
    "added": "2026-12-16 17:17",
    "format": "talking",
-   "locked_at": "2026-12-17 13:53"
+   "published_at_melbourne": "2026-12-17 13:56",
+   "instagram_url": "https://www.instagram.com/reel/DhCJ1_CBjdr/",
+   "instagram_media_id": "18163760938513312",
+   "youtube_note": "YouTube quota (429 Video Uploads per day)"
   },
   {
    "video_url": "https://github.com/siva-visa/prompter/releases/download/reels/reel-44-46fca1c1.mp4",
