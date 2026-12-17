@@ -1565,7 +1565,7 @@
       "source_video": "Мем 08 Солнце 1.0.mp4",
       "source_caption": "Мем 08 Солнце 1.0 подпись.md",
       "source_cover": "Мем 08 Солнце 1.0 обложка.jpg",
-      "status": "publishing",
+      "status": "published",
       "frame_url": "https://github.com/siva-visa/prompter/releases/download/reels/mem-08-6439ecb1-frame.jpg",
       "key": "Мем 08 Солнце",
       "order": [
@@ -1574,7 +1574,10 @@
       ],
       "added": "2026-12-14 17:54",
       "format": "meme",
-      "locked_at": "2026-12-17 19:53"
+      "published_at_melbourne": "2026-12-17 19:55",
+      "instagram_url": "https://www.instagram.com/reel/DhCy0Fwvin-/",
+      "instagram_media_id": "18459565813193800",
+      "youtube_url": "https://youtube.com/shorts/Myq8x5GIXxw"
     },
     {
       "video_url": "https://github.com/siva-visa/prompter/releases/download/reels/mem-09-b7a5ea56.mp4",
