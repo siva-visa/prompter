@@ -1131,7 +1131,7 @@
       "source_video": "44 Почему сестра хочет в Австралию 1.6.mp4",
       "source_caption": "44 Почему сестра хочет в Австралию 1.0 подпись.md",
       "source_cover": "44 Почему сестра хочет в Австралию 2.0 обложка.png",
-      "status": "publishing",
+      "status": "published",
       "frame_url": "https://github.com/siva-visa/prompter/releases/download/reels/reel-44-46fca1c1-frame.jpg",
       "key": "44 Почему сестра хочет в Австралию",
       "order": [
@@ -1140,7 +1140,10 @@
       ],
       "added": "2026-12-16 17:17",
       "format": "talking",
-      "locked_at": "2026-12-17 15:53"
+      "published_at_melbourne": "2026-12-17 15:55",
+      "instagram_url": "https://www.instagram.com/reel/DhCXW8rB8dg/",
+      "instagram_media_id": "18007276485042315",
+      "youtube_note": "YouTube quota"
     },
     {
       "video_url": "https://github.com/siva-visa/prompter/releases/download/reels/reel-45-ca9b7e72.mp4",
