@@ -1152,7 +1152,7 @@
       "source_video": "45 Почему я выбрала Австралию 2.3.mp4",
       "source_caption": "45 Почему я выбрала Австралию 1.0 подпись.md",
       "source_cover": "45 Почему я выбрала Австралию 2.0 обложка.png",
-      "status": "publishing",
+      "status": "published",
       "frame_url": "https://github.com/siva-visa/prompter/releases/download/reels/reel-45-ca9b7e72-frame.jpg",
       "key": "45 Почему я выбрала Австралию",
       "order": [
@@ -1161,7 +1161,10 @@
       ],
       "added": "2026-12-16 17:17",
       "format": "talking",
-      "locked_at": "2026-12-17 17:54"
+      "published_at_melbourne": "2026-12-17 17:55",
+      "instagram_url": "https://www.instagram.com/reel/DhClElsRTW_/",
+      "instagram_media_id": "18118779011611427",
+      "youtube_note": "YouTube quota (429 Video Uploads per day)"
     },
     {
       "video_url": "https://github.com/siva-visa/prompter/releases/download/reels/reel-46-edd5fb2c.mp4",
