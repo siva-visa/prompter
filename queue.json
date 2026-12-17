@@ -1540,7 +1540,7 @@
       "source_video": "Мем 07 Сороки 1.0.mp4",
       "source_caption": "Мем 07 Сороки 1.0 подпись.md",
       "source_cover": "Мем 07 Сороки 1.0 обложка.jpg",
-      "status": "queued",
+      "status": "publishing",
       "frame_url": "https://github.com/siva-visa/prompter/releases/download/reels/mem-07-19d385f1-frame.jpg",
       "key": "Мем 07 Сороки",
       "order": [
@@ -1548,7 +1548,8 @@
         7
       ],
       "added": "2026-12-14 17:54",
-      "format": "meme"
+      "format": "meme",
+      "locked_at": "2026-12-17 16:53"
     },
     {
       "video_url": "https://github.com/siva-visa/prompter/releases/download/reels/mem-08-6439ecb1.mp4",
