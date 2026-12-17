@@ -1515,7 +1515,7 @@
    "source_video": "Мем 06 Новый год 1.0.mp4",
    "source_caption": "Мем 06 Новый год 1.0 подпись.md",
    "source_cover": "Мем 06 Новый год 1.0 обложка.jpg",
-   "status": "publishing",
+   "status": "published",
    "frame_url": "https://github.com/siva-visa/prompter/releases/download/reels/mem-06-d6fcc347-frame.jpg",
    "key": "Мем 06 Новый год",
    "order": [
@@ -1524,7 +1524,10 @@
    ],
    "added": "2026-12-14 17:54",
    "format": "meme",
-   "locked_at": "2026-12-17 14:53"
+   "published_at_melbourne": "2026-12-17 14:58",
+   "instagram_url": "https://www.instagram.com/reel/DhCQy4MhW3j/",
+   "instagram_media_id": "17873546544658342",
+   "youtube_note": "YouTube quota"
   },
   {
    "video_url": "https://github.com/siva-visa/prompter/releases/download/reels/mem-07-19d385f1.mp4",
