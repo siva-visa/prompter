@@ -1630,7 +1630,7 @@
    "source_video": "79 Сантехники и автоэлектрики 1.3.mp4",
    "source_caption": "Подпись 1.0.txt",
    "source_cover": "79 Сантехники и автоэлектрики 1.1 обложка.png",
-   "status": "publishing",
+   "status": "published",
    "frame_url": "https://github.com/siva-visa/prompter/releases/download/reels/reel-79-e12d4190-frame.jpg",
    "key": "79 Сантехники и автоэлектрики",
    "order": [
@@ -1643,7 +1643,11 @@
    "ig_username": "emiliiazemskova",
    "format": "talking",
    "priority": true,
-   "locked_at": "2026-12-18 19:53"
+   "locked_at": "2026-12-18 19:53",
+   "published_at_melbourne": "2026-12-18 19:56",
+   "instagram_url": "https://www.instagram.com/reel/DhFXnxnoF5j/",
+   "instagram_media_id": "18616620187067490",
+   "youtube_url": "https://youtube.com/shorts/Z3hUYmKe554"
   },
   {
    "video_url": "https://github.com/siva-visa/prompter/releases/download/reels/reel-80-b2bc0184.mp4",
