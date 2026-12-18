@@ -1198,7 +1198,7 @@
       "source_video": "47 Зачем ехать на Бали перед Австралией 2.3.mp4",
       "source_caption": "47 Зачем ехать на Бали перед Австралией 1.0 подпись.md",
       "source_cover": "47 Зачем ехать на Бали перед Австралией 2.0 обложка.png",
-      "status": "publishing",
+      "status": "published",
       "frame_url": "https://github.com/siva-visa/prompter/releases/download/reels/reel-47-99c487f1-frame.jpg",
       "key": "47 Зачем ехать на Бали перед Австралией",
       "order": [
@@ -1210,7 +1210,10 @@
       "lang": "ru",
       "account": "instagram_adital-cane",
       "ig_username": "emiliiazemskova",
-      "locked_at": "2026-12-18 21:53"
+      "published_at_melbourne": "2026-12-18 21:57",
+      "instagram_url": "https://www.instagram.com/reel/DhFlWBXBDD1/",
+      "instagram_media_id": "18086797370354988",
+      "youtube_url": "https://youtube.com/shorts/VRAXyh6SIos"
     },
     {
       "video_url": "https://github.com/siva-visa/prompter/releases/download/reels/reel-48-2d781bac.mp4",
