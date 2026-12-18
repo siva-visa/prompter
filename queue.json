@@ -1660,7 +1660,7 @@
    "source_video": "80 Экологи 1.2.mp4",
    "source_caption": "Подпись 1.0.txt",
    "source_cover": "80 Экологи 1.1 обложка.png",
-   "status": "publishing",
+   "status": "published",
    "frame_url": "https://github.com/siva-visa/prompter/releases/download/reels/reel-80-b2bc0184-frame.jpg",
    "key": "80 Экологи",
    "order": [
@@ -1673,7 +1673,11 @@
    "ig_username": "emiliiazemskova",
    "format": "talking",
    "priority": true,
-   "locked_at": "2026-12-19 07:53"
+   "published_at_melbourne": "2026-12-19 08:03",
+   "instagram_url": "https://www.instagram.com/reel/DhGqOxZwrZ9/",
+   "instagram_media_id": "17944778988405031",
+   "youtube_url": "https://youtube.com/shorts/7E17WxzNy60",
+   "youtube_note": "Shorts: название сокращено, обложка = первый кадр"
   },
   {
    "video_url": "https://github.com/siva-visa/prompter/releases/download/reels/mem-01-48b02166.mp4",
