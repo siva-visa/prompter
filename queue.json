@@ -1586,7 +1586,7 @@
       "source_video": "75 Опыт работы 1.2.mp4",
       "source_caption": "Подпись 1.0.txt",
       "source_cover": "75 Опыт работы 1.1 обложка.png",
-      "status": "publishing",
+      "status": "problem",
       "frame_url": "https://github.com/siva-visa/prompter/releases/download/reels/reel-75-79d9d9d8-frame.jpg",
       "key": "75 Опыт работы",
       "order": [
@@ -1599,7 +1599,7 @@
       "ig_username": "emiliiazemskova",
       "format": "talking",
       "priority": true,
-      "locked_at": "2026-12-18 11:53"
+      "note": "Подпись пересказывает изменение закона (таблица баллов F2026L01742), это подпадает под запрет на трактовку миграционных правил. Не опубликовано, нужно решение Эмилии."
     },
     {
       "video_url": "https://github.com/siva-visa/prompter/releases/download/reels/reel-77-72535dc2.mp4",
