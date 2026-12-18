@@ -1864,7 +1864,7 @@
       "source_video": "Мем 09 Цена переезда 1.0.mp4",
       "source_caption": "Мем 09 Цена переезда 1.0 подпись.md",
       "source_cover": "Мем 09 Цена переезда 1.0 обложка.jpg",
-      "status": "publishing",
+      "status": "published",
       "frame_url": "https://github.com/siva-visa/prompter/releases/download/reels/mem-09-b7a5ea56-frame.jpg",
       "key": "Мем 09 Цена переезда",
       "order": [
@@ -1876,7 +1876,10 @@
       "lang": "ru",
       "account": "instagram_adital-cane",
       "ig_username": "emiliiazemskova",
-      "locked_at": "2026-12-19 09:53"
+      "published_at_melbourne": "2026-12-19 09:57",
+      "instagram_url": "https://www.instagram.com/reel/DhG3--0BzHM/",
+      "instagram_media_id": "18101463899654622",
+      "youtube_note": "YouTube quota"
     },
     {
       "video_url": "https://github.com/siva-visa/prompter/releases/download/reels/mem-10-aa5af5a6.mp4",
