@@ -1320,7 +1320,7 @@
    "source_video": "55 Что делает пэт-ситтер 1.2.mp4",
    "source_caption": "55 Что делает пэт-ситтер 1.0 подпись.md",
    "source_cover": "55 Что делает пэт-ситтер 1.0 обложка.png",
-   "status": "publishing",
+   "status": "published",
    "frame_url": "https://github.com/siva-visa/prompter/releases/download/reels/reel-55-d9e4ad32-frame.jpg",
    "key": "55 Что делает пэт-ситтер",
    "order": [
@@ -1332,7 +1332,10 @@
    "lang": "ru",
    "account": "instagram_adital-cane",
    "ig_username": "emiliiazemskova",
-   "locked_at": "2026-12-20 07:53"
+   "published_at_melbourne": "2026-12-20 07:56",
+   "instagram_url": "https://www.instagram.com/reel/DhJOyS8HKzJ/",
+   "instagram_media_id": "18096486635222642",
+   "youtube_note": "YouTube quota"
   },
   {
    "video_url": "https://github.com/siva-visa/prompter/releases/download/reels/reel-56-27906775.mp4",
