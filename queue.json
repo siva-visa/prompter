@@ -1898,7 +1898,7 @@
    "source_video": "Мем 10 Русская речь 1.0.mp4",
    "source_caption": "Мем 10 Русская речь 1.0 подпись.md",
    "source_cover": "Мем 10 Русская речь 1.0 обложка.jpg",
-   "status": "queued",
+   "status": "publishing",
    "frame_url": "https://github.com/siva-visa/prompter/releases/download/reels/mem-10-aa5af5a6-frame.jpg",
    "key": "Мем 10 Русская речь",
    "order": [
@@ -1909,7 +1909,8 @@
    "format": "meme",
    "lang": "ru",
    "account": "instagram_adital-cane",
-   "ig_username": "emiliiazemskova"
+   "ig_username": "emiliiazemskova",
+   "locked_at": "2026-12-19 13:53"
   },
   {
    "video_url": "https://github.com/siva-visa/prompter/releases/download/reels/mem-11-1d182f7a.mp4",
