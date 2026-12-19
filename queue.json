@@ -1296,7 +1296,7 @@
       "source_video": "54 Хотела лабрадора 3.4.mp4",
       "source_caption": "54 Хотела лабрадора 1.2 подпись.md",
       "source_cover": "54 Хотела лабрадора 1.0 обложка.png",
-      "status": "publishing",
+      "status": "published",
       "frame_url": "https://github.com/siva-visa/prompter/releases/download/reels/reel-54-2fffe492-frame.jpg",
       "key": "54 Хотела лабрадора",
       "order": [
@@ -1308,7 +1308,10 @@
       "lang": "ru",
       "account": "instagram_adital-cane",
       "ig_username": "emiliiazemskova",
-      "locked_at": "2026-12-19 19:53"
+      "published_at_melbourne": "2026-12-19 19:57",
+      "instagram_url": "https://www.instagram.com/reel/DhH8vbUSwut/",
+      "instagram_media_id": "18109679375531560",
+      "youtube_url": "https://youtube.com/shorts/zVi5-z3ELxo"
     },
     {
       "video_url": "https://github.com/siva-visa/prompter/releases/download/reels/reel-55-d9e4ad32.mp4",
