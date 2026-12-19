@@ -1954,7 +1954,7 @@
       "source_video": "Мем 12 Барбекю 1.0.mp4",
       "source_caption": "Мем 12 Барбекю 1.0 подпись.md",
       "source_cover": "Мем 12 Барбекю 1.0 обложка.jpg",
-      "status": "publishing",
+      "status": "published",
       "frame_url": "https://github.com/siva-visa/prompter/releases/download/reels/mem-12-4d2c2018-frame.jpg",
       "key": "Мем 12 Барбекю",
       "order": [
@@ -1966,7 +1966,10 @@
       "lang": "ru",
       "account": "instagram_adital-cane",
       "ig_username": "emiliiazemskova",
-      "locked_at": "2026-12-19 17:53"
+      "published_at_melbourne": "2026-12-19 17:55",
+      "instagram_url": "https://www.instagram.com/reel/DhHu7FrqA0o/",
+      "instagram_media_id": "17959162305341043",
+      "youtube_note": "YouTube quota"
     },
     {
       "video_url": "https://github.com/siva-visa/prompter/releases/download/reels/mem-13-9c05872d.mp4",
