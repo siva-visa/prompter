@@ -1222,7 +1222,7 @@
       "source_video": "48 Маркетолога проспонсировали в Австралию 2.3.mp4",
       "source_caption": "48 Маркетолога проспонсировали в Австралию 1.0 подпись.md",
       "source_cover": "48 Маркетолога проспонсировали в Австралию 1.1 обложка.png",
-      "status": "publishing",
+      "status": "published",
       "frame_url": "https://github.com/siva-visa/prompter/releases/download/reels/reel-48-2d781bac-frame.jpg",
       "key": "48 Маркетолога проспонсировали в Австралию",
       "order": [
@@ -1234,7 +1234,10 @@
       "lang": "ru",
       "account": "instagram_adital-cane",
       "ig_username": "emiliiazemskova",
-      "locked_at": "2026-12-19 11:53"
+      "published_at_melbourne": "2026-12-19 11:58",
+      "instagram_url": "https://www.instagram.com/reel/DhHFq1nPGed/",
+      "instagram_media_id": "18129036587316926",
+      "youtube_note": "YouTube quota"
     },
     {
       "video_url": "https://github.com/siva-visa/prompter/releases/download/reels/reel-52-9de4c611.mp4",
