@@ -1272,7 +1272,7 @@
    "source_video": "53 Собаки антистресс 3.3.mp4",
    "source_caption": "53 Собаки антистресс 1.2 подпись.md",
    "source_cover": "53 Собаки антистресс 1.0 обложка.png",
-   "status": "publishing",
+   "status": "published",
    "frame_url": "https://github.com/siva-visa/prompter/releases/download/reels/reel-53-b95fa58a-frame.jpg",
    "key": "53 Собаки антистресс",
    "order": [
@@ -1284,7 +1284,10 @@
    "lang": "ru",
    "account": "instagram_adital-cane",
    "ig_username": "emiliiazemskova",
-   "locked_at": "2026-12-19 16:54"
+   "published_at_melbourne": "2026-12-19 16:58",
+   "instagram_url": "https://www.instagram.com/reel/DhHnzu8M-hc/",
+   "instagram_media_id": "18476561968140987",
+   "youtube_note": "YouTube quota"
   },
   {
    "video_url": "https://github.com/siva-visa/prompter/releases/download/reels/reel-54-2fffe492.mp4",
