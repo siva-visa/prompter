@@ -1248,7 +1248,7 @@
    "source_video": "52 Без аренды 5 месяцев 3.4.mp4",
    "source_caption": "52 Без аренды 5 месяцев 1.2 подпись.md",
    "source_cover": "52 Без аренды 5 месяцев 1.0 обложка.png",
-   "status": "queued",
+   "status": "publishing",
    "frame_url": "https://github.com/siva-visa/prompter/releases/download/reels/reel-52-9de4c611-frame.jpg",
    "key": "52 Без аренды 5 месяцев",
    "order": [
@@ -1259,7 +1259,8 @@
    "format": "talking",
    "lang": "ru",
    "account": "instagram_adital-cane",
-   "ig_username": "emiliiazemskova"
+   "ig_username": "emiliiazemskova",
+   "locked_at": "2026-12-19 14:56"
   },
   {
    "video_url": "https://github.com/siva-visa/prompter/releases/download/reels/reel-53-b95fa58a.mp4",
