@@ -1926,7 +1926,7 @@
       "source_video": "Мем 11 Кенгуру 1.0.mp4",
       "source_caption": "Мем 11 Кенгуру 1.0 подпись.md",
       "source_cover": "Мем 11 Кенгуру 1.0 обложка.jpg",
-      "status": "publishing",
+      "status": "published",
       "frame_url": "https://github.com/siva-visa/prompter/releases/download/reels/mem-11-1d182f7a-frame.jpg",
       "key": "Мем 11 Кенгуру",
       "order": [
@@ -1938,7 +1938,9 @@
       "lang": "ru",
       "account": "instagram_adital-cane",
       "ig_username": "emiliiazemskova",
-      "locked_at": "2026-12-19 15:53"
+      "published_at_melbourne": "2026-12-19 15:55",
+      "instagram_url": "https://www.instagram.com/reel/DhHg6sxNTPJ/",
+      "instagram_media_id": "18002899523830770"
     },
     {
       "video_url": "https://github.com/siva-visa/prompter/releases/download/reels/mem-12-4d2c2018.mp4",
