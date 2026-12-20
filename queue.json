@@ -2010,7 +2010,7 @@
    "source_video": "Мем 14 Расстояния 1.0.mp4",
    "source_caption": "Мем 14 Расстояния 1.0 подпись.md",
    "source_cover": "Мем 14 Расстояния 1.0 обложка.jpg",
-   "status": "publishing",
+   "status": "published",
    "frame_url": "https://github.com/siva-visa/prompter/releases/download/reels/mem-14-5fb2b7f8-frame.jpg",
    "key": "Мем 14 Расстояния",
    "order": [
@@ -2022,7 +2022,11 @@
    "lang": "ru",
    "account": "instagram_adital-cane",
    "ig_username": "emiliiazemskova",
-   "locked_at": "2026-12-21 07:53"
+   "locked_at": "2026-12-21 07:53",
+   "published_at_melbourne": "2026-12-21 07:55",
+   "instagram_url": "https://www.instagram.com/reel/DhLzloIH4qq/",
+   "instagram_media_id": "18095359439268324",
+   "youtube_note": "YouTube quota"
   },
   {
    "video_url": "https://github.com/siva-visa/prompter/releases/download/reels/mem-15-1bf7d793.mp4",
