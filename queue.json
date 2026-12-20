@@ -1344,7 +1344,7 @@
       "source_video": "56 Как я живу бесплатно 1.4.mp4",
       "source_caption": "56 Как я живу бесплатно 1.0 подпись.md",
       "source_cover": "56 Как я живу бесплатно 1.0 обложка.png",
-      "status": "publishing",
+      "status": "published",
       "frame_url": "https://github.com/siva-visa/prompter/releases/download/reels/reel-56-27906775-frame.jpg",
       "key": "56 Как я живу бесплатно",
       "order": [
@@ -1356,7 +1356,10 @@
       "lang": "ru",
       "account": "instagram_adital-cane",
       "ig_username": "emiliiazemskova",
-      "locked_at": "2026-12-21 09:53"
+      "published_at_melbourne": "2026-12-21 09:57",
+      "instagram_url": "https://www.instagram.com/reel/DhMBWiShQTS/",
+      "instagram_media_id": "18199852123399622",
+      "youtube_note": "YouTube quota"
     },
     {
       "video_url": "https://github.com/siva-visa/prompter/releases/download/reels/reel-57-b6a3105f.mp4",
