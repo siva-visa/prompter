@@ -1421,7 +1421,7 @@
       "source_video": "Пять месяцев 3.4.mp4",
       "source_caption": "Пять месяцев 1.5 подпись.txt",
       "source_cover": "Пять месяцев 2.0 обложка.png",
-      "status": "publishing",
+      "status": "published",
       "frame_url": "https://github.com/siva-visa/prompter/releases/download/reels/reel-59-58aaf3f2-frame.jpg",
       "key": "59 Пять месяцев",
       "order": [
@@ -1433,7 +1433,10 @@
       "lang": "ru",
       "account": "instagram_adital-cane",
       "ig_username": "emiliiazemskova",
-      "locked_at": "2026-12-21 16:30"
+      "published_at_melbourne": "2026-12-21 16:33",
+      "instagram_url": "https://www.instagram.com/reel/DhMuyVdh-ey/",
+      "instagram_media_id": "18137508655686530",
+      "youtube_note": "YouTube quota (дневной лимит загрузок исчерпан в этом же запуске, повтор не делался)"
     },
     {
       "video_url": "https://github.com/siva-visa/prompter/releases/download/reels/reel-60-e12e1818.mp4",
