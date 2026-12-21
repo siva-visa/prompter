@@ -2078,7 +2078,7 @@
       "source_video": "Мем 16 Магазины 1.0.mp4",
       "source_caption": "Мем 16 Магазины 1.0 подпись.md",
       "source_cover": "Мем 16 Магазины 1.0 обложка.jpg",
-      "status": "publishing",
+      "status": "published",
       "frame_url": "https://github.com/siva-visa/prompter/releases/download/reels/mem-16-5dcd7245-frame.jpg",
       "key": "Мем 16 Магазины",
       "order": [
@@ -2090,7 +2090,10 @@
       "lang": "ru",
       "account": "instagram_adital-cane",
       "ig_username": "emiliiazemskova",
-      "locked_at": "2026-12-21 14:53"
+      "published_at_melbourne": "2026-12-21 14:56",
+      "instagram_url": "https://www.instagram.com/reel/DhMj3e8B9kj/",
+      "instagram_media_id": "18148941997581524",
+      "youtube_note": "YouTube quota"
     }
   ]
 }
