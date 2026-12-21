@@ -1469,7 +1469,7 @@
       "source_video": "Анна 2 Обман на первой работе 1.3.mp4",
       "source_caption": "Подпись 1.0.txt",
       "source_cover": "Обложка 1.1.png",
-      "status": "queued",
+      "status": "publishing",
       "frame_url": "https://github.com/siva-visa/prompter/releases/download/reels/reel-61-a684ec8a-frame.jpg",
       "key": "61 Анна 2 Обман на первой работе",
       "order": [
@@ -1480,7 +1480,8 @@
       "format": "talking",
       "lang": "ru",
       "account": "instagram_adital-cane",
-      "ig_username": "emiliiazemskova"
+      "ig_username": "emiliiazemskova",
+      "locked_at": "2026-12-21 17:32"
     },
     {
       "video_url": "https://github.com/siva-visa/prompter/releases/download/reels/reel-62-749937ee.mp4",
