@@ -1373,7 +1373,7 @@
    "source_video": "57 Взаимовыгодно 1.5.mp4",
    "source_caption": "57 Взаимовыгодно 1.0 подпись.md",
    "source_cover": "57 Взаимовыгодно 1.0 обложка.png",
-   "status": "publishing",
+   "status": "published",
    "frame_url": "https://github.com/siva-visa/prompter/releases/download/reels/reel-57-b6a3105f-frame.jpg",
    "key": "57 Взаимовыгодно",
    "order": [
@@ -1385,7 +1385,10 @@
    "lang": "ru",
    "account": "instagram_adital-cane",
    "ig_username": "emiliiazemskova",
-   "locked_at": "2026-12-21 13:53"
+   "published_at_melbourne": "2026-12-21 13:58",
+   "instagram_url": "https://www.instagram.com/reel/DhMdBKSAEqi/",
+   "instagram_media_id": "17885494248547458",
+   "youtube_note": "YouTube quota"
   },
   {
    "video_url": "https://github.com/siva-visa/prompter/releases/download/reels/reel-58-4108f9d4.mp4",
