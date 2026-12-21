@@ -1397,7 +1397,7 @@
       "source_video": "58 Без аренды в любой стране 1.6.mp4",
       "source_caption": "58 Без аренды в любой стране 1.0 подпись.md",
       "source_cover": "58 Без аренды в любой стране 1.0 обложка.png",
-      "status": "queued",
+      "status": "publishing",
       "frame_url": "https://github.com/siva-visa/prompter/releases/download/reels/reel-58-4108f9d4-frame.jpg",
       "key": "58 Без аренды в любой стране",
       "order": [
@@ -1408,7 +1408,8 @@
       "format": "talking",
       "lang": "ru",
       "account": "instagram_adital-cane",
-      "ig_username": "emiliiazemskova"
+      "ig_username": "emiliiazemskova",
+      "locked_at": "2026-12-21 16:04"
     },
     {
       "video_url": "https://github.com/siva-visa/prompter/releases/download/reels/reel-59-58aaf3f2.mp4",
