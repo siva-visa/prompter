@@ -1596,7 +1596,7 @@
    "source_video": "72 Разработчики 1.2.mp4",
    "source_caption": "72 Разработчики 1.1 подпись.md",
    "source_cover": "72 Разработчики 1.0 обложка.png",
-   "status": "queued",
+   "status": "publishing",
    "frame_url": "https://github.com/siva-visa/prompter/releases/download/reels/reel-72-43b23d3a-frame.jpg",
    "key": "72 Разработчики",
    "order": [
@@ -1607,7 +1607,8 @@
    "format": "talking",
    "lang": "ru",
    "account": "instagram_adital-cane",
-   "ig_username": "emiliiazemskova"
+   "ig_username": "emiliiazemskova",
+   "locked_at": "2026-12-22 18:11"
   },
   {
    "video_url": "https://github.com/siva-visa/prompter/releases/download/reels/reel-73-9cf00d21.mp4",
