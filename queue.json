@@ -1572,7 +1572,7 @@
    "source_video": "Анна коллаб 1.5.mp4",
    "source_caption": "Подпись 1.1.txt",
    "source_cover": "Обложка 1.1.png",
-   "status": "publishing",
+   "status": "published",
    "frame_url": "https://github.com/siva-visa/prompter/releases/download/reels/reel-65-dec0a12a-frame.jpg",
    "key": "65 Анна коллаб",
    "order": [
@@ -1584,7 +1584,10 @@
    "lang": "ru",
    "account": "instagram_adital-cane",
    "ig_username": "emiliiazemskova",
-   "locked_at": "2026-12-22 17:31"
+   "published_at_melbourne": "2026-12-22 17:35",
+   "instagram_url": "https://www.instagram.com/reel/DhPafU0tENT/",
+   "instagram_media_id": "17881401036585875",
+   "youtube_note": "YouTube quota (429 при первом рилсе этого запуска, повтор не делался)"
   },
   {
    "video_url": "https://github.com/siva-visa/prompter/releases/download/reels/reel-72-43b23d3a.mp4",
