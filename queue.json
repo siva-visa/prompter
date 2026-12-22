@@ -1547,7 +1547,7 @@
    "source_video": "Анна горизонтально 1 Америка номер 2 1.2.mp4",
    "source_caption": "Подпись 1.0.txt",
    "source_cover": "Обложка 1.1.png",
-   "status": "publishing",
+   "status": "published",
    "frame_url": "https://github.com/siva-visa/prompter/releases/download/reels/reel-64-4334e002-frame.jpg",
    "key": "64 Анна горизонтально 1 Америка номер 2",
    "order": [
@@ -1560,7 +1560,10 @@
    "account": "instagram_adital-cane",
    "ig_username": "emiliiazemskova",
    "note": "2026-12-22 16:35 сброс: Composio вышел из сессии после создания контейнера, публикации не было",
-   "locked_at": "2026-12-22 17:11"
+   "published_at_melbourne": "2026-12-22 17:16",
+   "instagram_url": "https://www.instagram.com/reel/DhPYIHXn94P/",
+   "instagram_media_id": "18103104308556630",
+   "youtube_note": "YouTube quota"
   },
   {
    "video_url": "https://github.com/siva-visa/prompter/releases/download/reels/reel-65-dec0a12a.mp4",
