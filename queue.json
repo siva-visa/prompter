@@ -1651,7 +1651,7 @@
    "source_video": "74 Баллы за возраст 1.2.mp4",
    "source_caption": "Подпись 1.0.txt",
    "source_cover": "74 Баллы за возраст 1.1 обложка.png",
-   "status": "problem",
+   "status": "queued",
    "frame_url": "https://github.com/siva-visa/prompter/releases/download/reels/reel-74-7480d7ed-frame.jpg",
    "key": "74 Баллы за возраст",
    "order": [
@@ -1664,16 +1664,17 @@
    "ig_username": "emiliiazemskova",
    "format": "talking",
    "priority": true,
-   "note": "Подпись пересказывает изменение закона (таблица баллов F2026L01742), это подпадает под запрет на трактовку миграционных правил. Не опубликовано, нужно решение Эмилии."
+   "note": "Emiliia approved publishing 23.12.2026 after the figures were checked against F2026L01742 and Home Affairs.",
+   "owner_approved_caption": "2026-12-23"
   },
   {
    "video_url": "https://github.com/siva-visa/prompter/releases/download/reels/reel-75-79d9d9d8.mp4",
    "cover_url": "https://github.com/siva-visa/prompter/releases/download/reels/reel-75-79d9d9d8.jpg",
-   "caption": "Чтобы переехать в Австралию, больше не нужно 10 лет опыта. С 1 июля 2027 года меняется таблица баллов для виз 189, 190 и 491.\n\nПересказываю постановление F2026L01742:\n• достаточно 2 лет работы за последние 10 лет, больше лет баллов не добавляют\n• 20 баллов, если профессия требует высшего образования (Skill Level 1)\n• 10 баллов, если ниже, например колледж (Skill Level 2)\n• опыт в Австралии и в другой стране считается одинаково\n• засчитывается и работа в близкой профессии\n\nЭто не миграционная консультация. Как это касается именно вас, может разобрать только зарегистрированный миграционный агент: он есть у нас в команде. Ссылка на консультацию в профиле.\n\nБольше про переезд и жизнь в Австралии в моём блоге @emiliiazemskova\n\n#австралия #переездвавстралию #иммиграциявавстралию #визававстралию #работававстралии",
+   "caption": "Чтобы переехать в Австралию, не нужно 10 лет опыта. С 1 июля 2027 года меняется таблица баллов для виз 189, 190 и 491.\n\nПересказываю постановление F2026L01742:\n• достаточно 2 лет работы за последние 10 лет, больше лет баллов не добавляют\n• 20 баллов, если профессия требует высшего образования (Skill Level 1)\n• 10 баллов, если ниже, например колледж (Skill Level 2)\n• для Skill Level 3 и ниже баллов за опыт в новой таблице нет\n• опыт в Австралии и в другой стране считается одинаково\n• засчитывается и работа в близкой профессии\n\nЭто не миграционная консультация. Как это касается именно вас, может разобрать только зарегистрированный миграционный агент: он есть у нас в команде. Ссылка на консультацию в профиле.\n\nБольше про переезд и жизнь в Австралии в моём блоге @emiliiazemskova\n\n#австралия #переездвавстралию #иммиграциявавстралию #визававстралию #работававстралии",
    "source_video": "75 Опыт работы 1.2.mp4",
-   "source_caption": "Подпись 1.0.txt",
+   "source_caption": "Подпись 1.1.txt",
    "source_cover": "75 Опыт работы 1.1 обложка.png",
-   "status": "problem",
+   "status": "queued",
    "frame_url": "https://github.com/siva-visa/prompter/releases/download/reels/reel-75-79d9d9d8-frame.jpg",
    "key": "75 Опыт работы",
    "order": [
@@ -1686,7 +1687,8 @@
    "ig_username": "emiliiazemskova",
    "format": "talking",
    "priority": true,
-   "note": "Подпись пересказывает изменение закона (таблица баллов F2026L01742), это подпадает под запрет на трактовку миграционных правил. Не опубликовано, нужно решение Эмилии."
+   "note": "Emiliia approved publishing 23.12.2026 after the figures were checked against F2026L01742 and Home Affairs.",
+   "owner_approved_caption": "2026-12-23"
   },
   {
    "video_url": "https://github.com/siva-visa/prompter/releases/download/reels/reel-77-72535dc2.mp4",
@@ -1695,7 +1697,7 @@
    "source_video": "77 Три важные даты 1.4.mp4",
    "source_caption": "Подпись 1.0.txt",
    "source_cover": "77 Три важные даты 1.1 обложка.png",
-   "status": "problem",
+   "status": "queued",
    "frame_url": "https://github.com/siva-visa/prompter/releases/download/reels/reel-77-72535dc2-frame.jpg",
    "key": "77 Три важные даты",
    "order": [
@@ -1708,7 +1710,8 @@
    "ig_username": "emiliiazemskova",
    "format": "talking",
    "priority": true,
-   "note": "Подпись пересказывает изменения правил виз 189/190/491 (даты, баллы): это трактовка миграционных правил, по правилам автопостера не публикуется. Нужна ручная проверка Эмилии."
+   "note": "Emiliia approved publishing 23.12.2026 after the figures were checked against F2026L01742 and Home Affairs.",
+   "owner_approved_caption": "2026-12-23"
   },
   {
    "video_url": "https://github.com/siva-visa/prompter/releases/download/reels/reel-79-e12d4190.mp4",
