@@ -1846,7 +1846,7 @@
    "source_video": "81 Повтор 4 Тренера по теннису 1.0.mp4",
    "source_caption": "81 Повтор 4 Тренера по теннису 1.0 подпись.md",
    "source_cover": "81 Повтор 4 Тренера по теннису 1.0 обложка.png",
-   "status": "publishing",
+   "status": "published",
    "frame_url": "https://github.com/siva-visa/prompter/releases/download/reels/reel-81-af0b2d16-frame.jpg",
    "key": "81 Повтор 4 Тренера по теннису пригласили на ПМЖ",
    "order": [
@@ -1858,7 +1858,10 @@
    "account": "instagram_adital-cane",
    "ig_username": "emiliiazemskova",
    "format": "repeat",
-   "locked_at": "2026-12-24 18:11"
+   "published_at_melbourne": "2026-12-24 18:17",
+   "instagram_url": "https://www.instagram.com/reel/DhUomMZBJru/",
+   "instagram_media_id": "17918060220591573",
+   "youtube_note": "YouTube quota"
   },
   {
    "video_url": "https://github.com/siva-visa/prompter/releases/download/reels/reel-82-b7ecd339.mp4",
