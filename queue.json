@@ -1931,7 +1931,7 @@
    "source_video": "84 Сварщики и автомеханики 1.1.mp4",
    "source_caption": "Подпись 1.0.txt",
    "source_cover": "84 Сварщики и автомеханики 1.1 обложка.png",
-   "status": "publishing",
+   "status": "published",
    "frame_url": "https://github.com/siva-visa/prompter/releases/download/reels/reel-84-6e38ff6b-frame.jpg",
    "key": "84 Сварщики и автомеханики",
    "order": [
@@ -1943,7 +1943,10 @@
    "account": "instagram_adital-cane",
    "ig_username": "emiliiazemskova",
    "format": "talking",
-   "locked_at": "2026-12-24 20:31"
+   "published_at_melbourne": "2026-12-24 20:33",
+   "instagram_url": "https://www.instagram.com/reel/DhU4pCDhLbM/",
+   "instagram_media_id": "18149843272716891",
+   "youtube_url": "https://youtube.com/shorts/2ISprAsWK5E"
   },
   {
    "video_url": "https://github.com/siva-visa/prompter/releases/download/reels/reel-85-b98dbf22.mp4",
