@@ -1711,7 +1711,7 @@
    "source_video": "74 Баллы за возраст 1.2.mp4",
    "source_caption": "Подпись 1.0.txt",
    "source_cover": "74 Баллы за возраст 1.1 обложка.png",
-   "status": "queued",
+   "status": "publishing",
    "frame_url": "https://github.com/siva-visa/prompter/releases/download/reels/reel-74-7480d7ed-frame.jpg",
    "key": "74 Баллы за возраст",
    "order": [
@@ -1725,7 +1725,8 @@
    "format": "talking",
    "priority": true,
    "note": "Emiliia approved publishing 23.12.2026 after the figures were checked against F2026L01742 and Home Affairs.",
-   "owner_approved_caption": "2026-12-23"
+   "owner_approved_caption": "2026-12-23",
+   "locked_at": "2026-12-24 16:11"
   },
   {
    "video_url": "https://github.com/siva-visa/prompter/releases/download/reels/reel-75-79d9d9d8.mp4",
