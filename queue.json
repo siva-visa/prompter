@@ -1866,7 +1866,7 @@
    "source_video": "82 Кому за 30 новые баллы 1.8.mp4",
    "source_caption": "Подпись 1.0.txt",
    "source_cover": "82 Кому за 30 новые баллы 1.1 обложка.png",
-   "status": "publishing",
+   "status": "published",
    "frame_url": "https://github.com/siva-visa/prompter/releases/download/reels/reel-82-b7ecd339-frame.jpg",
    "key": "82 Кому за 30 новые баллы",
    "order": [
@@ -1879,7 +1879,10 @@
    "ig_username": "emiliiazemskova",
    "format": "talking",
    "priority": true,
-   "locked_at": "2026-12-24 17:31"
+   "published_at_melbourne": "2026-12-24 17:33",
+   "instagram_url": "https://www.instagram.com/reel/DhUkB4DlSGS/",
+   "instagram_media_id": "18104331128647402",
+   "youtube_note": "YouTube quota (daily uploads limit already hit at 17:15, not retried)"
   },
   {
    "video_url": "https://github.com/siva-visa/prompter/releases/download/reels/reel-83-dfec5132.mp4",
