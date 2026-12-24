@@ -1272,7 +1272,7 @@
    "source_video": "50 Три вещи, которые бесят меня в Австралии 2.1.mp4",
    "source_caption": "50 Три вещи, которые бесят меня в Австралии 1.0 подпись.md",
    "source_cover": "50 Три вещи, которые бесят меня в Австралии 1.1 обложка.png",
-   "status": "publishing",
+   "status": "published",
    "frame_url": "https://github.com/siva-visa/prompter/releases/download/reels/reel-50-6a7e86be-frame.jpg",
    "key": "50 Три вещи, которые бесят меня в Австралии",
    "order": [
@@ -1284,7 +1284,10 @@
    "account": "instagram_adital-cane",
    "ig_username": "emiliiazemskova",
    "format": "talking",
-   "locked_at": "2026-12-24 19:11"
+   "published_at_melbourne": "2026-12-24 19:13",
+   "instagram_url": "https://www.instagram.com/reel/DhUvdiDBLGL/",
+   "instagram_media_id": "18137026648700358",
+   "youtube_url": "https://youtube.com/shorts/iWIUUcySzE0"
   },
   {
    "video_url": "https://github.com/siva-visa/prompter/releases/download/reels/reel-52-9de4c611.mp4",
