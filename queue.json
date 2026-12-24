@@ -1647,7 +1647,7 @@
    "source_video": "67 Нашла мужа в Австралии за 2 дня 1.1.mp4",
    "source_caption": "Подпись 1.0.txt",
    "source_cover": "Обложка 1.0.png",
-   "status": "publishing",
+   "status": "published",
    "frame_url": "https://github.com/siva-visa/prompter/releases/download/reels/reel-67-0349c5b9-frame.jpg",
    "key": "67 Нашла мужа в Австралии за 2 дня",
    "order": [
@@ -1659,7 +1659,10 @@
    "account": "instagram_adital-cane",
    "ig_username": "emiliiazemskova",
    "format": "talking",
-   "locked_at": "2026-12-24 19:30"
+   "published_at_melbourne": "2026-12-24 19:32",
+   "instagram_url": "https://www.instagram.com/reel/DhUxxSLRW3z/",
+   "instagram_media_id": "17914153809326471",
+   "youtube_url": "https://youtube.com/shorts/nHq1iXhDwJs"
   },
   {
    "video_url": "https://github.com/siva-visa/prompter/releases/download/reels/reel-72-43b23d3a.mp4",
