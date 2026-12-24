@@ -1248,7 +1248,7 @@
    "source_video": "49 Сколько стоил мой переезд в Австралию 2.2.mp4",
    "source_caption": "49 Сколько стоил мой переезд в Австралию 1.0 подпись.md",
    "source_cover": "49 Сколько стоил мой переезд в Австралию 1.1 обложка.png",
-   "status": "publishing",
+   "status": "published",
    "frame_url": "https://github.com/siva-visa/prompter/releases/download/reels/reel-49-d0c7fcb9-frame.jpg",
    "key": "49 Сколько стоил мой переезд в Австралию",
    "order": [
@@ -1260,7 +1260,10 @@
    "account": "instagram_adital-cane",
    "ig_username": "emiliiazemskova",
    "format": "talking",
-   "locked_at": "2026-12-24 18:31"
+   "published_at_melbourne": "2026-12-24 18:34",
+   "instagram_url": "https://www.instagram.com/reel/DhUq5vqoRR-/",
+   "instagram_media_id": "18045503600896408",
+   "youtube_note": "YouTube quota (дневной лимит загрузок исчерпан в этом запуске, повтор не делался)"
   },
   {
    "video_url": "https://github.com/siva-visa/prompter/releases/download/reels/reel-50-6a7e86be.mp4",
