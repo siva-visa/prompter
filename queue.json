@@ -1765,7 +1765,7 @@
    "source_video": "77 Три важные даты 1.4.mp4",
    "source_caption": "Подпись 1.0.txt",
    "source_cover": "77 Три важные даты 1.1 обложка.png",
-   "status": "publishing",
+   "status": "published",
    "frame_url": "https://github.com/siva-visa/prompter/releases/download/reels/reel-77-72535dc2-frame.jpg",
    "key": "77 Три важные даты",
    "order": [
@@ -1780,7 +1780,10 @@
    "priority": true,
    "note": "Emiliia approved publishing 23.12.2026 after the figures were checked against F2026L01742 and Home Affairs.",
    "owner_approved_caption": "2026-12-23",
-   "locked_at": "2026-12-24 17:11"
+   "published_at_melbourne": "2026-12-24 17:15",
+   "instagram_url": "https://www.instagram.com/reel/DhUhuVgh1ux/",
+   "instagram_media_id": "18163455274518326",
+   "youtube_note": "YouTube quota"
   },
   {
    "video_url": "https://github.com/siva-visa/prompter/releases/download/reels/reel-79-e12d4190.mp4",
