@@ -1907,7 +1907,7 @@
    "source_video": "83 Повара в Австралии 1.1.mp4",
    "source_caption": "Подпись 1.0.txt",
    "source_cover": "83 Повара в Австралии 1.1 обложка.png",
-   "status": "publishing",
+   "status": "published",
    "frame_url": "https://github.com/siva-visa/prompter/releases/download/reels/reel-83-dfec5132-frame.jpg",
    "key": "83 Повара в Австралии",
    "order": [
@@ -1919,7 +1919,10 @@
    "account": "instagram_adital-cane",
    "ig_username": "emiliiazemskova",
    "format": "talking",
-   "locked_at": "2026-12-24 20:11"
+   "published_at_melbourne": "2026-12-24 20:13",
+   "instagram_url": "https://www.instagram.com/reel/DhU2VZGB-tn/",
+   "instagram_media_id": "18127188319989800",
+   "youtube_url": "https://youtube.com/shorts/OOQpwc5alLo"
   },
   {
    "video_url": "https://github.com/siva-visa/prompter/releases/download/reels/reel-84-6e38ff6b.mp4",
