@@ -2091,7 +2091,7 @@
       "source_video": "104 Cartoon Emilia and Kevin 1.0.mp4",
       "source_caption": "Caption 1.0.txt",
       "source_cover": "104 Cartoon Emilia and Kevin 1.0 cover.png",
-      "status": "publishing",
+      "status": "published",
       "frame_url": "https://github.com/siva-visa/prompter/releases/download/reels/reel-104-5e90beae-frame.jpg",
       "key": "104 Cartoon Emilia and Kevin",
       "order": [
@@ -2103,7 +2103,10 @@
       "account": "instagram_adital-cane",
       "ig_username": "emiliiazemskova",
       "format": "talking",
-      "locked_at": "2026-12-25 19:31"
+      "published_at_melbourne": "2026-12-25 19:35",
+      "instagram_url": "https://www.instagram.com/reel/DhXWrnHyoVt/",
+      "instagram_media_id": "18132289937310923",
+      "youtube_url": "https://youtube.com/shorts/Xpw7BPmbIAo"
     },
     {
       "video_url": "https://github.com/siva-visa/prompter/releases/download/reels/reel-108-8444f9e9.mp4",
