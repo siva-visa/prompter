@@ -2139,7 +2139,7 @@
    "source_video": "109 Pixel Game Plumber 1.0.mp4",
    "source_caption": "Caption 1.0.txt",
    "source_cover": "109 Pixel Game Plumber 1.0 cover.png",
-   "status": "publishing",
+   "status": "published",
    "frame_url": "https://github.com/siva-visa/prompter/releases/download/reels/reel-109-664ebefb-frame.jpg",
    "key": "109 Pixel Game Plumber",
    "order": [
@@ -2151,7 +2151,10 @@
    "account": "instagram_adital-cane",
    "ig_username": "emiliiazemskova",
    "format": "talking",
-   "locked_at": "2026-12-25 20:30"
+   "published_at_melbourne": "2026-12-25 20:32",
+   "instagram_url": "https://www.instagram.com/reel/DhXdZzeB_HA/",
+   "instagram_media_id": "17998036122067190",
+   "youtube_url": "https://youtube.com/shorts/oCeoj4Zo4jA"
   },
   {
    "video_url": "https://github.com/siva-visa/prompter/releases/download/reels/reel-110-4570d79b.mp4",
