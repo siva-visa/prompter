@@ -1298,7 +1298,7 @@
       "source_video": "51 Почему я не уеду из Австралии 2.2.mp4",
       "source_caption": "51 Почему я не уеду из Австралии 1.0 подпись.md",
       "source_cover": "51 Почему я не уеду из Австралии 1.1 обложка.png",
-      "status": "publishing",
+      "status": "published",
       "frame_url": "https://github.com/siva-visa/prompter/releases/download/reels/reel-51-5304f369-frame.jpg",
       "key": "51 Почему я не уеду из Австралии",
       "order": [
@@ -1310,7 +1310,10 @@
       "account": "instagram_adital-cane",
       "ig_username": "emiliiazemskova",
       "format": "talking",
-      "locked_at": "2026-12-25 17:11"
+      "published_at_melbourne": "2026-12-25 17:15",
+      "instagram_url": "https://www.instagram.com/reel/DhXGhnDwI_b/",
+      "instagram_media_id": "18509841067103135",
+      "youtube_note": "YouTube quota"
     },
     {
       "video_url": "https://github.com/siva-visa/prompter/releases/download/reels/reel-52-9de4c611.mp4",
