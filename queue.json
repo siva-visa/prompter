@@ -1995,7 +1995,7 @@
       "source_video": "85 Работодатель из другой страны 1.2.mp4",
       "source_caption": "Подпись 1.0.txt",
       "source_cover": "85 Работодатель из другой страны 1.1 обложка.png",
-      "status": "queued",
+      "status": "publishing",
       "frame_url": "https://github.com/siva-visa/prompter/releases/download/reels/reel-85-b98dbf22-frame.jpg",
       "key": "85 Работодатель из другой страны",
       "order": [
@@ -2006,7 +2006,8 @@
       "lang": "ru",
       "account": "instagram_adital-cane",
       "ig_username": "emiliiazemskova",
-      "format": "talking"
+      "format": "talking",
+      "locked_at": "2026-12-25 17:31"
     },
     {
       "video_url": "https://github.com/siva-visa/prompter/releases/download/reels/reel-86-5eee6089.mp4",
