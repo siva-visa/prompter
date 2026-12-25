@@ -2231,7 +2231,7 @@
    "source_video": "116 Cartoon Age Points 1.0.mp4",
    "source_caption": "Caption 1.0.txt",
    "source_cover": "116 Cartoon Age Points 1.0 cover.png",
-   "status": "queued",
+   "status": "problem",
    "frame_url": "https://github.com/siva-visa/prompter/releases/download/reels/reel-116-41ffb5d2-frame.jpg",
    "key": "116 Cartoon Age Points",
    "order": [
@@ -2243,7 +2243,8 @@
    "account": "instagram_adital-cane",
    "ig_username": "emiliiazemskova",
    "format": "talking",
-   "priority": true
+   "priority": true,
+   "note": "Автопостер 25.12: пересказ правил визы 189 (баллы/раунды), ключ не входит в список исключений (74, 75, 77, 82). Нужно решение Эмилии."
   },
   {
    "video_url": "https://github.com/siva-visa/prompter/releases/download/reels/reel-117-126c62a4.mp4",
@@ -2612,7 +2613,7 @@
    "source_video": "137 Science Age And Points 1.0.mp4",
    "source_caption": "Caption 1.0.txt",
    "source_cover": "137 Science Age And Points 1.0 cover.png",
-   "status": "queued",
+   "status": "problem",
    "frame_url": "https://github.com/siva-visa/prompter/releases/download/reels/reel-137-c2ae7295-frame.jpg",
    "key": "137 Science Age And Points",
    "order": [
@@ -2624,7 +2625,8 @@
    "account": "instagram_adital-cane",
    "ig_username": "emiliiazemskova",
    "format": "talking",
-   "priority": true
+   "priority": true,
+   "note": "Автопостер 25.12: пересказ правил визы 189 (баллы/раунды), ключ не входит в список исключений (74, 75, 77, 82). Нужно решение Эмилии."
   },
   {
    "video_url": "https://github.com/siva-visa/prompter/releases/download/reels/reel-138-d07625be.mp4",
@@ -2633,7 +2635,7 @@
    "source_video": "138 Pixel Game Boss Fight Points 1.0.mp4",
    "source_caption": "Caption 1.0.txt",
    "source_cover": "138 Pixel Game Boss Fight Points 1.0 cover.png",
-   "status": "queued",
+   "status": "problem",
    "frame_url": "https://github.com/siva-visa/prompter/releases/download/reels/reel-138-d07625be-frame.jpg",
    "key": "138 Pixel Game Boss Fight Points",
    "order": [
@@ -2645,7 +2647,8 @@
    "account": "instagram_adital-cane",
    "ig_username": "emiliiazemskova",
    "format": "talking",
-   "priority": true
+   "priority": true,
+   "note": "Автопостер 25.12: пересказ правил визы 189 (баллы/раунды), ключ не входит в список исключений (74, 75, 77, 82). Нужно решение Эмилии."
   },
   {
    "video_url": "https://github.com/siva-visa/prompter/releases/download/reels/mem-01-48b02166.mp4",
