@@ -2043,7 +2043,7 @@
    "source_video": "101 Pixel Game Move to Australia 1.0.mp4",
    "source_caption": "Caption 1.0.txt",
    "source_cover": "101 Pixel Game Move to Australia 1.0 cover.png",
-   "status": "publishing",
+   "status": "published",
    "frame_url": "https://github.com/siva-visa/prompter/releases/download/reels/reel-101-bf2a8cb9-frame.jpg",
    "key": "101 Pixel Game Move to Australia",
    "order": [
@@ -2055,7 +2055,10 @@
    "account": "instagram_adital-cane",
    "ig_username": "emiliiazemskova",
    "format": "talking",
-   "locked_at": "2026-12-25 18:30"
+   "published_at_melbourne": "2026-12-25 18:32",
+   "instagram_url": "https://www.instagram.com/reel/DhXPyKzBf_X/",
+   "instagram_media_id": "17964857607279197",
+   "youtube_note": "YouTube quota (429 в этом же запуске, повтор не делался)"
   },
   {
    "video_url": "https://github.com/siva-visa/prompter/releases/download/reels/reel-102-29d6aaa0.mp4",
