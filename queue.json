@@ -2115,7 +2115,7 @@
    "source_video": "108 Science Twenty Thousand Letters 1.0.mp4",
    "source_caption": "Caption 1.0.txt",
    "source_cover": "108 Science Twenty Thousand Letters 1.0 cover.png",
-   "status": "publishing",
+   "status": "published",
    "frame_url": "https://github.com/siva-visa/prompter/releases/download/reels/reel-108-8444f9e9-frame.jpg",
    "key": "108 Science Twenty Thousand Letters",
    "order": [
@@ -2127,7 +2127,10 @@
    "account": "instagram_adital-cane",
    "ig_username": "emiliiazemskova",
    "format": "talking",
-   "locked_at": "2026-12-25 20:11"
+   "published_at_melbourne": "2026-12-25 20:13",
+   "instagram_url": "https://www.instagram.com/reel/DhXbG5bJik6/",
+   "instagram_media_id": "18125551999751418",
+   "youtube_url": "https://youtube.com/shorts/FNzK5UOjW5A"
   },
   {
    "video_url": "https://github.com/siva-visa/prompter/releases/download/reels/reel-109-664ebefb.mp4",
