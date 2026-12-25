@@ -2067,7 +2067,7 @@
       "source_video": "102 Science Who Australia Needs 1.0.mp4",
       "source_caption": "Caption 1.0.txt",
       "source_cover": "102 Science Who Australia Needs 1.0 cover.png",
-      "status": "publishing",
+      "status": "published",
       "frame_url": "https://github.com/siva-visa/prompter/releases/download/reels/reel-102-29d6aaa0-frame.jpg",
       "key": "102 Science Who Australia Needs",
       "order": [
@@ -2079,7 +2079,10 @@
       "account": "instagram_adital-cane",
       "ig_username": "emiliiazemskova",
       "format": "talking",
-      "locked_at": "2026-12-25 19:11"
+      "published_at_melbourne": "2026-12-25 19:19",
+      "instagram_url": "https://www.instagram.com/reel/DhXUP5mh50O/",
+      "instagram_media_id": "18422612170089019",
+      "youtube_url": "https://youtube.com/shorts/f9ZqGnRCvT8"
     },
     {
       "video_url": "https://github.com/siva-visa/prompter/releases/download/reels/reel-104-5e90beae.mp4",
