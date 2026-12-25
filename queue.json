@@ -2019,7 +2019,7 @@
    "source_video": "86 Три ошибки в поиске работодателя 1.1.mp4",
    "source_caption": "Подпись 1.0.txt",
    "source_cover": "86 Три ошибки в поиске работодателя 1.1 обложка.png",
-   "status": "publishing",
+   "status": "published",
    "frame_url": "https://github.com/siva-visa/prompter/releases/download/reels/reel-86-5eee6089-frame.jpg",
    "key": "86 Три ошибки в поиске работодателя",
    "order": [
@@ -2031,7 +2031,10 @@
    "account": "instagram_adital-cane",
    "ig_username": "emiliiazemskova",
    "format": "talking",
-   "locked_at": "2026-12-25 18:11"
+   "published_at_melbourne": "2026-12-25 18:16",
+   "instagram_url": "https://www.instagram.com/reel/DhXNY-IBnm8/",
+   "instagram_media_id": "18189956905428941",
+   "youtube_note": "YouTube quota"
   },
   {
    "video_url": "https://github.com/siva-visa/prompter/releases/download/reels/reel-101-bf2a8cb9.mp4",
