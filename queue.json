@@ -2172,7 +2172,7 @@
       "source_video": "110 Cartoon Marine Biologist 1.0.mp4",
       "source_caption": "Caption 1.0.txt",
       "source_cover": "110 Cartoon Marine Biologist 1.0 cover.png",
-      "status": "publishing",
+      "status": "published",
       "frame_url": "https://github.com/siva-visa/prompter/releases/download/reels/reel-110-4570d79b-frame.jpg",
       "key": "110 Cartoon Marine Biologist",
       "order": [
@@ -2184,7 +2184,10 @@
       "account": "instagram_adital-cane",
       "ig_username": "emiliiazemskova",
       "format": "talking",
-      "locked_at": "2026-12-26 16:12"
+      "published_at_melbourne": "2026-12-26 16:14",
+      "instagram_url": "https://www.instagram.com/reel/DhZkdr0Bypg/",
+      "instagram_media_id": "18159048964552465",
+      "youtube_note": "YouTube quota"
     },
     {
       "video_url": "https://github.com/siva-visa/prompter/releases/download/reels/reel-111-27dd9c58.mp4",
