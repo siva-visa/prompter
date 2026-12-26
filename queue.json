@@ -2412,7 +2412,7 @@
       "source_video": "121 Science Where People Come From 1.0.mp4",
       "source_caption": "Caption 1.0.txt",
       "source_cover": "121 Science Where People Come From 1.0 cover.png",
-      "status": "publishing",
+      "status": "published",
       "frame_url": "https://github.com/siva-visa/prompter/releases/download/reels/reel-121-2e637bde-frame.jpg",
       "key": "121 Science Where People Come From",
       "order": [
@@ -2424,7 +2424,10 @@
       "account": "instagram_adital-cane",
       "ig_username": "emiliiazemskova",
       "format": "talking",
-      "locked_at": "2026-12-26 20:30"
+      "published_at_melbourne": "2026-12-26 20:33",
+      "instagram_url": "https://www.instagram.com/reel/DhaCODXMGjN/",
+      "instagram_media_id": "18670609114004295",
+      "youtube_url": "https://youtube.com/shorts/U1RJkcHbMVk"
     },
     {
       "video_url": "https://github.com/siva-visa/prompter/releases/download/reels/reel-122-ec593f80.mp4",
