@@ -2338,7 +2338,7 @@
    "source_video": "118 Science Top Pay 1.0.mp4",
    "source_caption": "Caption 1.0.txt",
    "source_cover": "118 Science Top Pay 1.0 cover.png",
-   "status": "publishing",
+   "status": "published",
    "frame_url": "https://github.com/siva-visa/prompter/releases/download/reels/reel-118-e0f9d095-frame.jpg",
    "key": "118 Science Top Pay",
    "order": [
@@ -2350,7 +2350,11 @@
    "account": "instagram_adital-cane",
    "ig_username": "emiliiazemskova",
    "format": "talking",
-   "locked_at": "2026-12-26 19:10"
+   "locked_at": "2026-12-26 19:10",
+   "published_at_melbourne": "2026-12-26 19:12",
+   "instagram_url": "https://www.instagram.com/reel/DhZ5IohqFLY/",
+   "instagram_media_id": "18001148123870352",
+   "youtube_url": "https://youtube.com/shorts/RBuD-dFfOTk"
   },
   {
    "video_url": "https://github.com/siva-visa/prompter/releases/download/reels/reel-119-8e0e1ba7.mp4",
