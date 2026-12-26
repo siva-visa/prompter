@@ -2388,7 +2388,7 @@
       "source_video": "120 Pixel Game Environmental Consultant 1.0.mp4",
       "source_caption": "Caption 1.0.txt",
       "source_cover": "120 Pixel Game Environmental Consultant 1.0 cover.png",
-      "status": "publishing",
+      "status": "published",
       "frame_url": "https://github.com/siva-visa/prompter/releases/download/reels/reel-120-e2d9efe5-frame.jpg",
       "key": "120 Pixel Game Environmental Consultant",
       "order": [
@@ -2400,7 +2400,10 @@
       "account": "instagram_adital-cane",
       "ig_username": "emiliiazemskova",
       "format": "talking",
-      "locked_at": "2026-12-26 20:11"
+      "published_at_melbourne": "2026-12-26 20:13",
+      "instagram_url": "https://www.instagram.com/reel/DhZ_506t0YQ/",
+      "instagram_media_id": "18475798243138181",
+      "youtube_url": "https://youtube.com/shorts/rsYP8tpCge4"
     },
     {
       "video_url": "https://github.com/siva-visa/prompter/releases/download/reels/reel-121-2e637bde.mp4",
