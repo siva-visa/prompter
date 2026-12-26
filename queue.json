@@ -2244,7 +2244,7 @@
    "source_video": "114 Science Trades Pay 1.0.mp4",
    "source_caption": "Caption 1.0.txt",
    "source_cover": "114 Science Trades Pay 1.0 cover.png",
-   "status": "queued",
+   "status": "publishing",
    "frame_url": "https://github.com/siva-visa/prompter/releases/download/reels/reel-114-ab0c5334-frame.jpg",
    "key": "114 Science Trades Pay",
    "order": [
@@ -2255,7 +2255,8 @@
    "lang": "ru",
    "account": "instagram_adital-cane",
    "ig_username": "emiliiazemskova",
-   "format": "talking"
+   "format": "talking",
+   "locked_at": "2026-12-26 17:30"
   },
   {
    "video_url": "https://github.com/siva-visa/prompter/releases/download/reels/reel-115-4af461cc.mp4",
