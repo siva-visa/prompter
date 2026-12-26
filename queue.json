@@ -2363,7 +2363,7 @@
    "source_video": "119 Pixel Game Economist 1.0.mp4",
    "source_caption": "Caption 1.0.txt",
    "source_cover": "119 Pixel Game Economist 1.0 cover.png",
-   "status": "publishing",
+   "status": "published",
    "frame_url": "https://github.com/siva-visa/prompter/releases/download/reels/reel-119-8e0e1ba7-frame.jpg",
    "key": "119 Pixel Game Economist",
    "order": [
@@ -2375,7 +2375,11 @@
    "account": "instagram_adital-cane",
    "ig_username": "emiliiazemskova",
    "format": "talking",
-   "locked_at": "2026-12-26 19:30"
+   "locked_at": "2026-12-26 19:30",
+   "published_at_melbourne": "2026-12-26 19:32",
+   "instagram_url": "https://www.instagram.com/reel/DhZ7ZZaIdHN/",
+   "instagram_media_id": "18096569921216676",
+   "youtube_url": "https://youtube.com/shorts/zANBEqdancY"
   },
   {
    "video_url": "https://github.com/siva-visa/prompter/releases/download/reels/reel-120-e2d9efe5.mp4",
