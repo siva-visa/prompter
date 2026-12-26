@@ -2196,7 +2196,7 @@
       "source_video": "111 Pixel Game Musician 1.0.mp4",
       "source_caption": "Caption 1.0.txt",
       "source_cover": "111 Pixel Game Musician 1.0 cover.png",
-      "status": "publishing",
+      "status": "published",
       "frame_url": "https://github.com/siva-visa/prompter/releases/download/reels/reel-111-27dd9c58-frame.jpg",
       "key": "111 Pixel Game Musician",
       "order": [
@@ -2208,7 +2208,10 @@
       "account": "instagram_adital-cane",
       "ig_username": "emiliiazemskova",
       "format": "talking",
-      "locked_at": "2026-12-26 16:31"
+      "published_at_melbourne": "2026-12-26 16:33",
+      "instagram_url": "https://www.instagram.com/reel/DhZmzQbikJL/",
+      "instagram_media_id": "17971797414218543",
+      "youtube_note": "YouTube quota (daily upload limit already hit at 16:14)"
     },
     {
       "video_url": "https://github.com/siva-visa/prompter/releases/download/reels/reel-113-81d9969c.mp4",
