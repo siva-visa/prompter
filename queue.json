@@ -2196,7 +2196,7 @@
       "source_video": "111 Pixel Game Musician 1.0.mp4",
       "source_caption": "Caption 1.0.txt",
       "source_cover": "111 Pixel Game Musician 1.0 cover.png",
-      "status": "queued",
+      "status": "publishing",
       "frame_url": "https://github.com/siva-visa/prompter/releases/download/reels/reel-111-27dd9c58-frame.jpg",
       "key": "111 Pixel Game Musician",
       "order": [
@@ -2207,7 +2207,8 @@
       "lang": "ru",
       "account": "instagram_adital-cane",
       "ig_username": "emiliiazemskova",
-      "format": "talking"
+      "format": "talking",
+      "locked_at": "2026-12-26 16:31"
     },
     {
       "video_url": "https://github.com/siva-visa/prompter/releases/download/reels/reel-113-81d9969c.mp4",
