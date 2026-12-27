@@ -2470,7 +2470,7 @@
       "source_video": "123 Pixel Game Architect 1.0.mp4",
       "source_caption": "Caption 1.0.txt",
       "source_cover": "123 Pixel Game Architect 1.0 cover.png",
-      "status": "publishing",
+      "status": "published",
       "frame_url": "https://github.com/siva-visa/prompter/releases/download/reels/reel-123-32581811-frame.jpg",
       "key": "123 Pixel Game Architect",
       "order": [
@@ -2482,7 +2482,10 @@
       "account": "instagram_adital-cane",
       "ig_username": "emiliiazemskova",
       "format": "talking",
-      "locked_at": "2026-12-27 16:30"
+      "published_at_melbourne": "2026-12-27 16:31",
+      "instagram_url": "https://www.instagram.com/reel/DhcLhZvgl5x/",
+      "instagram_media_id": "17974067199246851",
+      "youtube_note": "Shorts after 19:00"
     },
     {
       "video_url": "https://github.com/siva-visa/prompter/releases/download/reels/reel-124-82ab107e.mp4",
