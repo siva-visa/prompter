@@ -2518,7 +2518,7 @@
       "source_video": "127 Science Always In Shortage 1.0.mp4",
       "source_caption": "Caption 1.0.txt",
       "source_cover": "127 Science Always In Shortage 1.0 cover.png",
-      "status": "queued",
+      "status": "publishing",
       "frame_url": "https://github.com/siva-visa/prompter/releases/download/reels/reel-127-6ea573bf-frame.jpg",
       "key": "127 Science Always In Shortage",
       "order": [
@@ -2529,7 +2529,8 @@
       "lang": "ru",
       "account": "instagram_adital-cane",
       "ig_username": "emiliiazemskova",
-      "format": "talking"
+      "format": "talking",
+      "locked_at": "2026-12-27 17:30"
     },
     {
       "video_url": "https://github.com/siva-visa/prompter/releases/download/reels/reel-128-4704316a.mp4",
