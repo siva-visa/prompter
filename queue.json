@@ -2590,7 +2590,7 @@
    "source_video": "130 Science What Changed In 2026 1.0.mp4",
    "source_caption": "Caption 1.0.txt",
    "source_cover": "130 Science What Changed In 2026 1.0 cover.png",
-   "status": "publishing",
+   "status": "published",
    "frame_url": "https://github.com/siva-visa/prompter/releases/download/reels/reel-130-8972eb38-frame.jpg",
    "key": "130 Science What Changed In 2026",
    "order": [
@@ -2602,7 +2602,10 @@
    "account": "instagram_adital-cane",
    "ig_username": "emiliiazemskova",
    "format": "talking",
-   "locked_at": "2026-12-27 19:11"
+   "published_at_melbourne": "2026-12-27 19:14",
+   "instagram_url": "https://www.instagram.com/reel/Dhcd1YLBoAo/",
+   "instagram_media_id": "18160049545576488",
+   "youtube_url": "https://youtube.com/shorts/U_4c1E9N1Wo"
   },
   {
    "video_url": "https://github.com/siva-visa/prompter/releases/download/reels/reel-131-203fa8f2.mp4",
