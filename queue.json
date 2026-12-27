@@ -2663,7 +2663,7 @@
    "source_video": "133 Science Fastest Growing Jobs 1.0.mp4",
    "source_caption": "Caption 1.0.txt",
    "source_cover": "133 Science Fastest Growing Jobs 1.0 cover.png",
-   "status": "queued",
+   "status": "publishing",
    "frame_url": "https://github.com/siva-visa/prompter/releases/download/reels/reel-133-b51e6df0-frame.jpg",
    "key": "133 Science Fastest Growing Jobs",
    "order": [
@@ -2674,7 +2674,8 @@
    "lang": "ru",
    "account": "instagram_adital-cane",
    "ig_username": "emiliiazemskova",
-   "format": "talking"
+   "format": "talking",
+   "locked_at": "2026-12-27 20:31"
   },
   {
    "video_url": "https://github.com/siva-visa/prompter/releases/download/reels/reel-134-45b2480d.mp4",
