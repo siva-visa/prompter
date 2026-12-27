@@ -2542,7 +2542,7 @@
       "source_video": "128 Pixel Game Welder 1.0.mp4",
       "source_caption": "Caption 1.0.txt",
       "source_cover": "128 Pixel Game Welder 1.0 cover.png",
-      "status": "queued",
+      "status": "publishing",
       "frame_url": "https://github.com/siva-visa/prompter/releases/download/reels/reel-128-4704316a-frame.jpg",
       "key": "128 Pixel Game Welder",
       "order": [
@@ -2553,7 +2553,8 @@
       "lang": "ru",
       "account": "instagram_adital-cane",
       "ig_username": "emiliiazemskova",
-      "format": "talking"
+      "format": "talking",
+      "locked_at": "2026-12-27 18:11"
     },
     {
       "video_url": "https://github.com/siva-visa/prompter/releases/download/reels/reel-129-11f7f6ad.mp4",
