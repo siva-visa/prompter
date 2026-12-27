@@ -2494,7 +2494,7 @@
       "source_video": "124 Science 130 Years Of Newcomers 1.0.mp4",
       "source_caption": "Caption 1.0.txt",
       "source_cover": "124 Science 130 Years Of Newcomers 1.0 cover.png",
-      "status": "publishing",
+      "status": "published",
       "frame_url": "https://github.com/siva-visa/prompter/releases/download/reels/reel-124-82ab107e-frame.jpg",
       "key": "124 Science 130 Years Of Newcomers",
       "order": [
@@ -2506,7 +2506,10 @@
       "account": "instagram_adital-cane",
       "ig_username": "emiliiazemskova",
       "format": "talking",
-      "locked_at": "2026-12-27 17:10"
+      "published_at_melbourne": "2026-12-27 17:11",
+      "instagram_url": "https://www.instagram.com/reel/DhcQHRjBRhk/",
+      "instagram_media_id": "18116881745246340",
+      "youtube_note": "Shorts after 19:00"
     },
     {
       "video_url": "https://github.com/siva-visa/prompter/releases/download/reels/reel-127-6ea573bf.mp4",
