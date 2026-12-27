@@ -2639,7 +2639,7 @@
    "source_video": "132 Pixel Game Quiz Lowest Score 1.0.mp4",
    "source_caption": "Caption 1.0.txt",
    "source_cover": "132 Pixel Game Quiz Lowest Score 1.0 cover.png",
-   "status": "publishing",
+   "status": "published",
    "frame_url": "https://github.com/siva-visa/prompter/releases/download/reels/reel-132-0a6bef47-frame.jpg",
    "key": "132 Pixel Game Quiz Lowest Score",
    "order": [
@@ -2651,7 +2651,10 @@
    "account": "instagram_adital-cane",
    "ig_username": "emiliiazemskova",
    "format": "talking",
-   "locked_at": "2026-12-27 20:11"
+   "published_at_melbourne": "2026-12-27 20:16",
+   "instagram_url": "https://www.instagram.com/reel/Dhckt1HzvY1/",
+   "instagram_media_id": "18127557608319717",
+   "youtube_url": "https://youtube.com/shorts/aXnQ85rOyVc"
   },
   {
    "video_url": "https://github.com/siva-visa/prompter/releases/download/reels/reel-133-b51e6df0.mp4",
