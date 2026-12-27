@@ -2614,7 +2614,7 @@
    "source_video": "131 Pixel Game Marine Biologist 1.0.mp4",
    "source_caption": "Caption 1.0.txt",
    "source_cover": "131 Pixel Game Marine Biologist 1.0 cover.png",
-   "status": "queued",
+   "status": "publishing",
    "frame_url": "https://github.com/siva-visa/prompter/releases/download/reels/reel-131-203fa8f2-frame.jpg",
    "key": "131 Pixel Game Marine Biologist",
    "order": [
@@ -2625,7 +2625,8 @@
    "lang": "ru",
    "account": "instagram_adital-cane",
    "ig_username": "emiliiazemskova",
-   "format": "talking"
+   "format": "talking",
+   "locked_at": "2026-12-27 19:31"
   },
   {
    "video_url": "https://github.com/siva-visa/prompter/releases/download/reels/reel-132-0a6bef47.mp4",
