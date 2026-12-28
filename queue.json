@@ -2699,7 +2699,7 @@
       "source_video": "134 Pixel Game Quiz Salaries 1.0.mp4",
       "source_caption": "Caption 1.0.txt",
       "source_cover": "134 Pixel Game Quiz Salaries 1.0 cover.png",
-      "status": "publishing",
+      "status": "published",
       "frame_url": "https://github.com/siva-visa/prompter/releases/download/reels/reel-134-45b2480d-frame.jpg",
       "key": "134 Pixel Game Quiz Salaries",
       "order": [
@@ -2711,7 +2711,10 @@
       "account": "instagram_adital-cane",
       "ig_username": "emiliiazemskova",
       "format": "talking",
-      "locked_at": "2026-12-28 16:11"
+      "published_at_melbourne": "2026-12-28 16:12",
+      "instagram_url": "https://www.instagram.com/reel/DheuC-SQao9/",
+      "instagram_media_id": "18392986714234941",
+      "youtube_note": "Shorts after 19:00"
     },
     {
       "video_url": "https://github.com/siva-visa/prompter/releases/download/reels/reel-135-2a27bcd3.mp4",
