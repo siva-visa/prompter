@@ -2263,7 +2263,8 @@
       "instagram_url": "https://www.instagram.com/reel/DhZtoWavVHQ/",
       "instagram_media_id": "18125225000322850",
       "youtube_note": "YouTube quota (daily uploads exhausted, not retried)",
-      "mac_synced": true
+      "mac_synced": true,
+      "shorts_locked_at": "2026-12-28 20:18"
     },
     {
       "video_url": "https://github.com/siva-visa/prompter/releases/download/reels/reel-115-4af461cc.mp4",
@@ -2288,7 +2289,8 @@
       "instagram_url": "https://www.instagram.com/reel/DhZyLonnsBE/",
       "instagram_media_id": "17929812465211531",
       "youtube_note": "YouTube quota",
-      "mac_synced": true
+      "mac_synced": true,
+      "shorts_locked_at": "2026-12-28 20:18"
     },
     {
       "video_url": "https://github.com/siva-visa/prompter/releases/download/reels/reel-116-41ffb5d2.mp4",
@@ -2335,7 +2337,8 @@
       "instagram_url": "https://www.instagram.com/reel/DhZ0jUKAJ4h/",
       "instagram_media_id": "18178430896464297",
       "youtube_note": "YouTube quota (429 в 18:13, повтор не делался)",
-      "mac_synced": true
+      "mac_synced": true,
+      "shorts_locked_at": "2026-12-28 20:18"
     },
     {
       "video_url": "https://github.com/siva-visa/prompter/releases/download/reels/reel-118-e0f9d095.mp4",
