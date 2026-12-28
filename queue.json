@@ -2747,7 +2747,7 @@
    "source_video": "136 Pixel Game Slot Machine 1.0.mp4",
    "source_caption": "Caption 1.0.txt",
    "source_cover": "136 Pixel Game Slot Machine 1.0 cover.png",
-   "status": "publishing",
+   "status": "published",
    "frame_url": "https://github.com/siva-visa/prompter/releases/download/reels/reel-136-129fa3eb-frame.jpg",
    "key": "136 Pixel Game Slot Machine",
    "order": [
@@ -2759,7 +2759,10 @@
    "account": "instagram_adital-cane",
    "ig_username": "emiliiazemskova",
    "format": "talking",
-   "locked_at": "2026-12-28 17:11"
+   "published_at_melbourne": "2026-12-28 17:12",
+   "instagram_url": "https://www.instagram.com/reel/Dhe06xEqefk/",
+   "instagram_media_id": "18121851896613245",
+   "youtube_note": "Shorts after 19:00"
   },
   {
    "video_url": "https://github.com/siva-visa/prompter/releases/download/reels/reel-137-c2ae7295.mp4",
