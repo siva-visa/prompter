@@ -2539,7 +2539,8 @@
    "instagram_url": "https://www.instagram.com/reel/DhcScDBu7At/",
    "instagram_media_id": "18141999259821992",
    "youtube_note": "Shorts after 19:00",
-   "mac_synced": true
+   "mac_synced": true,
+   "shorts_locked_at": "2026-12-28 19:18"
   },
   {
    "video_url": "https://github.com/siva-visa/prompter/releases/download/reels/reel-128-4704316a.mp4",
@@ -2563,9 +2564,9 @@
    "published_at_melbourne": "2026-12-27 18:14",
    "instagram_url": "https://www.instagram.com/reel/DhcW-b7ssUv/",
    "instagram_media_id": "18092899214706846",
-   "youtube_note": "Shorts after 19:00",
    "mac_synced": true,
-   "shorts_locked_at": "2026-12-28 19:15"
+   "youtube_url": "https://youtube.com/shorts/Z4wwDbWL0-Y",
+   "shorts_published_at": "2026-12-28 19:18"
   },
   {
    "video_url": "https://github.com/siva-visa/prompter/releases/download/reels/reel-129-11f7f6ad.mp4",
@@ -2740,8 +2741,8 @@
    "published_at_melbourne": "2026-12-28 16:32",
    "instagram_url": "https://www.instagram.com/reel/DhewaRHB2p9/",
    "instagram_media_id": "18364439725168991",
-   "youtube_note": "Shorts after 19:00",
-   "shorts_locked_at": "2026-12-28 19:14"
+   "youtube_url": "https://youtube.com/shorts/dclqsuf1sLo",
+   "shorts_published_at": "2026-12-28 19:18"
   },
   {
    "video_url": "https://github.com/siva-visa/prompter/releases/download/reels/reel-136-129fa3eb.mp4",
@@ -2765,8 +2766,8 @@
    "published_at_melbourne": "2026-12-28 17:12",
    "instagram_url": "https://www.instagram.com/reel/Dhe06xEqefk/",
    "instagram_media_id": "18121851896613245",
-   "youtube_note": "Shorts after 19:00",
-   "shorts_locked_at": "2026-12-28 19:15"
+   "youtube_url": "https://youtube.com/shorts/QlPykFaQ30E",
+   "shorts_published_at": "2026-12-28 19:18"
   },
   {
    "video_url": "https://github.com/siva-visa/prompter/releases/download/reels/reel-137-c2ae7295.mp4",
