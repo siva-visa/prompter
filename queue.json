@@ -2723,7 +2723,7 @@
       "source_video": "135 Cartoon No Letter For The Programmer 1.0.mp4",
       "source_caption": "Caption 1.0.txt",
       "source_cover": "135 Cartoon No Letter For The Programmer 1.0 cover.png",
-      "status": "queued",
+      "status": "publishing",
       "frame_url": "https://github.com/siva-visa/prompter/releases/download/reels/reel-135-2a27bcd3-frame.jpg",
       "key": "135 Cartoon No Letter For The Programmer",
       "order": [
@@ -2734,7 +2734,8 @@
       "lang": "ru",
       "account": "instagram_adital-cane",
       "ig_username": "emiliiazemskova",
-      "format": "talking"
+      "format": "talking",
+      "locked_at": "2026-12-28 16:30"
     },
     {
       "video_url": "https://github.com/siva-visa/prompter/releases/download/reels/reel-136-129fa3eb.mp4",
