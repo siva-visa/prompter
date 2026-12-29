@@ -2985,7 +2985,7 @@
    "source_video": "139 Science English Points 1.1.mp4",
    "source_caption": "Caption 1.0.txt",
    "source_cover": "139 Science English Points 1.0 cover.png",
-   "status": "publishing",
+   "status": "published",
    "frame_url": "https://github.com/siva-visa/prompter/releases/download/reels/reel-139-952e2e9f-frame.jpg",
    "key": "139 Science English Points",
    "order": [
@@ -2998,7 +2998,10 @@
    "ig_username": "emiliiazemskova",
    "format": "talking",
    "priority": true,
-   "locked_at": "2026-12-29 20:30"
+   "published_at_melbourne": "2026-12-29 20:32",
+   "instagram_url": "https://www.instagram.com/reel/DhhwsA6HuSb/",
+   "instagram_media_id": "18119835185195913",
+   "youtube_url": "https://youtube.com/shorts/XEKLHDQEHXk"
   },
   {
    "video_url": "https://github.com/siva-visa/prompter/releases/download/reels/reel-140-6a006bd9.mp4",
