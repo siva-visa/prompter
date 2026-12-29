@@ -2932,7 +2932,7 @@
       "source_video": "137 Science Age And Points 1.0.mp4",
       "source_caption": "Caption 1.0.txt",
       "source_cover": "137 Science Age And Points 1.0 cover.png",
-      "status": "queued",
+      "status": "publishing",
       "frame_url": "https://github.com/siva-visa/prompter/releases/download/reels/reel-137-c2ae7295-frame.jpg",
       "key": "137 Science Age And Points",
       "order": [
@@ -2945,7 +2945,8 @@
       "ig_username": "emiliiazemskova",
       "format": "talking",
       "priority": true,
-      "approved_note": "Emiliia approved publishing in chat, 29.12.2026"
+      "approved_note": "Emiliia approved publishing in chat, 29.12.2026",
+      "locked_at": "2026-12-29 19:31"
     },
     {
       "video_url": "https://github.com/siva-visa/prompter/releases/download/reels/reel-138-d07625be.mp4",
