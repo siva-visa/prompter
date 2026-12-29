@@ -2091,6 +2091,26 @@
    "mac_synced": true
   },
   {
+   "video_url": "https://github.com/siva-visa/prompter/releases/download/reels/reel-103-d9eab06f.mp4",
+   "cover_url": "https://github.com/siva-visa/prompter/releases/download/reels/reel-103-d9eab06f.jpg",
+   "caption": "Каменщик в Австралии: семь раундов подряд одна и та же цифра 🧱\n\nС июня 2024 года минимальный балл в этой профессии каждый раз 65. У архитектора в октябре было 85.\n\nИсточник: Home Affairs, раунд приглашений на визу 189 от 15 октября 2026 (и прошлые раунды с той же страницы). Приглашение это право подать на визу, а не сама виза. В следующем раунде цифры могут быть другими.\n\nНапиши в комментариях свою профессию 👇\n\nБольше про переезд и жизнь в Австралии в моём блоге @emiliiazemskova",
+   "source_video": "103 Pixel Game Bricklayer 1.1.mp4",
+   "source_caption": "Caption 1.0.txt",
+   "source_cover": "103 Pixel Game Bricklayer 1.0 cover.png",
+   "status": "queued",
+   "frame_url": "https://github.com/siva-visa/prompter/releases/download/reels/reel-103-d9eab06f-frame.jpg",
+   "key": "103 Pixel Game Bricklayer",
+   "order": [
+    0,
+    103
+   ],
+   "added": "2026-12-29 18:58",
+   "lang": "ru",
+   "account": "instagram_adital-cane",
+   "ig_username": "emiliiazemskova",
+   "format": "talking"
+  },
+  {
    "video_url": "https://github.com/siva-visa/prompter/releases/download/reels/reel-104-5e90beae.mp4",
    "cover_url": "https://github.com/siva-visa/prompter/releases/download/reels/reel-104-5e90beae.jpg",
    "caption": "Кого зовут в Австралию? Кенгуру Кевин открыл сумку с приглашениями 🦘\n\nКаменщик, плотник, музыкант и тренер по теннису: минимум 65 баллов. Преподаватель университета: 90.\n\nИсточник: Home Affairs, раунд приглашений на визу 189 от 15 октября 2026 (и прошлые раунды с той же страницы). Приглашение это право подать на визу, а не сама виза. В следующем раунде цифры могут быть другими.\n\nНапиши в комментариях свою профессию 👇\n\nБольше про переезд и жизнь в Австралии в моём блоге @emiliiazemskova",
@@ -2316,7 +2336,8 @@
    "published_at_melbourne": "2026-12-29 18:56",
    "instagram_url": "https://www.instagram.com/reel/Dhhl21ShG_k/",
    "instagram_media_id": "18108494900175771",
-   "youtube_note": "Shorts after 19:00"
+   "youtube_note": "Shorts after 19:00",
+   "mac_synced": true
   },
   {
    "video_url": "https://github.com/siva-visa/prompter/releases/download/reels/reel-117-126c62a4.mp4",
