@@ -4,13 +4,16 @@
     {
       "key": "01 Pixel Game Move to Australia EN",
       "order": 1,
-      "status": "publishing",
+      "status": "published",
       "title": "Move to Australia",
       "caption": "If moving to Australia were a video game 🎮\n\nSix levels: occupation, skills assessment, English, points, invitation and visa. This is only one of the paths, everyone has their own map.\n\nSource: Home Affairs, points table for visa 189, December 2026. The rules can change.\n\nWhich level are you on? Tell us in the comments 👇\n\nGeneral information only, not migration advice. For advice about your own situation, book a consultation with our registered migration agent at sivavisa.com.",
       "video_url": "https://github.com/siva-visa/prompter/releases/download/sv-reels-media/sv-01-87a14749.mp4",
       "cover_url": "https://github.com/siva-visa/prompter/releases/download/sv-reels-media/sv-01-87a14749.jpg",
       "approved": "2026-12-29",
-      "locked_at": "2026-12-29 12:34"
+      "published_at_melbourne": "2026-12-29 12:35",
+      "instagram_url": "https://www.instagram.com/reel/Dhg6IOPBMzm/",
+      "instagram_media_id": "18010972469792984",
+      "facebook_url": "https://www.facebook.com/reel/2248784705729456"
     },
     {
       "key": "02 Science Who Australia Needs EN",
