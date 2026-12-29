@@ -18,13 +18,16 @@
     {
       "key": "02 Science Who Australia Needs EN",
       "order": 2,
-      "status": "publishing",
+      "status": "published",
       "title": "Who Australia Needs",
       "caption": "Why does a whole country invite people from all over the world? 🌏\n\nAustralia is the sixth largest country, but only about 28 million people live here. In 2026, 279 occupations are in shortage.\n\nSource: Jobs and Skills Australia, Occupation Shortage List 2026. This list is about the job market. Visas use other lists.\n\nTell us your occupation in the comments 👇\n\nGeneral information only, not migration advice. For advice about your own situation, book a consultation with our registered migration agent at sivavisa.com.",
       "video_url": "https://github.com/siva-visa/prompter/releases/download/sv-reels-media/sv-02-5aed7a1e.mp4",
       "cover_url": "https://github.com/siva-visa/prompter/releases/download/sv-reels-media/sv-02-5aed7a1e.jpg",
       "approved": "2026-12-29",
-      "locked_at": "2026-12-29 17:35"
+      "published_at_melbourne": "2026-12-29 17:38",
+      "instagram_url": "https://www.instagram.com/reel/DhhceSjB1nz/",
+      "instagram_media_id": "18139072279668797",
+      "facebook_url": "https://www.facebook.com/reel/1895527848533480"
     },
     {
       "key": "03 Pixel Game Bricklayer EN",
