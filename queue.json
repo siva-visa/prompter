@@ -2299,7 +2299,7 @@
    "source_video": "116 Cartoon Age Points 1.0.mp4",
    "source_caption": "Caption 1.0.txt",
    "source_cover": "116 Cartoon Age Points 1.0 cover.png",
-   "status": "problem",
+   "status": "published",
    "frame_url": "https://github.com/siva-visa/prompter/releases/download/reels/reel-116-41ffb5d2-frame.jpg",
    "key": "116 Cartoon Age Points",
    "order": [
@@ -2312,7 +2312,11 @@
    "ig_username": "emiliiazemskova",
    "format": "talking",
    "priority": true,
-   "note": "Автопостер 25.12: пересказ правил визы 189 (баллы/раунды), ключ не входит в список исключений (74, 75, 77, 82). Нужно решение Эмилии."
+   "approved_note": "Emiliia approved publishing in chat, 29.12.2026",
+   "published_at_melbourne": "2026-12-29 18:56",
+   "instagram_url": "https://www.instagram.com/reel/Dhhl21ShG_k/",
+   "instagram_media_id": "18108494900175771",
+   "youtube_note": "Shorts after 19:00"
   },
   {
    "video_url": "https://github.com/siva-visa/prompter/releases/download/reels/reel-117-126c62a4.mp4",
@@ -2783,7 +2787,7 @@
    "source_video": "137 Science Age And Points 1.0.mp4",
    "source_caption": "Caption 1.0.txt",
    "source_cover": "137 Science Age And Points 1.0 cover.png",
-   "status": "problem",
+   "status": "queued",
    "frame_url": "https://github.com/siva-visa/prompter/releases/download/reels/reel-137-c2ae7295-frame.jpg",
    "key": "137 Science Age And Points",
    "order": [
@@ -2796,7 +2800,7 @@
    "ig_username": "emiliiazemskova",
    "format": "talking",
    "priority": true,
-   "note": "Автопостер 25.12: пересказ правил визы 189 (баллы/раунды), ключ не входит в список исключений (74, 75, 77, 82). Нужно решение Эмилии."
+   "approved_note": "Emiliia approved publishing in chat, 29.12.2026"
   },
   {
    "video_url": "https://github.com/siva-visa/prompter/releases/download/reels/reel-138-d07625be.mp4",
@@ -2805,7 +2809,7 @@
    "source_video": "138 Pixel Game Boss Fight Points 1.0.mp4",
    "source_caption": "Caption 1.0.txt",
    "source_cover": "138 Pixel Game Boss Fight Points 1.0 cover.png",
-   "status": "problem",
+   "status": "queued",
    "frame_url": "https://github.com/siva-visa/prompter/releases/download/reels/reel-138-d07625be-frame.jpg",
    "key": "138 Pixel Game Boss Fight Points",
    "order": [
@@ -2818,7 +2822,7 @@
    "ig_username": "emiliiazemskova",
    "format": "talking",
    "priority": true,
-   "note": "Автопостер 25.12: пересказ правил визы 189 (баллы/раунды), ключ не входит в список исключений (74, 75, 77, 82). Нужно решение Эмилии."
+   "approved_note": "Emiliia approved publishing in chat, 29.12.2026"
   },
   {
    "video_url": "https://github.com/siva-visa/prompter/releases/download/reels/mem-01-48b02166.mp4",
