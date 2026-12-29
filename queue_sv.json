@@ -32,12 +32,13 @@
     {
       "key": "03 Pixel Game Bricklayer EN",
       "order": 3,
-      "status": "queued",
+      "status": "publishing",
       "title": "Bricklayer",
       "caption": "Bricklayers in Australia: the same number seven rounds in a row 🧱\n\nSince June 2024 the lowest invited score for this occupation has been 65 every time. For architects in October it was 85.\n\nSource: Home Affairs, visa 189 invitation round of 15 October 2026 (and earlier rounds on the same page). An invitation lets you apply for the visa, it is not the visa itself. The next round can be different.\n\nTell us your occupation in the comments 👇\n\nGeneral information only, not migration advice. For advice about your own situation, book a consultation with our registered migration agent at sivavisa.com.",
       "video_url": "https://github.com/siva-visa/prompter/releases/download/sv-reels-media/sv-03-6c318285.mp4",
       "cover_url": "https://github.com/siva-visa/prompter/releases/download/sv-reels-media/sv-03-6c318285.jpg",
-      "approved": "2026-12-29"
+      "approved": "2026-12-29",
+      "locked_at": "2026-12-29 21:35"
     },
     {
       "key": "05 Science The 65 Club EN",
