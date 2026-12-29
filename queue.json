@@ -2301,7 +2301,7 @@
       "source_video": "112 Science Falling Points 1.1.mp4",
       "source_caption": "Caption 1.0.txt",
       "source_cover": "112 Science Falling Points 1.0 cover.png",
-      "status": "publishing",
+      "status": "published",
       "frame_url": "https://github.com/siva-visa/prompter/releases/download/reels/reel-112-16ab69ba-frame.jpg",
       "key": "112 Science Falling Points",
       "order": [
@@ -2314,7 +2314,10 @@
       "ig_username": "emiliiazemskova",
       "format": "talking",
       "priority": true,
-      "locked_at": "2026-12-29 19:12"
+      "published_at_melbourne": "2026-12-29 19:18",
+      "instagram_url": "https://www.instagram.com/reel/DhhnfB0BD_L/",
+      "instagram_media_id": "18118217528177500",
+      "youtube_url": "https://youtube.com/shorts/6BY3ZF1RCT8"
     },
     {
       "video_url": "https://github.com/siva-visa/prompter/releases/download/reels/reel-113-81d9969c.mp4",
