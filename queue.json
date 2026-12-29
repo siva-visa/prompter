@@ -2959,7 +2959,7 @@
    "source_video": "138 Pixel Game Boss Fight Points 1.0.mp4",
    "source_caption": "Caption 1.0.txt",
    "source_cover": "138 Pixel Game Boss Fight Points 1.0 cover.png",
-   "status": "publishing",
+   "status": "published",
    "frame_url": "https://github.com/siva-visa/prompter/releases/download/reels/reel-138-d07625be-frame.jpg",
    "key": "138 Pixel Game Boss Fight Points",
    "order": [
@@ -2973,7 +2973,10 @@
    "format": "talking",
    "priority": true,
    "approved_note": "Emiliia approved publishing in chat, 29.12.2026",
-   "locked_at": "2026-12-29 20:11"
+   "published_at_melbourne": "2026-12-29 20:14",
+   "instagram_url": "https://www.instagram.com/reel/DhhuS_TzqW6/",
+   "instagram_media_id": "18101022338253920",
+   "youtube_url": "https://youtube.com/shorts/5iw1FsP27wU"
   },
   {
    "video_url": "https://github.com/siva-visa/prompter/releases/download/reels/reel-139-952e2e9f.mp4",
