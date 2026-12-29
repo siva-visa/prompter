@@ -785,7 +785,12 @@
     30
    ],
    "added": "2026-12-04 20:59",
-   "attempts": 0
+   "attempts": 0,
+   "lang": "ru",
+   "account": "instagram_adital-cane",
+   "ig_username": "emiliiazemskova",
+   "format": "cut",
+   "source_youtube_id": "INmBYDnehqk"
   },
   {
    "video_url": "https://github.com/siva-visa/prompter/releases/download/reels/reel-31-018f1e2b.mp4",
@@ -2318,7 +2323,8 @@
    "published_at_melbourne": "2026-12-29 19:18",
    "instagram_url": "https://www.instagram.com/reel/DhhnfB0BD_L/",
    "instagram_media_id": "18118217528177500",
-   "youtube_url": "https://youtube.com/shorts/6BY3ZF1RCT8"
+   "youtube_url": "https://youtube.com/shorts/6BY3ZF1RCT8",
+   "mac_synced": true
   },
   {
    "video_url": "https://github.com/siva-visa/prompter/releases/download/reels/reel-113-81d9969c.mp4",
@@ -2952,7 +2958,8 @@
    "published_at_melbourne": "2026-12-29 19:32",
    "instagram_url": "https://www.instagram.com/reel/DhhpzYRIrFY/",
    "instagram_media_id": "17954150391085337",
-   "youtube_url": "https://youtube.com/shorts/cmU7Xy_xkUw"
+   "youtube_url": "https://youtube.com/shorts/cmU7Xy_xkUw",
+   "mac_synced": true
   },
   {
    "video_url": "https://github.com/siva-visa/prompter/releases/download/reels/reel-138-d07625be.mp4",
@@ -2978,7 +2985,8 @@
    "published_at_melbourne": "2026-12-29 20:14",
    "instagram_url": "https://www.instagram.com/reel/DhhuS_TzqW6/",
    "instagram_media_id": "18101022338253920",
-   "youtube_url": "https://youtube.com/shorts/5iw1FsP27wU"
+   "youtube_url": "https://youtube.com/shorts/5iw1FsP27wU",
+   "mac_synced": true
   },
   {
    "video_url": "https://github.com/siva-visa/prompter/releases/download/reels/reel-139-952e2e9f.mp4",
@@ -3003,7 +3011,8 @@
    "published_at_melbourne": "2026-12-29 20:32",
    "instagram_url": "https://www.instagram.com/reel/DhhwsA6HuSb/",
    "instagram_media_id": "18119835185195913",
-   "youtube_url": "https://youtube.com/shorts/XEKLHDQEHXk"
+   "youtube_url": "https://youtube.com/shorts/XEKLHDQEHXk",
+   "mac_synced": true
   },
   {
    "video_url": "https://github.com/siva-visa/prompter/releases/download/reels/reel-140-6a006bd9.mp4",
@@ -3225,6 +3234,27 @@
    "account": "instagram_adital-cane",
    "ig_username": "emiliiazemskova",
    "format": "talking"
+  },
+  {
+   "video_url": "https://github.com/siva-visa/prompter/releases/download/reels/reel-152-56544690.mp4",
+   "cover_url": "https://github.com/siva-visa/prompter/releases/download/reels/reel-152-56544690.jpg",
+   "caption": "Я жила в Финляндии и Норвегии, а осталась в Австралии. А какую страну выбрали бы вы?\n\nБольше про переезд и жизнь в Австралии в моём блоге @emiliiazemskova.",
+   "source_video": "152 Three Countries RU 1.2.mp4",
+   "source_caption": "152 Three Countries RU 1.0 подпись.txt",
+   "source_cover": "152 Three Countries RU 1.1 обложка.png",
+   "status": "queued",
+   "frame_url": "https://github.com/siva-visa/prompter/releases/download/reels/reel-152-56544690-frame.jpg",
+   "key": "152 Three Countries RU",
+   "order": [
+    0,
+    152
+   ],
+   "added": "2026-12-29 22:58",
+   "lang": "ru",
+   "account": "instagram_adital-cane",
+   "ig_username": "emiliiazemskova",
+   "format": "talking",
+   "priority": true
   },
   {
    "video_url": "https://github.com/siva-visa/prompter/releases/download/reels/mem-01-48b02166.mp4",
