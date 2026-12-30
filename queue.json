@@ -3291,7 +3291,7 @@
    "source_video": "164 Found A Country 1.1.mp4",
    "source_caption": "164 Found A Country 1.1 подпись.txt",
    "source_cover": "164 Found A Country 1.1 обложка.png",
-   "status": "queued",
+   "status": "publishing",
    "frame_url": "https://github.com/siva-visa/prompter/releases/download/reels/reel-164-77ea0844-frame.jpg",
    "key": "164 Found A Country",
    "order": [
@@ -3303,7 +3303,8 @@
    "account": "instagram_adital-cane",
    "ig_username": "emiliiazemskova",
    "format": "talking",
-   "priority": true
+   "priority": true,
+   "locked_at": "2026-12-30 19:11"
   },
   {
    "video_url": "https://github.com/siva-visa/prompter/releases/download/reels/reel-165-051e3ee3.mp4",
