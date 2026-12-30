@@ -2204,7 +2204,7 @@
    "source_video": "107 Pixel Game Electrician 1.1.mp4",
    "source_caption": "Caption 1.0.txt",
    "source_cover": "107 Pixel Game Electrician 1.0 cover.png",
-   "status": "queued",
+   "status": "publishing",
    "frame_url": "https://github.com/siva-visa/prompter/releases/download/reels/reel-107-f64a817c-frame.jpg",
    "key": "107 Pixel Game Electrician",
    "order": [
@@ -2215,7 +2215,8 @@
    "lang": "ru",
    "account": "instagram_adital-cane",
    "ig_username": "emiliiazemskova",
-   "format": "talking"
+   "format": "talking",
+   "locked_at": "2026-12-30 20:11"
   },
   {
    "video_url": "https://github.com/siva-visa/prompter/releases/download/reels/reel-108-8444f9e9.mp4",
