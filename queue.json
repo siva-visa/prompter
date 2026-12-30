@@ -2156,7 +2156,7 @@
    "source_video": "105 Science The 65 Club 1.1.mp4",
    "source_caption": "Caption 1.0.txt",
    "source_cover": "105 Science The 65 Club 1.0 cover.png",
-   "status": "queued",
+   "status": "publishing",
    "frame_url": "https://github.com/siva-visa/prompter/releases/download/reels/reel-105-b16ae496-frame.jpg",
    "key": "105 Science The 65 Club",
    "order": [
@@ -2167,7 +2167,8 @@
    "lang": "ru",
    "account": "instagram_adital-cane",
    "ig_username": "emiliiazemskova",
-   "format": "talking"
+   "format": "talking",
+   "locked_at": "2026-12-30 18:11"
   },
   {
    "video_url": "https://github.com/siva-visa/prompter/releases/download/reels/reel-106-12e7d3e3.mp4",
