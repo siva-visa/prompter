@@ -46,12 +46,13 @@
     {
       "key": "05 Science The 65 Club EN",
       "order": 5,
-      "status": "queued",
+      "status": "publishing",
       "title": "The 65 Club",
       "caption": "The number that opens the door to Australia. But not for everyone 🔑\n\nThere were 159 occupations in the October round. The minimum of 65 points was enough in 44 of them.\n\nSource: Home Affairs, visa 189 invitation round of 15 October 2026 (and earlier rounds on the same page). An invitation lets you apply for the visa, it is not the visa itself. The next round can be different.\n\nTell us your occupation in the comments 👇\n\nGeneral information only, not migration advice. For advice about your own situation, book a consultation with our registered migration agent at sivavisa.com.",
       "video_url": "https://github.com/siva-visa/prompter/releases/download/sv-reels-media/sv-05-ced0a2df.mp4",
       "cover_url": "https://github.com/siva-visa/prompter/releases/download/sv-reels-media/sv-05-ced0a2df.jpg",
-      "approved": "2026-12-29"
+      "approved": "2026-12-29",
+      "locked_at": "2026-12-30 12:33"
     },
     {
       "key": "06 Pixel Game Carpenter EN",
