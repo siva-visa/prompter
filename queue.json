@@ -2180,7 +2180,7 @@
    "source_video": "106 Pixel Game Carpenter 1.1.mp4",
    "source_caption": "Caption 1.1.txt",
    "source_cover": "106 Pixel Game Carpenter 1.0 cover.png",
-   "status": "queued",
+   "status": "publishing",
    "frame_url": "https://github.com/siva-visa/prompter/releases/download/reels/reel-106-12e7d3e3-frame.jpg",
    "key": "106 Pixel Game Carpenter",
    "order": [
@@ -2191,7 +2191,8 @@
    "lang": "ru",
    "account": "instagram_adital-cane",
    "ig_username": "emiliiazemskova",
-   "format": "talking"
+   "format": "talking",
+   "locked_at": "2026-12-30 18:30"
   },
   {
    "video_url": "https://github.com/siva-visa/prompter/releases/download/reels/reel-107-f64a817c.mp4",
