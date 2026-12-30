@@ -3246,7 +3246,7 @@
    "source_video": "152 Three Countries RU 1.2.mp4",
    "source_caption": "152 Three Countries RU 1.1 подпись.txt",
    "source_cover": "152 Three Countries RU 1.1 обложка.png",
-   "status": "queued",
+   "status": "publishing",
    "frame_url": "https://github.com/siva-visa/prompter/releases/download/reels/reel-152-56544690-frame.jpg",
    "key": "152 Three Countries RU",
    "order": [
@@ -3258,7 +3258,8 @@
    "account": "instagram_adital-cane",
    "ig_username": "emiliiazemskova",
    "format": "talking",
-   "priority": true
+   "priority": true,
+   "locked_at": "2026-12-30 16:30"
   },
   {
    "video_url": "https://github.com/siva-visa/prompter/releases/download/reels/mem-01-48b02166.mp4",
