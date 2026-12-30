@@ -3217,7 +3217,8 @@
    "published_at_melbourne": "2026-12-30 16:11",
    "instagram_url": "https://www.instagram.com/reel/Dhj3pSRBJb5/",
    "instagram_media_id": "18041486264907147",
-   "youtube_note": "Shorts after 19:00"
+   "youtube_note": "Shorts after 19:00",
+   "mac_synced": true
   },
   {
    "video_url": "https://github.com/siva-visa/prompter/releases/download/reels/reel-150-a1f30194.mp4",
@@ -3262,7 +3263,28 @@
    "published_at_melbourne": "2026-12-30 16:32",
    "instagram_url": "https://www.instagram.com/reel/Dhj5_CLhwMt/",
    "instagram_media_id": "17957227908445290",
-   "youtube_note": "Shorts after 19:00"
+   "youtube_note": "Shorts after 19:00",
+   "mac_synced": true
+  },
+  {
+   "video_url": "https://github.com/siva-visa/prompter/releases/download/reels/reel-164-77ea0844.mp4",
+   "cover_url": "https://github.com/siva-visa/prompter/releases/download/reels/reel-164-77ea0844.jpg",
+   "caption": "Я нашла страну, где в один и тот же день можно кататься на лыжах и купаться в тропиках 😍\n\nА ещё тут розовое озеро, какаду вместо голубей и вомбаты с кубиками. В 2023 году мы с мужем прилетели сюда просто посмотреть, а теперь мы здесь живём!\n\nЧто вас удивило больше всего? Пишите 👇 И подписывайтесь на @emiliiazemskova, я рассказываю про переезд и жизнь в Австралии 🇦🇺\n\n#австралия #жизньвавстралии #переезд #путешествия",
+   "source_video": "164 Found A Country 1.1.mp4",
+   "source_caption": "164 Found A Country 1.1 подпись.txt",
+   "source_cover": "164 Found A Country 1.1 обложка.png",
+   "status": "queued",
+   "frame_url": "https://github.com/siva-visa/prompter/releases/download/reels/reel-164-77ea0844-frame.jpg",
+   "key": "164 Found A Country",
+   "order": [
+    0,
+    164
+   ],
+   "added": "2026-12-30 17:09",
+   "lang": "ru",
+   "account": "instagram_adital-cane",
+   "ig_username": "emiliiazemskova",
+   "format": "talking"
   },
   {
    "video_url": "https://github.com/siva-visa/prompter/releases/download/reels/mem-01-48b02166.mp4",
