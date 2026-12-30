@@ -74,13 +74,16 @@
     {
       "key": "07 Pixel Game Electrician EN",
       "order": 7,
-      "status": "publishing",
+      "status": "published",
       "title": "Electrician",
       "caption": "Electrician versus Australian immigration ⚡\n\nA minimum of 65 points in seven rounds in a row. Median pay is about $2,191 a week.\n\nSources: Home Affairs (visa 189 round, 15 October 2026) and Jobs and Skills Australia (pay before tax, ABS, May 2025). An invitation lets you apply for the visa, it is not the visa itself.\n\nTell us your occupation in the comments 👇\n\nGeneral information only, not migration advice. For advice about your own situation, book a consultation with our registered migration agent at sivavisa.com.",
       "video_url": "https://github.com/siva-visa/prompter/releases/download/sv-reels-media/sv-07-b6e45ee5.mp4",
       "cover_url": "https://github.com/siva-visa/prompter/releases/download/sv-reels-media/sv-07-b6e45ee5.jpg",
       "approved": "2026-12-29",
-      "locked_at": "2026-12-30 21:35"
+      "published_at_melbourne": "2026-12-30 21:40",
+      "instagram_url": "https://www.instagram.com/reel/DhkczzNsDoW/",
+      "instagram_media_id": "17899637601621607",
+      "facebook_url": "https://www.facebook.com/reel/2713597935739628"
     },
     {
       "key": "08 Science Twenty Thousand Letters EN",
