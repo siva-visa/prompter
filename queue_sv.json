@@ -60,13 +60,16 @@
     {
       "key": "06 Pixel Game Carpenter EN",
       "order": 6,
-      "status": "publishing",
+      "status": "published",
       "title": "Carpenter",
       "caption": "What is waiting for a carpenter in Australia? 🪚\n\nAbout one in every hundred workers here is a carpenter or joiner, and they have still been in shortage for six years in a row. 65 points in seven rounds in a row, and a median pay of about $1,760 a week.\n\nSources: Home Affairs (visa 189 round, 15 October 2026) and Jobs and Skills Australia (pay before tax, ABS, May 2025). An invitation lets you apply for the visa, it is not the visa itself.\n\nTell us your occupation in the comments 👇\n\nGeneral information only, not migration advice. For advice about your own situation, book a consultation with our registered migration agent at sivavisa.com.",
       "video_url": "https://github.com/siva-visa/prompter/releases/download/sv-reels-media/sv-06-dd6fcc69.mp4",
       "cover_url": "https://github.com/siva-visa/prompter/releases/download/sv-reels-media/sv-06-dd6fcc69.jpg",
       "approved": "2026-12-29",
-      "locked_at": "2026-12-30 17:35"
+      "published_at_melbourne": "2026-12-30 17:38",
+      "instagram_url": "https://www.instagram.com/reel/DhkBPZ4p_PI/",
+      "instagram_media_id": "18659381794027013",
+      "facebook_url": "https://www.facebook.com/reel/1921552625947327"
     },
     {
       "key": "07 Pixel Game Electrician EN",
