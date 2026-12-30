@@ -3291,7 +3291,7 @@
    "source_video": "164 Found A Country 1.1.mp4",
    "source_caption": "164 Found A Country 1.1 подпись.txt",
    "source_cover": "164 Found A Country 1.1 обложка.png",
-   "status": "publishing",
+   "status": "queued",
    "frame_url": "https://github.com/siva-visa/prompter/releases/download/reels/reel-164-77ea0844-frame.jpg",
    "key": "164 Found A Country",
    "order": [
@@ -3304,7 +3304,8 @@
    "ig_username": "emiliiazemskova",
    "format": "talking",
    "priority": true,
-   "locked_at": "2026-12-30 19:11"
+   "attempts": 1,
+   "note": "2026-12-30 19:1x: Instagram publish code 2 (500) x3, 2 containers"
   },
   {
    "video_url": "https://github.com/siva-visa/prompter/releases/download/reels/reel-165-051e3ee3.mp4",
