@@ -3201,7 +3201,7 @@
    "source_video": "149 Science Experience Points 1.1.mp4",
    "source_caption": "Caption 1.0.txt",
    "source_cover": "149 Science Experience Points 1.0 cover.png",
-   "status": "queued",
+   "status": "publishing",
    "frame_url": "https://github.com/siva-visa/prompter/releases/download/reels/reel-149-cf1a79e6-frame.jpg",
    "key": "149 Science Experience Points",
    "order": [
@@ -3213,7 +3213,8 @@
    "account": "instagram_adital-cane",
    "ig_username": "emiliiazemskova",
    "format": "talking",
-   "priority": true
+   "priority": true,
+   "locked_at": "2026-12-30 16:11"
   },
   {
    "video_url": "https://github.com/siva-visa/prompter/releases/download/reels/reel-150-a1f30194.mp4",
