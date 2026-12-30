@@ -3214,7 +3214,7 @@
    "ig_username": "emiliiazemskova",
    "format": "talking",
    "priority": true,
-   "published_at_melbourne": "2026-12-30 16:13",
+   "published_at_melbourne": "2026-12-30 16:11",
    "instagram_url": "https://www.instagram.com/reel/Dhj3pSRBJb5/",
    "instagram_media_id": "18041486264907147",
    "youtube_note": "Shorts after 19:00"
@@ -3246,7 +3246,7 @@
    "source_video": "152 Three Countries RU 1.2.mp4",
    "source_caption": "152 Three Countries RU 1.1 подпись.txt",
    "source_cover": "152 Three Countries RU 1.1 обложка.png",
-   "status": "publishing",
+   "status": "published",
    "frame_url": "https://github.com/siva-visa/prompter/releases/download/reels/reel-152-56544690-frame.jpg",
    "key": "152 Three Countries RU",
    "order": [
@@ -3259,7 +3259,10 @@
    "ig_username": "emiliiazemskova",
    "format": "talking",
    "priority": true,
-   "locked_at": "2026-12-30 16:30"
+   "published_at_melbourne": "2026-12-30 16:32",
+   "instagram_url": "https://www.instagram.com/reel/Dhj5_CLhwMt/",
+   "instagram_media_id": "17957227908445290",
+   "youtube_note": "Shorts after 19:00"
   },
   {
    "video_url": "https://github.com/siva-visa/prompter/releases/download/reels/mem-01-48b02166.mp4",
