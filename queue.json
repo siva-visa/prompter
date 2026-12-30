@@ -2105,7 +2105,7 @@
       "source_video": "103 Pixel Game Bricklayer 1.1.mp4",
       "source_caption": "Caption 1.0.txt",
       "source_cover": "103 Pixel Game Bricklayer 1.0 cover.png",
-      "status": "queued",
+      "status": "publishing",
       "frame_url": "https://github.com/siva-visa/prompter/releases/download/reels/reel-103-d9eab06f-frame.jpg",
       "key": "103 Pixel Game Bricklayer",
       "order": [
@@ -2116,7 +2116,8 @@
       "lang": "ru",
       "account": "instagram_adital-cane",
       "ig_username": "emiliiazemskova",
-      "format": "talking"
+      "format": "talking",
+      "locked_at": "2026-12-30 17:31"
     },
     {
       "video_url": "https://github.com/siva-visa/prompter/releases/download/reels/reel-104-5e90beae.mp4",
