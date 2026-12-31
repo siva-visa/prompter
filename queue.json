@@ -3055,7 +3055,7 @@
       "source_video": "140 Pixel Game High Scores 1.1.mp4",
       "source_caption": "Caption 1.0.txt",
       "source_cover": "140 Pixel Game High Scores 1.0 cover.png",
-      "status": "publishing",
+      "status": "published",
       "frame_url": "https://github.com/siva-visa/prompter/releases/download/reels/reel-140-6a006bd9-frame.jpg",
       "key": "140 Pixel Game High Scores",
       "order": [
@@ -3067,7 +3067,10 @@
       "account": "instagram_adital-cane",
       "ig_username": "emiliiazemskova",
       "format": "talking",
-      "locked_at": "2026-12-31 18:31"
+      "published_at_melbourne": "2026-12-31 18:32",
+      "instagram_url": "https://www.instagram.com/reel/DhmslMSFtRe/",
+      "instagram_media_id": "18097527965216663",
+      "youtube_note": "Shorts after 19:00"
     },
     {
       "video_url": "https://github.com/siva-visa/prompter/releases/download/reels/reel-141-d19a4ef2.mp4",
