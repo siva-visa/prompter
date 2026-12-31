@@ -3153,7 +3153,7 @@
       "source_video": "144 Pixel Game Age Level 1.1.mp4",
       "source_caption": "Caption 1.0.txt",
       "source_cover": "144 Pixel Game Age Level 1.0 cover.png",
-      "status": "publishing",
+      "status": "published",
       "frame_url": "https://github.com/siva-visa/prompter/releases/download/reels/reel-144-d91f198f-frame.jpg",
       "key": "144 Pixel Game Age Level",
       "order": [
@@ -3165,7 +3165,10 @@
       "account": "instagram_adital-cane",
       "ig_username": "emiliiazemskova",
       "format": "talking",
-      "locked_at": "2026-12-31 20:30"
+      "published_at_melbourne": "2026-12-31 20:33",
+      "instagram_url": "https://www.instagram.com/reel/Dhm6TZHBTJN/",
+      "instagram_media_id": "18123576070804727",
+      "youtube_url": "https://youtube.com/shorts/CamwkhsCxt4"
     },
     {
       "video_url": "https://github.com/siva-visa/prompter/releases/download/reels/reel-145-549ba285.mp4",
