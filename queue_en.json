@@ -30,12 +30,13 @@
   {
    "key": "135 Cartoon No Letter For The Programmer EN",
    "order": 3,
-   "status": "queued",
+   "status": "publishing",
    "title": "No Letter For The Programmer",
    "caption": "No letter from Australia for the software engineer. Where did it go? 💻\n\nIn November 2024 software engineers were invited from 95 points, but they are not in the last four visa 189 rounds. There are other visas.\n\nSource: Home Affairs, visa 189 invitation round of 15 October 2026 (and earlier rounds on the same page). An invitation lets you apply for the visa, it is not the visa itself. The next round can be different.\n\nTell me your occupation in the comments 👇\n\nGeneral information only, not migration advice. More about moving to Australia and living here on my blog @emilia.australia",
    "video_url": "https://github.com/siva-visa/prompter/releases/download/en-reels-media/en-135-cffc34d9.mp4",
    "cover_url": "https://github.com/siva-visa/prompter/releases/download/en-reels-media/en-135-cffc34d9.jpg",
-   "approved": "2026-12-29"
+   "approved": "2026-12-29",
+   "locked_at": "2026-12-31 18:35"
   },
   {
    "key": "110 Cartoon Marine Biologist EN",
