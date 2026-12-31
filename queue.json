@@ -3295,7 +3295,7 @@
    "source_video": "164 Found A Country 1.1.mp4",
    "source_caption": "164 Found A Country 1.1 подпись.txt",
    "source_cover": "164 Found A Country 1.1 обложка.png",
-   "status": "queued",
+   "status": "publishing",
    "frame_url": "https://github.com/siva-visa/prompter/releases/download/reels/reel-164-77ea0844-frame.jpg",
    "key": "164 Found A Country",
    "order": [
@@ -3309,7 +3309,8 @@
    "format": "talking",
    "priority": true,
    "attempts": 1,
-   "note": "2026-12-30 19:1x: Instagram publish code 2 (500) x3, 2 containers"
+   "note": "2026-12-30 19:1x: Instagram publish code 2 (500) x3, 2 containers",
+   "locked_at": "2026-12-31 16:12"
   },
   {
    "video_url": "https://github.com/siva-visa/prompter/releases/download/reels/reel-165-051e3ee3.mp4",
