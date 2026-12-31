@@ -3079,7 +3079,7 @@
       "source_video": "141 Cartoon English Test For Kevin 1.1.mp4",
       "source_caption": "Caption 1.0.txt",
       "source_cover": "141 Cartoon English Test For Kevin 1.0 cover.png",
-      "status": "queued",
+      "status": "publishing",
       "frame_url": "https://github.com/siva-visa/prompter/releases/download/reels/reel-141-d19a4ef2-frame.jpg",
       "key": "141 Cartoon English Test For Kevin",
       "order": [
@@ -3090,7 +3090,8 @@
       "lang": "ru",
       "account": "instagram_adital-cane",
       "ig_username": "emiliiazemskova",
-      "format": "talking"
+      "format": "talking",
+      "locked_at": "2026-12-31 19:11"
     },
     {
       "video_url": "https://github.com/siva-visa/prompter/releases/download/reels/reel-142-67ae8af5.mp4",
