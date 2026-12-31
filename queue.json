@@ -3129,7 +3129,7 @@
       "source_video": "143 Science States Compete 1.0.mp4",
       "source_caption": "Caption 1.0.txt",
       "source_cover": "143 Science States Compete 1.0 cover.png",
-      "status": "queued",
+      "status": "publishing",
       "frame_url": "https://github.com/siva-visa/prompter/releases/download/reels/reel-143-b9651089-frame.jpg",
       "key": "143 Science States Compete",
       "order": [
@@ -3140,7 +3140,8 @@
       "lang": "ru",
       "account": "instagram_adital-cane",
       "ig_username": "emiliiazemskova",
-      "format": "talking"
+      "format": "talking",
+      "locked_at": "2026-12-31 20:11"
     },
     {
       "video_url": "https://github.com/siva-visa/prompter/releases/download/reels/reel-144-d91f198f.mp4",
