@@ -3322,7 +3322,7 @@
    "source_video": "165 Not For A Holiday 1.1.mp4",
    "source_caption": "165 Not For A Holiday 1.1 подпись.txt",
    "source_cover": "165 Not For A Holiday 1.1 обложка.png",
-   "status": "publishing",
+   "status": "published",
    "frame_url": "https://github.com/siva-visa/prompter/releases/download/reels/reel-165-051e3ee3-frame.jpg",
    "key": "165 Not For A Holiday",
    "order": [
@@ -3335,7 +3335,10 @@
    "ig_username": "emiliiazemskova",
    "format": "talking",
    "priority": true,
-   "locked_at": "2026-12-31 16:30"
+   "published_at_melbourne": "2026-12-31 16:31",
+   "instagram_url": "https://www.instagram.com/reel/Dhmewh2O0xI/",
+   "instagram_media_id": "17921328891663966",
+   "youtube_note": "Shorts after 19:00"
   },
   {
    "video_url": "https://github.com/siva-visa/prompter/releases/download/reels/mem-01-48b02166.mp4",
