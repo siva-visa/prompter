@@ -116,13 +116,16 @@
     {
       "key": "11 Pixel Game Musician EN",
       "order": 11,
-      "status": "publishing",
+      "status": "published",
       "title": "Musician",
       "caption": "They told the musician to get a real job. Then Australia sent an invitation 🎸\n\nIn 2025 musicians needed 90 points, in June 2026 it was 80, and in October 65.\n\nSource: Home Affairs, visa 189 invitation round of 15 October 2026 (and earlier rounds on the same page). An invitation lets you apply for the visa, it is not the visa itself. The next round can be different.\n\nTell us your occupation in the comments 👇\n\nGeneral information only, not migration advice. For advice about your own situation, book a consultation with our registered migration agent at sivavisa.com.",
       "video_url": "https://github.com/siva-visa/prompter/releases/download/sv-reels-media/sv-11-557e41e6.mp4",
       "cover_url": "https://github.com/siva-visa/prompter/releases/download/sv-reels-media/sv-11-557e41e6.jpg",
       "approved": "2026-12-29",
-      "locked_at": "2026-12-31 21:35"
+      "published_at_melbourne": "2026-12-31 21:38",
+      "instagram_url": "https://www.instagram.com/reel/DhnBfmmBJd5/",
+      "instagram_media_id": "18664729879033376",
+      "facebook_url": "https://www.facebook.com/reel/1928472801669753"
     },
     {
       "key": "12 Science Falling Points EN",
