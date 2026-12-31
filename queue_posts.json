@@ -22,14 +22,15 @@
       "key": "J02",
       "date": "2027-01-01",
       "time": "10:00",
-      "status": "queued",
+      "status": "publishing",
       "title": "Happy New Year from Siva Visa",
       "image_url": "https://github.com/siva-visa/prompter/releases/download/sv-posts-media/j02-5f3712cd.jpg",
       "alt_text": "Happy New Year from Siva Visa. Siva Visa Australia",
       "caption": "Hello, 2027! 🐨\n\nHappy New Year from all of us at Siva Visa. If Australia is on your list this year, start with our free eligibility check. It takes about 5 minutes.\nsivavisa.com/guides\n\nSiva Visa Australia. Registered Migration Agent, MARN 2217785.\n\n#sivavisa #happynewyear2027 #movetoaustralia #lifeinaustralia #australiavisa",
       "linkedin_text": "Hello, 2027! 🐨\n\nHappy New Year from all of us at Siva Visa. If Australia is on your list this year, start with our free eligibility check. It takes about 5 minutes.\nhttps://sivavisa.com/guides\n\nSiva Visa Australia. Registered Migration Agent, MARN 2217785.\n\n#happynewyear2027 #movetoaustralia #lifeinaustralia",
       "approved": "2026-12-29",
-      "facebook": "scheduled in Facebook"
+      "facebook": "scheduled in Facebook",
+      "locked_at": "2027-01-01 10:09"
     },
     {
       "key": "J03",
