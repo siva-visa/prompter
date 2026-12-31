@@ -2695,7 +2695,7 @@
       "source_video": "126 Pixel Game School Teacher 1.1.mp4",
       "source_caption": "Caption 1.1.txt",
       "source_cover": "126 Pixel Game School Teacher 1.0 cover.png",
-      "status": "publishing",
+      "status": "published",
       "frame_url": "https://github.com/siva-visa/prompter/releases/download/reels/reel-126-54f4241c-frame.jpg",
       "key": "126 Pixel Game School Teacher",
       "order": [
@@ -2707,7 +2707,10 @@
       "account": "instagram_adital-cane",
       "ig_username": "emiliiazemskova",
       "format": "talking",
-      "locked_at": "2026-12-31 18:11"
+      "published_at_melbourne": "2026-12-31 18:11",
+      "instagram_url": "https://www.instagram.com/reel/DhmqKMxhMWN/",
+      "instagram_media_id": "18364063810170706",
+      "youtube_note": "Shorts after 19:00"
     },
     {
       "video_url": "https://github.com/siva-visa/prompter/releases/download/reels/reel-127-6ea573bf.mp4",
