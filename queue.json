@@ -3103,7 +3103,7 @@
       "source_video": "142 Pixel Game Surprising 65 1.1.mp4",
       "source_caption": "Caption 1.0.txt",
       "source_cover": "142 Pixel Game Surprising 65 1.0 cover.png",
-      "status": "publishing",
+      "status": "published",
       "frame_url": "https://github.com/siva-visa/prompter/releases/download/reels/reel-142-67ae8af5-frame.jpg",
       "key": "142 Pixel Game Surprising 65",
       "order": [
@@ -3115,7 +3115,10 @@
       "account": "instagram_adital-cane",
       "ig_username": "emiliiazemskova",
       "format": "talking",
-      "locked_at": "2026-12-31 19:30"
+      "published_at_melbourne": "2026-12-31 19:32",
+      "instagram_url": "https://www.instagram.com/reel/DhmzUcPJJco/",
+      "instagram_media_id": "18142443169636017",
+      "youtube_url": "https://youtube.com/shorts/jApIhddd8qg"
     },
     {
       "video_url": "https://github.com/siva-visa/prompter/releases/download/reels/reel-143-b9651089.mp4",
