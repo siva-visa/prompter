@@ -2206,7 +2206,7 @@
       "source_video": "107 Pixel Game Electrician 1.1.mp4",
       "source_caption": "Caption 1.0.txt",
       "source_cover": "107 Pixel Game Electrician 1.0 cover.png",
-      "status": "publishing",
+      "status": "published",
       "frame_url": "https://github.com/siva-visa/prompter/releases/download/reels/reel-107-f64a817c-frame.jpg",
       "key": "107 Pixel Game Electrician",
       "order": [
@@ -2220,7 +2220,10 @@
       "format": "talking",
       "attempts": 1,
       "note": "20:14 publish code 2 (x3) on container 18668895592059013",
-      "locked_at": "2026-12-31 17:12"
+      "published_at_melbourne": "2026-12-31 17:14",
+      "instagram_url": "https://www.instagram.com/reel/DhmjR8oBENW/",
+      "instagram_media_id": "18101795420266016",
+      "youtube_note": "Shorts after 19:00"
     },
     {
       "video_url": "https://github.com/siva-visa/prompter/releases/download/reels/reel-108-8444f9e9.mp4",
