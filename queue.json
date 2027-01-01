@@ -3228,7 +3228,8 @@
       "published_at_melbourne": "2027-01-01 16:32",
       "instagram_url": "https://www.instagram.com/reel/DhpDhd_A52P/",
       "instagram_media_id": "18109508168354052",
-      "youtube_note": "Shorts after 19:00"
+      "youtube_note": "Shorts after 19:00",
+      "shorts_locked_at": "2027-01-01 19:23"
     },
     {
       "video_url": "https://github.com/siva-visa/prompter/releases/download/reels/reel-147-9925857a.mp4",
@@ -3428,14 +3429,14 @@
       "published_at_melbourne": "2027-01-01 16:14",
       "instagram_url": "https://www.instagram.com/reel/DhosV58vLYw/",
       "instagram_media_id": "18014512952782154",
-      "youtube_note": "Shorts after 19:00",
       "lang": "ru",
       "account": "instagram_adital-cane",
       "ig_username": "emiliiazemskova",
       "format": "talking",
       "priority": true,
       "mac_synced": true,
-      "shorts_locked_at": "2027-01-01 19:20"
+      "youtube_url": "https://youtube.com/shorts/tCX2-bc-XC0",
+      "shorts_published_at": "2027-01-01 19:23"
     },
     {
       "video_url": "https://github.com/siva-visa/prompter/releases/download/reels/mem-01-48b02166.mp4",
