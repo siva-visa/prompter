@@ -158,13 +158,16 @@
     {
       "key": "14 Science Trades Pay EN",
       "order": 14,
-      "status": "publishing",
+      "status": "published",
       "title": "Trades Pay",
       "caption": "Bricklayer or accountant: who earns more in Australia? 💵\n\nBricklayer $2,317 a week, electrician $2,191, accountant $2,003, plumber $1,990.\n\nSource: Jobs and Skills Australia, ABS, May 2025. Australian dollars, before tax, full time.\n\nTell us your occupation in the comments 👇\n\nGeneral information only, not migration advice. For advice about your own situation, book a consultation with our registered migration agent at sivavisa.com.\n\nVineet Sethia, Registered Migration Agent, MARN 2217785.",
       "video_url": "https://github.com/siva-visa/prompter/releases/download/sv-reels-media/sv-14-133cf4c5.mp4",
       "cover_url": "https://github.com/siva-visa/prompter/releases/download/sv-reels-media/sv-14-133cf4c5.jpg",
       "approved": "2026-12-29",
-      "locked_at": "2027-01-01 21:36"
+      "published_at_melbourne": "2027-01-01 21:40",
+      "instagram_url": "https://www.instagram.com/reel/DhpmUwHA7SG/",
+      "instagram_media_id": "18141245395662666",
+      "facebook_url": "https://www.facebook.com/reel/2680641382365319"
     },
     {
       "key": "15 Pixel Game Tennis Coach EN",
