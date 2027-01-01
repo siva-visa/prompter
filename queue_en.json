@@ -43,13 +43,15 @@
   {
    "key": "110 Cartoon Marine Biologist EN",
    "order": 4,
-   "status": "publishing",
+   "status": "published",
    "title": "Marine Biologist",
    "caption": "Why is it so hard for a marine biologist to get an invitation to Australia? 🐠\n\n95 points in the October round. A carpenter was invited with 65.\n\nSource: Home Affairs, visa 189 invitation round of 15 October 2026 (and earlier rounds on the same page). An invitation lets you apply for the visa, it is not the visa itself. The next round can be different.\n\nTell me your occupation in the comments 👇\n\nGeneral information only, not migration advice. More about moving to Australia and living here on my blog @emilia.australia",
    "video_url": "https://github.com/siva-visa/prompter/releases/download/en-reels-media/en-110-484ddd7f.mp4",
    "cover_url": "https://github.com/siva-visa/prompter/releases/download/en-reels-media/en-110-484ddd7f.jpg",
    "approved": "2026-12-29",
-   "locked_at": "2027-01-01 18:36"
+   "published_at_melbourne": "2027-01-01 18:38",
+   "instagram_url": "https://www.instagram.com/reel/DhpR64BhLLB/",
+   "instagram_media_id": "18039952388911603"
   },
   {
    "key": "141 Cartoon English Test For Kevin EN",
