@@ -130,12 +130,13 @@
     {
       "key": "12 Science Falling Points EN",
       "order": 12,
-      "status": "queued",
+      "status": "publishing",
       "title": "Falling Points",
       "caption": "What happened to the points in Australia? 📉\n\nEconomist, musician, environmental consultant, tennis coach: 90 to 95 points in 2025, and 65 in October 2026. But not for everyone.\n\nSource: Home Affairs, visa 189 invitation round of 15 October 2026 (and earlier rounds on the same page). An invitation lets you apply for the visa, it is not the visa itself. The next round can be different.\n\nTell us your occupation in the comments 👇\n\nGeneral information only, not migration advice. For advice about your own situation, book a consultation with our registered migration agent at sivavisa.com.",
       "video_url": "https://github.com/siva-visa/prompter/releases/download/sv-reels-media/sv-12-7d663e53.mp4",
       "cover_url": "https://github.com/siva-visa/prompter/releases/download/sv-reels-media/sv-12-7d663e53.jpg",
-      "approved": "2026-12-29"
+      "approved": "2026-12-29",
+      "locked_at": "2027-01-01 12:35"
     },
     {
       "key": "13 Pixel Game Dancer EN",
