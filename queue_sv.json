@@ -144,13 +144,16 @@
     {
       "key": "13 Pixel Game Dancer EN",
       "order": 13,
-      "status": "publishing",
+      "status": "published",
       "title": "Dancer",
       "caption": "Does Australia really invite dancers? 💃\n\nYes: dancer or choreographer is in the official invitation table. It used to be 95 points, in October it was 65.\n\nSource: Home Affairs, visa 189 invitation round of 15 October 2026 (and earlier rounds on the same page). An invitation lets you apply for the visa, it is not the visa itself. The next round can be different.\n\nTell us your occupation in the comments 👇\n\nGeneral information only, not migration advice. For advice about your own situation, book a consultation with our registered migration agent at sivavisa.com.",
       "video_url": "https://github.com/siva-visa/prompter/releases/download/sv-reels-media/sv-13-c72d24bf.mp4",
       "cover_url": "https://github.com/siva-visa/prompter/releases/download/sv-reels-media/sv-13-c72d24bf.jpg",
       "approved": "2026-12-29",
-      "locked_at": "2027-01-01 17:36"
+      "published_at_melbourne": "2027-01-01 17:38",
+      "instagram_url": "https://www.instagram.com/reel/DhpK3Q8Od4F/",
+      "instagram_media_id": "18116290016221828",
+      "facebook_url": "https://www.facebook.com/reel/1912838143068191"
     },
     {
       "key": "14 Science Trades Pay EN",
