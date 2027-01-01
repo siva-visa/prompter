@@ -3202,9 +3202,9 @@
       "published_at_melbourne": "2027-01-01 16:13",
       "instagram_url": "https://www.instagram.com/reel/DhpBN5Nph-c/",
       "instagram_media_id": "18165776170502863",
-      "youtube_note": "Shorts after 19:00",
       "mac_synced": true,
-      "shorts_locked_at": "2027-01-01 19:14"
+      "youtube_url": "https://youtube.com/shorts/YCeI71xcOBQ",
+      "shorts_published_at": "2027-01-01 19:20"
     },
     {
       "video_url": "https://github.com/siva-visa/prompter/releases/download/reels/reel-146-75ba95ea.mp4",
@@ -3434,7 +3434,8 @@
       "ig_username": "emiliiazemskova",
       "format": "talking",
       "priority": true,
-      "mac_synced": true
+      "mac_synced": true,
+      "shorts_locked_at": "2027-01-01 19:20"
     },
     {
       "video_url": "https://github.com/siva-visa/prompter/releases/download/reels/mem-01-48b02166.mp4",
