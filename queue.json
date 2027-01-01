@@ -3228,8 +3228,8 @@
       "published_at_melbourne": "2027-01-01 16:32",
       "instagram_url": "https://www.instagram.com/reel/DhpDhd_A52P/",
       "instagram_media_id": "18109508168354052",
-      "youtube_note": "Shorts after 19:00",
-      "shorts_locked_at": "2027-01-01 19:23"
+      "youtube_url": "https://youtube.com/shorts/1MLazxniCtc",
+      "shorts_published_at": "2027-01-01 19:26"
     },
     {
       "video_url": "https://github.com/siva-visa/prompter/releases/download/reels/reel-147-9925857a.mp4",
@@ -3253,7 +3253,8 @@
       "published_at_melbourne": "2027-01-01 17:11",
       "instagram_url": "https://www.instagram.com/reel/DhpIFgAhtGh/",
       "instagram_media_id": "18123977909053974",
-      "youtube_note": "Shorts after 19:00"
+      "youtube_note": "Shorts after 19:00",
+      "shorts_locked_at": "2027-01-01 19:26"
     },
     {
       "video_url": "https://github.com/siva-visa/prompter/releases/download/reels/reel-148-f939b1f1.mp4",
