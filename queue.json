@@ -3231,7 +3231,8 @@
    "instagram_url": "https://www.instagram.com/reel/DhpDhd_A52P/",
    "instagram_media_id": "18109508168354052",
    "youtube_url": "https://youtube.com/shorts/1MLazxniCtc",
-   "shorts_published_at": "2027-01-01 19:26"
+   "shorts_published_at": "2027-01-01 19:26",
+   "mac_synced": true
   },
   {
    "video_url": "https://github.com/siva-visa/prompter/releases/download/reels/reel-147-9925857a.mp4",
@@ -3256,7 +3257,8 @@
    "instagram_url": "https://www.instagram.com/reel/DhpIFgAhtGh/",
    "instagram_media_id": "18123977909053974",
    "youtube_url": "https://youtube.com/shorts/LtFHAeMvrxk",
-   "shorts_published_at": "2027-01-01 19:29"
+   "shorts_published_at": "2027-01-01 19:29",
+   "mac_synced": true
   },
   {
    "video_url": "https://github.com/siva-visa/prompter/releases/download/reels/reel-148-f939b1f1.mp4",
@@ -3281,7 +3283,8 @@
    "instagram_url": "https://www.instagram.com/reel/DhpKa29Amy6/",
    "instagram_media_id": "17966765682255773",
    "youtube_url": "https://youtube.com/shorts/hSj8luqogs0",
-   "shorts_published_at": "2027-01-01 20:10"
+   "shorts_published_at": "2027-01-01 20:10",
+   "mac_synced": true
   },
   {
    "video_url": "https://github.com/siva-visa/prompter/releases/download/reels/reel-149-cf1a79e6.mp4",
@@ -3332,7 +3335,8 @@
    "instagram_url": "https://www.instagram.com/reel/DhpPA0ouWfB/",
    "instagram_media_id": "18195517321412437",
    "youtube_url": "https://youtube.com/shorts/n2zKo8VRjlg",
-   "shorts_published_at": "2027-01-01 20:10"
+   "shorts_published_at": "2027-01-01 20:10",
+   "mac_synced": true
   },
   {
    "video_url": "https://github.com/siva-visa/prompter/releases/download/reels/reel-152-56544690.mp4",
@@ -3442,6 +3446,27 @@
    "mac_synced": true,
    "youtube_url": "https://youtube.com/shorts/tCX2-bc-XC0",
    "shorts_published_at": "2027-01-01 19:23"
+  },
+  {
+   "video_url": "https://github.com/siva-visa/prompter/releases/download/reels/reel-185-3963a4d6.mp4",
+   "cover_url": "https://github.com/siva-visa/prompter/releases/download/reels/reel-185-3963a4d6.jpg",
+   "caption": "Специалист по айти-безопасности: 100 баллов. Плиточник: 65. И это одна и та же таблица 🇦🇺\n\nВ видео официальная таблица последнего раунда приглашений по визе 189 от 15 октября 2026 года. Тогда пригласили 20 000 человек, и у каждой профессии был свой минимальный балл. Поэтому интереснее всего смотреть не на чужие баллы в группах, а на строчку своей профессии!\n\nНапишите в комментариях свою профессию, и я посмотрю, есть ли она в этой таблице 👇\n\nВашу личную ситуацию разбирает зарегистрированный миграционный агент из нашей команды. На январь ещё есть места, ссылка в профиле.\n\nПодписывайтесь на @emiliiazemskova, здесь всё про переезд и жизнь в Австралии 💛\n\nИсточник: immi.homeaffairs.gov.au, Invitation rounds. Общая информация, не миграционный совет.\n\n#австралия #переездвавстралию #виза189 #иммиграциявавстралию #жизньвавстралии",
+   "source_video": "185 IT 100 or tiler 65 1.1.mp4",
+   "source_caption": "185 IT 100 or tiler 65 1.1 подпись.txt",
+   "source_cover": "185 IT 100 or tiler 65 1.0 обложка.png",
+   "status": "queued",
+   "frame_url": "https://github.com/siva-visa/prompter/releases/download/reels/reel-185-3963a4d6-frame.jpg",
+   "key": "185 IT 100 or tiler 65",
+   "order": [
+    0,
+    185
+   ],
+   "added": "2027-01-01 22:46",
+   "lang": "ru",
+   "account": "instagram_adital-cane",
+   "ig_username": "emiliiazemskova",
+   "format": "talking",
+   "priority": true
   },
   {
    "video_url": "https://github.com/siva-visa/prompter/releases/download/reels/mem-01-48b02166.mp4",
