@@ -3260,7 +3260,7 @@
    "source_video": "148 Pixel Game Round Waves 1.1.mp4",
    "source_caption": "Caption 1.0.txt",
    "source_cover": "148 Pixel Game Round Waves 1.0 cover.png",
-   "status": "queued",
+   "status": "publishing",
    "frame_url": "https://github.com/siva-visa/prompter/releases/download/reels/reel-148-f939b1f1-frame.jpg",
    "key": "148 Pixel Game Round Waves",
    "order": [
@@ -3271,7 +3271,8 @@
    "lang": "ru",
    "account": "instagram_adital-cane",
    "ig_username": "emiliiazemskova",
-   "format": "talking"
+   "format": "talking",
+   "locked_at": "2027-01-01 17:31"
   },
   {
    "video_url": "https://github.com/siva-visa/prompter/releases/download/reels/reel-149-cf1a79e6.mp4",
