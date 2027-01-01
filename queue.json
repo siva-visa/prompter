@@ -3212,7 +3212,7 @@
       "source_video": "146 Science One List Two Worlds 1.1.mp4",
       "source_caption": "Caption 1.0.txt",
       "source_cover": "146 Science One List Two Worlds 1.0 cover.png",
-      "status": "publishing",
+      "status": "published",
       "frame_url": "https://github.com/siva-visa/prompter/releases/download/reels/reel-146-75ba95ea-frame.jpg",
       "key": "146 Science One List Two Worlds",
       "order": [
@@ -3224,7 +3224,10 @@
       "account": "instagram_adital-cane",
       "ig_username": "emiliiazemskova",
       "format": "talking",
-      "locked_at": "2027-01-01 16:30"
+      "published_at_melbourne": "2027-01-01 16:32",
+      "instagram_url": "https://www.instagram.com/reel/DhpDhd_A52P/",
+      "instagram_media_id": "18109508168354052",
+      "youtube_note": "Shorts after 19:00"
     },
     {
       "video_url": "https://github.com/siva-visa/prompter/releases/download/reels/reel-147-9925857a.mp4",
