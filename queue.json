@@ -3479,7 +3479,7 @@
    "source_video": "186 Three Things Differently 1.0.mp4",
    "source_caption": "Three Things Differently Caption 1.0.txt",
    "source_cover": "Three Things Differently cover 1.0.png",
-   "status": "publishing",
+   "status": "published",
    "frame_url": "https://github.com/siva-visa/prompter/releases/download/reels/reel-186-edfe01e3-frame.jpg",
    "key": "186 Three Things Differently",
    "order": [
@@ -3492,7 +3492,10 @@
    "ig_username": "emiliiazemskova",
    "format": "talking",
    "priority": true,
-   "locked_at": "2027-01-02 16:30"
+   "published_at_melbourne": "2027-01-02 16:31",
+   "instagram_url": "https://www.instagram.com/reel/DhroVP-MTbI/",
+   "instagram_media_id": "18108612806549276",
+   "youtube_note": "Shorts after 19:00"
   },
   {
    "video_url": "https://github.com/siva-visa/prompter/releases/download/reels/reel-187-04ccc4fe.mp4",
