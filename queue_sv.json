@@ -201,13 +201,16 @@
     {
       "key": "18 Science Top Pay EN",
       "order": 18,
-      "status": "publishing",
+      "status": "published",
       "title": "Top Pay",
       "caption": "$3,751 a week. Who gets paid that much in Australia? 🏗️\n\nConstruction managers. Then engineering managers, mining engineers and university lecturers.\n\nSource: Jobs and Skills Australia, ABS, May 2025. Australian dollars, before tax, full time.\n\nTell us your occupation in the comments 👇\n\nGeneral information only, not migration advice. For advice about your own situation, book a consultation with our registered migration agent at sivavisa.com.\n\nVineet Sethia, Registered Migration Agent, MARN 2217785.",
       "video_url": "https://github.com/siva-visa/prompter/releases/download/sv-reels-media/sv-18-5eb1737d.mp4",
       "cover_url": "https://github.com/siva-visa/prompter/releases/download/sv-reels-media/sv-18-5eb1737d.jpg",
       "approved": "2026-12-29",
-      "locked_at": "2027-01-02 21:35"
+      "published_at_melbourne": "2027-01-02 21:37",
+      "instagram_url": "https://www.instagram.com/reel/DhsLGJYRRNS/",
+      "instagram_media_id": "18166915807501905",
+      "facebook_url": "https://www.facebook.com/reel/3776514742649874"
     },
     {
       "key": "19 Pixel Game Economist EN",
