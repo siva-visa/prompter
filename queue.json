@@ -3454,7 +3454,7 @@
    "source_video": "185 IT 100 or tiler 65 1.1.mp4",
    "source_caption": "185 IT 100 or tiler 65 1.1 подпись.txt",
    "source_cover": "185 IT 100 or tiler 65 1.0 обложка.png",
-   "status": "publishing",
+   "status": "published",
    "frame_url": "https://github.com/siva-visa/prompter/releases/download/reels/reel-185-3963a4d6-frame.jpg",
    "key": "185 IT 100 or tiler 65",
    "order": [
@@ -3467,7 +3467,10 @@
    "ig_username": "emiliiazemskova",
    "format": "talking",
    "priority": true,
-   "locked_at": "2027-01-02 16:11"
+   "published_at_melbourne": "2027-01-02 16:13",
+   "instagram_url": "https://www.instagram.com/reel/DhrmBxfh282/",
+   "instagram_media_id": "17976314904207572",
+   "youtube_note": "Shorts after 19:00"
   },
   {
    "video_url": "https://github.com/siva-visa/prompter/releases/download/reels/reel-186-edfe01e3.mp4",
