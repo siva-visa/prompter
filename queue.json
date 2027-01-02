@@ -3479,7 +3479,7 @@
    "source_video": "186 Three Things Differently 1.0.mp4",
    "source_caption": "Three Things Differently Caption 1.0.txt",
    "source_cover": "Three Things Differently cover 1.0.png",
-   "status": "queued",
+   "status": "publishing",
    "frame_url": "https://github.com/siva-visa/prompter/releases/download/reels/reel-186-edfe01e3-frame.jpg",
    "key": "186 Three Things Differently",
    "order": [
@@ -3491,7 +3491,8 @@
    "account": "instagram_adital-cane",
    "ig_username": "emiliiazemskova",
    "format": "talking",
-   "priority": true
+   "priority": true,
+   "locked_at": "2027-01-02 16:30"
   },
   {
    "video_url": "https://github.com/siva-visa/prompter/releases/download/reels/reel-187-04ccc4fe.mp4",
