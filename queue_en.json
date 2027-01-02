@@ -68,7 +68,7 @@
     },
     {
       "key": "168 Countries Map EN",
-      "status": "publishing",
+      "status": "published",
       "title": "I've been to 41 countries and I chose Australia 🇦🇺",
       "caption": "I've been to 41 countries and I chose Australia 🇦🇺\n\nEgypt, Vietnam, Cuba, Canada, almost all of Europe… I found something to love in every one of them, but this is the place where I wanted to stay.\n\nWhich country would you choose? Tell me in the comments, and how many countries are on your list so far 👇\n\nFollow @emilia.australia: I show moving to Australia and living here just as it is.\n\n#australia #lifeinaustralia #movingtoaustralia #travel #41countries",
       "share_to_feed": true,
@@ -77,7 +77,9 @@
       "video_url": "https://github.com/siva-visa/prompter/releases/download/en-reels-media/en-168-c3805d47.mp4",
       "cover_url": "https://github.com/siva-visa/prompter/releases/download/en-reels-media/en-168-c3805d47-76621a.jpg",
       "order": 6,
-      "locked_at": "2027-01-03 07:10"
+      "published_at_melbourne": "2027-01-03 07:14",
+      "instagram_url": "https://www.instagram.com/reel/DhtNEohSCyd/",
+      "instagram_media_id": "18130595917810181"
     },
     {
       "key": "EN S4",
