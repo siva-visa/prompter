@@ -415,6 +415,18 @@
    "order": 34
   },
   {
+   "key": "EN H2",
+   "status": "queued",
+   "title": "The plan was simple: a holiday in Australia, then back home 😄",
+   "caption": "The plan was simple: a holiday in Australia, then back home 😄\n\nBut we tried surfing, walked barefoot in the ocean and fell in love with this country. It took us three years to move, and now we live here 😍\n\nHave you had a trip that changed everything? Tell me in the comments 👇\n\nFollow @emilia.australia for more about moving to Australia and life here 🇦🇺\n\n#australia #movingtoaustralia #lifeinaustralia",
+   "share_to_feed": true,
+   "is_ai_generated": false,
+   "approved": "2027-01-02",
+   "video_url": "https://github.com/siva-visa/prompter/releases/download/en-reels-media/en-H2-e5f6a1a8.mp4",
+   "cover_url": "https://github.com/siva-visa/prompter/releases/download/en-reels-media/en-H2-e5f6a1a8-76353f.jpg",
+   "order": 35
+  },
+  {
    "key": "EN Y5",
    "status": "queued",
    "title": "How many years did it take me to live in Australia? Three 💛",
@@ -424,7 +436,7 @@
    "approved": "2027-01-02",
    "video_url": "https://github.com/siva-visa/prompter/releases/download/en-reels-media/en-Y5-a9630321.mp4",
    "cover_url": "https://github.com/siva-visa/prompter/releases/download/en-reels-media/en-Y5-a9630321-76bc0f.jpg",
-   "order": 35
+   "order": 36
   },
   {
    "key": "EN C1",
@@ -436,7 +448,7 @@
    "approved": "2027-01-02",
    "video_url": "https://github.com/siva-visa/prompter/releases/download/en-reels-media/en-C1-9f00f189.mp4",
    "cover_url": "https://github.com/siva-visa/prompter/releases/download/en-reels-media/en-C1-9f00f189-7bc85b.jpg",
-   "order": 36
+   "order": 37
   },
   {
    "key": "EN T08",
@@ -448,7 +460,7 @@
    "approved": "2027-01-02",
    "video_url": "https://github.com/siva-visa/prompter/releases/download/en-reels-media/en-T08-150a4db6.mp4",
    "cover_url": "https://github.com/siva-visa/prompter/releases/download/en-reels-media/en-T08-150a4db6-b980de.jpg",
-   "order": 37
+   "order": 38
   },
   {
    "key": "EN J8",
@@ -460,7 +472,7 @@
    "approved": "2027-01-02",
    "video_url": "https://github.com/siva-visa/prompter/releases/download/en-reels-media/en-J8-d580b4e7.mp4",
    "cover_url": "https://github.com/siva-visa/prompter/releases/download/en-reels-media/en-J8-d580b4e7-ba495a.jpg",
-   "order": 38
+   "order": 39
   },
   {
    "key": "EN H4",
@@ -472,7 +484,7 @@
    "approved": "2027-01-02",
    "video_url": "https://github.com/siva-visa/prompter/releases/download/en-reels-media/en-H4-6a5e5079.mp4",
    "cover_url": "https://github.com/siva-visa/prompter/releases/download/en-reels-media/en-H4-6a5e5079-411957.jpg",
-   "order": 39
+   "order": 40
   },
   {
    "key": "EN Y3",
@@ -484,7 +496,7 @@
    "approved": "2027-01-02",
    "video_url": "https://github.com/siva-visa/prompter/releases/download/en-reels-media/en-Y3-ea557de6.mp4",
    "cover_url": "https://github.com/siva-visa/prompter/releases/download/en-reels-media/en-Y3-ea557de6-cbf8d3.jpg",
-   "order": 40
+   "order": 41
   },
   {
    "key": "EN J6",
@@ -496,7 +508,7 @@
    "approved": "2027-01-02",
    "video_url": "https://github.com/siva-visa/prompter/releases/download/en-reels-media/en-J6-d20987b8.mp4",
    "cover_url": "https://github.com/siva-visa/prompter/releases/download/en-reels-media/en-J6-d20987b8-49a957.jpg",
-   "order": 41
+   "order": 42
   },
   {
    "key": "EN H6",
@@ -508,7 +520,7 @@
    "approved": "2027-01-02",
    "video_url": "https://github.com/siva-visa/prompter/releases/download/en-reels-media/en-H6-0aa78a29.mp4",
    "cover_url": "https://github.com/siva-visa/prompter/releases/download/en-reels-media/en-H6-0aa78a29-cd1ac7.jpg",
-   "order": 42
+   "order": 43
   },
   {
    "key": "EN J7",
@@ -520,11 +532,11 @@
    "approved": "2027-01-02",
    "video_url": "https://github.com/siva-visa/prompter/releases/download/en-reels-media/en-J7-9c45af12.mp4",
    "cover_url": "https://github.com/siva-visa/prompter/releases/download/en-reels-media/en-J7-9c45af12-efb411.jpg",
-   "order": 43
+   "order": 44
   },
   {
    "key": "122 Cartoon Tennis Coach vs Lecturer EN",
-   "order": 44,
+   "order": 45,
    "status": "queued",
    "title": "Tennis Coach vs Lecturer",
    "caption": "Scandal in Australia: the lecturer is upset with the tennis coach 🎾\n\nThe coach was invited with 65 points, the lecturer needed 90. In August 2025 the coach needed 95.\n\nSource: Home Affairs, visa 189 invitation round of 15 October 2026 (and earlier rounds on the same page). An invitation lets you apply for the visa, it is not the visa itself. The next round can be different.\n\nTell me your occupation in the comments 👇\n\nGeneral information only, not migration advice. More about moving to Australia and living here on my blog @emilia.australia",
@@ -536,7 +548,7 @@
   },
   {
    "key": "129 Cartoon Heavy Bag EN",
-   "order": 45,
+   "order": 46,
    "status": "queued",
    "title": "Heavy Bag",
    "caption": "Why is Kevin the kangaroo's bag so heavy? ✉️\n\nIt holds 20,000 invitations to Australia. In June there were 10,000, and the record of 35,000 was in December 2022.\n\nSource: Home Affairs, visa 189 invitation round of 15 October 2026 (and earlier rounds on the same page). An invitation lets you apply for the visa, it is not the visa itself. The next round can be different.\n\nTell me your occupation in the comments 👇\n\nGeneral information only, not migration advice. More about moving to Australia and living here on my blog @emilia.australia",
@@ -548,7 +560,7 @@
   },
   {
    "key": "147 Cartoon Musician Good News EN",
-   "order": 46,
+   "order": 47,
    "status": "queued",
    "title": "Musician Good News",
    "caption": "Good news for musicians from Australia 🎶\n\nA year ago it took 90 points, in June 80, and in October 65.\n\nSource: Home Affairs, visa 189 invitation round of 15 October 2026 (and earlier rounds on the same page). An invitation lets you apply for the visa, it is not the visa itself. The next round can be different.\n\nTell me your occupation in the comments 👇\n\nGeneral information only, not migration advice. More about moving to Australia and living here on my blog @emilia.australia",
