@@ -172,12 +172,13 @@
     {
       "key": "15 Pixel Game Tennis Coach EN",
       "order": 15,
-      "status": "queued",
+      "status": "publishing",
       "title": "Tennis Coach",
       "caption": "A tennis coach serves. Does Australia return? 🎾\n\n95, 85, 80, 65: this is how the lowest score changed over four rounds. For footballers in October it was 70.\n\nSource: Home Affairs, visa 189 invitation round of 15 October 2026 (and earlier rounds on the same page). An invitation lets you apply for the visa, it is not the visa itself. The next round can be different.\n\nTell us your occupation in the comments 👇\n\nGeneral information only, not migration advice. For advice about your own situation, book a consultation with our registered migration agent at sivavisa.com.\n\nVineet Sethia, Registered Migration Agent, MARN 2217785.",
       "video_url": "https://github.com/siva-visa/prompter/releases/download/sv-reels-media/sv-15-37063656.mp4",
       "cover_url": "https://github.com/siva-visa/prompter/releases/download/sv-reels-media/sv-15-37063656.jpg",
-      "approved": "2026-12-29"
+      "approved": "2026-12-29",
+      "locked_at": "2027-01-02 12:36"
     },
     {
       "key": "17 Pixel Game University Lecturer EN",
