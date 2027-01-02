@@ -74,8 +74,8 @@
    "share_to_feed": true,
    "is_ai_generated": false,
    "approved": "2027-01-02",
-   "video_url": "https://github.com/siva-visa/prompter/releases/download/en-reels-media/en-S4-4dd0240b.mp4",
-   "cover_url": "https://github.com/siva-visa/prompter/releases/download/en-reels-media/en-S4-4dd0240b-142067.jpg",
+   "video_url": "https://github.com/siva-visa/prompter/releases/download/en-reels-media/en-S4-4b19bce0.mp4",
+   "cover_url": "https://github.com/siva-visa/prompter/releases/download/en-reels-media/en-S4-4b19bce0-019754.jpg",
    "order": 6
   },
   {
@@ -86,8 +86,8 @@
    "share_to_feed": true,
    "is_ai_generated": false,
    "approved": "2027-01-02",
-   "video_url": "https://github.com/siva-visa/prompter/releases/download/en-reels-media/en-S5-85054550.mp4",
-   "cover_url": "https://github.com/siva-visa/prompter/releases/download/en-reels-media/en-S5-85054550-4894d8.jpg",
+   "video_url": "https://github.com/siva-visa/prompter/releases/download/en-reels-media/en-S5-af5cde24.mp4",
+   "cover_url": "https://github.com/siva-visa/prompter/releases/download/en-reels-media/en-S5-af5cde24-b9e788.jpg",
    "order": 7
   },
   {
@@ -98,8 +98,8 @@
    "share_to_feed": true,
    "is_ai_generated": false,
    "approved": "2027-01-02",
-   "video_url": "https://github.com/siva-visa/prompter/releases/download/en-reels-media/en-T10-8e25e4b6.mp4",
-   "cover_url": "https://github.com/siva-visa/prompter/releases/download/en-reels-media/en-T10-8e25e4b6-f66707.jpg",
+   "video_url": "https://github.com/siva-visa/prompter/releases/download/en-reels-media/en-T10-f71d2c3c.mp4",
+   "cover_url": "https://github.com/siva-visa/prompter/releases/download/en-reels-media/en-T10-f71d2c3c-898a86.jpg",
    "order": 8
   },
   {
@@ -110,9 +110,33 @@
    "share_to_feed": true,
    "is_ai_generated": false,
    "approved": "2027-01-02",
-   "video_url": "https://github.com/siva-visa/prompter/releases/download/en-reels-media/en-S6-8ba817e6.mp4",
-   "cover_url": "https://github.com/siva-visa/prompter/releases/download/en-reels-media/en-S6-8ba817e6-b7df4d.jpg",
+   "video_url": "https://github.com/siva-visa/prompter/releases/download/en-reels-media/en-S6-ae4a99b2.mp4",
+   "cover_url": "https://github.com/siva-visa/prompter/releases/download/en-reels-media/en-S6-ae4a99b2-9958ea.jpg",
    "order": 9
+  },
+  {
+   "key": "EN H1",
+   "status": "queued",
+   "title": "Never go to Australia on holiday if you love your home 😄",
+   "caption": "Never go to Australia on holiday if you love your home 😄\n\nIn 2023 my husband and I flew here just to have a look. We saw kangaroos, koalas and the ocean, and that was it! Three years later we moved here 💛\n\nAfter which trip did you want to stay? Tell me in the comments 👇\n\nFollow @emilia.australia for more about moving to Australia and life here 🇦🇺\n\n#australia #movingtoaustralia #lifeinaustralia",
+   "share_to_feed": true,
+   "is_ai_generated": false,
+   "approved": "2027-01-02",
+   "video_url": "https://github.com/siva-visa/prompter/releases/download/en-reels-media/en-H1-216586b1.mp4",
+   "cover_url": "https://github.com/siva-visa/prompter/releases/download/en-reels-media/en-H1-216586b1-cb16b9.jpg",
+   "order": 10
+  },
+  {
+   "key": "EN T03",
+   "status": "queued",
+   "title": "I had 90 points, and the invitation never came. And now I am writing this from A",
+   "caption": "I had 90 points, and the invitation never came. And now I am writing this from Australia 😍\n\nIt took my husband and me three years to move. One way did not work, and another one did. So if something is not working out for you right now, it is not the end of the story!\n\nThis is my own experience, not migration advice.\n\nWhere are you on your way? Tell me in the comments 👇\n\nFollow @emilia.australia for more about moving to Australia and life here 🇦🇺\n\n#australia #movingtoaustralia #lifeinaustralia",
+   "share_to_feed": true,
+   "is_ai_generated": false,
+   "approved": "2027-01-02",
+   "video_url": "https://github.com/siva-visa/prompter/releases/download/en-reels-media/en-T03-ede84bad.mp4",
+   "cover_url": "https://github.com/siva-visa/prompter/releases/download/en-reels-media/en-T03-ede84bad-bc70e0.jpg",
+   "order": 11
   },
   {
    "key": "EN S9",
@@ -122,9 +146,9 @@
    "share_to_feed": true,
    "is_ai_generated": false,
    "approved": "2027-01-02",
-   "video_url": "https://github.com/siva-visa/prompter/releases/download/en-reels-media/en-S9-8c6deec2.mp4",
-   "cover_url": "https://github.com/siva-visa/prompter/releases/download/en-reels-media/en-S9-8c6deec2-0084c6.jpg",
-   "order": 10
+   "video_url": "https://github.com/siva-visa/prompter/releases/download/en-reels-media/en-S9-d343424c.mp4",
+   "cover_url": "https://github.com/siva-visa/prompter/releases/download/en-reels-media/en-S9-d343424c-cd13e9.jpg",
+   "order": 12
   },
   {
    "key": "EN H5",
@@ -134,9 +158,9 @@
    "share_to_feed": true,
    "is_ai_generated": false,
    "approved": "2027-01-02",
-   "video_url": "https://github.com/siva-visa/prompter/releases/download/en-reels-media/en-H5-73e8b719.mp4",
-   "cover_url": "https://github.com/siva-visa/prompter/releases/download/en-reels-media/en-H5-73e8b719-45daae.jpg",
-   "order": 11
+   "video_url": "https://github.com/siva-visa/prompter/releases/download/en-reels-media/en-H5-2f6354c0.mp4",
+   "cover_url": "https://github.com/siva-visa/prompter/releases/download/en-reels-media/en-H5-2f6354c0-5f9370.jpg",
+   "order": 13
   },
   {
    "key": "EN J1",
@@ -146,9 +170,9 @@
    "share_to_feed": true,
    "is_ai_generated": false,
    "approved": "2027-01-02",
-   "video_url": "https://github.com/siva-visa/prompter/releases/download/en-reels-media/en-J1-547151f7.mp4",
-   "cover_url": "https://github.com/siva-visa/prompter/releases/download/en-reels-media/en-J1-547151f7-3bc781.jpg",
-   "order": 12
+   "video_url": "https://github.com/siva-visa/prompter/releases/download/en-reels-media/en-J1-0a6fba0f.mp4",
+   "cover_url": "https://github.com/siva-visa/prompter/releases/download/en-reels-media/en-J1-0a6fba0f-53e589.jpg",
+   "order": 14
   },
   {
    "key": "EN T06",
@@ -158,9 +182,9 @@
    "share_to_feed": true,
    "is_ai_generated": false,
    "approved": "2027-01-02",
-   "video_url": "https://github.com/siva-visa/prompter/releases/download/en-reels-media/en-T06-96390880.mp4",
-   "cover_url": "https://github.com/siva-visa/prompter/releases/download/en-reels-media/en-T06-96390880-f18dbc.jpg",
-   "order": 13
+   "video_url": "https://github.com/siva-visa/prompter/releases/download/en-reels-media/en-T06-17d880fe.mp4",
+   "cover_url": "https://github.com/siva-visa/prompter/releases/download/en-reels-media/en-T06-17d880fe-f03c64.jpg",
+   "order": 15
   },
   {
    "key": "EN T01",
@@ -170,9 +194,21 @@
    "share_to_feed": true,
    "is_ai_generated": false,
    "approved": "2027-01-02",
-   "video_url": "https://github.com/siva-visa/prompter/releases/download/en-reels-media/en-T01-6939d294.mp4",
-   "cover_url": "https://github.com/siva-visa/prompter/releases/download/en-reels-media/en-T01-6939d294-045e88.jpg",
-   "order": 14
+   "video_url": "https://github.com/siva-visa/prompter/releases/download/en-reels-media/en-T01-4724d553.mp4",
+   "cover_url": "https://github.com/siva-visa/prompter/releases/download/en-reels-media/en-T01-4724d553-31a2a1.jpg",
+   "order": 16
+  },
+  {
+   "key": "EN H3",
+   "status": "queued",
+   "title": "Three reasons not to go to Australia on holiday 😄",
+   "caption": "Three reasons not to go to Australia on holiday 😄\n\nKoalas, sunsets and white beaches with nobody on them. After that it is so hard to fly home! We tested it in 2023, and three years later we moved here 💛\n\nWhich one is the most dangerous for you: 1, 2 or 3? Tell me in the comments 👇\n\nFollow @emilia.australia for more about moving to Australia and life here 🇦🇺\n\n#australia #movingtoaustralia #lifeinaustralia",
+   "share_to_feed": true,
+   "is_ai_generated": false,
+   "approved": "2027-01-02",
+   "video_url": "https://github.com/siva-visa/prompter/releases/download/en-reels-media/en-H3-ebc70fb9.mp4",
+   "cover_url": "https://github.com/siva-visa/prompter/releases/download/en-reels-media/en-H3-ebc70fb9-785a3f.jpg",
+   "order": 17
   },
   {
    "key": "EN J4",
@@ -182,9 +218,9 @@
    "share_to_feed": true,
    "is_ai_generated": false,
    "approved": "2027-01-02",
-   "video_url": "https://github.com/siva-visa/prompter/releases/download/en-reels-media/en-J4-93d073bf.mp4",
-   "cover_url": "https://github.com/siva-visa/prompter/releases/download/en-reels-media/en-J4-93d073bf-67d0f6.jpg",
-   "order": 15
+   "video_url": "https://github.com/siva-visa/prompter/releases/download/en-reels-media/en-J4-64a12a74.mp4",
+   "cover_url": "https://github.com/siva-visa/prompter/releases/download/en-reels-media/en-J4-64a12a74-84bd48.jpg",
+   "order": 18
   },
   {
    "key": "EN Y1",
@@ -194,9 +230,9 @@
    "share_to_feed": true,
    "is_ai_generated": false,
    "approved": "2027-01-02",
-   "video_url": "https://github.com/siva-visa/prompter/releases/download/en-reels-media/en-Y1-11dd0973.mp4",
-   "cover_url": "https://github.com/siva-visa/prompter/releases/download/en-reels-media/en-Y1-11dd0973-a4aaec.jpg",
-   "order": 16
+   "video_url": "https://github.com/siva-visa/prompter/releases/download/en-reels-media/en-Y1-ef6834bd.mp4",
+   "cover_url": "https://github.com/siva-visa/prompter/releases/download/en-reels-media/en-Y1-ef6834bd-ed78ed.jpg",
+   "order": 19
   },
   {
    "key": "EN S7",
@@ -206,9 +242,9 @@
    "share_to_feed": true,
    "is_ai_generated": false,
    "approved": "2027-01-02",
-   "video_url": "https://github.com/siva-visa/prompter/releases/download/en-reels-media/en-S7-34780175.mp4",
-   "cover_url": "https://github.com/siva-visa/prompter/releases/download/en-reels-media/en-S7-34780175-01fce5.jpg",
-   "order": 17
+   "video_url": "https://github.com/siva-visa/prompter/releases/download/en-reels-media/en-S7-32d6ff5d.mp4",
+   "cover_url": "https://github.com/siva-visa/prompter/releases/download/en-reels-media/en-S7-32d6ff5d-0ce679.jpg",
+   "order": 20
   },
   {
    "key": "EN T07",
@@ -218,9 +254,9 @@
    "share_to_feed": true,
    "is_ai_generated": false,
    "approved": "2027-01-02",
-   "video_url": "https://github.com/siva-visa/prompter/releases/download/en-reels-media/en-T07-bd9ce73a.mp4",
-   "cover_url": "https://github.com/siva-visa/prompter/releases/download/en-reels-media/en-T07-bd9ce73a-41ae17.jpg",
-   "order": 18
+   "video_url": "https://github.com/siva-visa/prompter/releases/download/en-reels-media/en-T07-b534a0b6.mp4",
+   "cover_url": "https://github.com/siva-visa/prompter/releases/download/en-reels-media/en-T07-b534a0b6-696d07.jpg",
+   "order": 21
   },
   {
    "key": "EN J2",
@@ -230,9 +266,21 @@
    "share_to_feed": true,
    "is_ai_generated": false,
    "approved": "2027-01-02",
-   "video_url": "https://github.com/siva-visa/prompter/releases/download/en-reels-media/en-J2-dcd3534d.mp4",
-   "cover_url": "https://github.com/siva-visa/prompter/releases/download/en-reels-media/en-J2-dcd3534d-89e486.jpg",
-   "order": 19
+   "video_url": "https://github.com/siva-visa/prompter/releases/download/en-reels-media/en-J2-c6b22441.mp4",
+   "cover_url": "https://github.com/siva-visa/prompter/releases/download/en-reels-media/en-J2-c6b22441-bf395a.jpg",
+   "order": 22
+  },
+  {
+   "key": "EN H8",
+   "status": "queued",
+   "title": "A holiday in Australia: expectation and reality 😅",
+   "caption": "A holiday in Australia: expectation and reality 😅\n\nExpectation: relax, get a tan and calmly fly home. Reality: think all the way back about how to return. We thought about it for three years, and came back to live here 😍\n\nHas a holiday ever done this to you? Tell me in the comments 👇\n\nFollow @emilia.australia for more about moving to Australia and life here 🇦🇺\n\n#australia #movingtoaustralia #lifeinaustralia",
+   "share_to_feed": true,
+   "is_ai_generated": false,
+   "approved": "2027-01-02",
+   "video_url": "https://github.com/siva-visa/prompter/releases/download/en-reels-media/en-H8-fef94c8e.mp4",
+   "cover_url": "https://github.com/siva-visa/prompter/releases/download/en-reels-media/en-H8-fef94c8e-d83c8a.jpg",
+   "order": 23
   },
   {
    "key": "EN Y4",
@@ -242,9 +290,9 @@
    "share_to_feed": true,
    "is_ai_generated": false,
    "approved": "2027-01-02",
-   "video_url": "https://github.com/siva-visa/prompter/releases/download/en-reels-media/en-Y4-e13726c9.mp4",
-   "cover_url": "https://github.com/siva-visa/prompter/releases/download/en-reels-media/en-Y4-e13726c9-4d67e4.jpg",
-   "order": 20
+   "video_url": "https://github.com/siva-visa/prompter/releases/download/en-reels-media/en-Y4-1464dd10.mp4",
+   "cover_url": "https://github.com/siva-visa/prompter/releases/download/en-reels-media/en-Y4-1464dd10-1ef0f9.jpg",
+   "order": 24
   },
   {
    "key": "EN T04",
@@ -254,9 +302,9 @@
    "share_to_feed": true,
    "is_ai_generated": false,
    "approved": "2027-01-02",
-   "video_url": "https://github.com/siva-visa/prompter/releases/download/en-reels-media/en-T04-f13db0c9.mp4",
-   "cover_url": "https://github.com/siva-visa/prompter/releases/download/en-reels-media/en-T04-f13db0c9-c6002e.jpg",
-   "order": 21
+   "video_url": "https://github.com/siva-visa/prompter/releases/download/en-reels-media/en-T04-8f063703.mp4",
+   "cover_url": "https://github.com/siva-visa/prompter/releases/download/en-reels-media/en-T04-8f063703-15646c.jpg",
+   "order": 25
   },
   {
    "key": "EN T02",
@@ -266,9 +314,9 @@
    "share_to_feed": true,
    "is_ai_generated": false,
    "approved": "2027-01-02",
-   "video_url": "https://github.com/siva-visa/prompter/releases/download/en-reels-media/en-T02-9932af7f.mp4",
-   "cover_url": "https://github.com/siva-visa/prompter/releases/download/en-reels-media/en-T02-9932af7f-2b669b.jpg",
-   "order": 22
+   "video_url": "https://github.com/siva-visa/prompter/releases/download/en-reels-media/en-T02-ff70b340.mp4",
+   "cover_url": "https://github.com/siva-visa/prompter/releases/download/en-reels-media/en-T02-ff70b340-111bc0.jpg",
+   "order": 26
   },
   {
    "key": "EN H7",
@@ -278,9 +326,9 @@
    "share_to_feed": true,
    "is_ai_generated": false,
    "approved": "2027-01-02",
-   "video_url": "https://github.com/siva-visa/prompter/releases/download/en-reels-media/en-H7-2369fc22.mp4",
-   "cover_url": "https://github.com/siva-visa/prompter/releases/download/en-reels-media/en-H7-2369fc22-3df71e.jpg",
-   "order": 23
+   "video_url": "https://github.com/siva-visa/prompter/releases/download/en-reels-media/en-H7-be1e536e.mp4",
+   "cover_url": "https://github.com/siva-visa/prompter/releases/download/en-reels-media/en-H7-be1e536e-7507a0.jpg",
+   "order": 27
   },
   {
    "key": "EN J3",
@@ -290,9 +338,9 @@
    "share_to_feed": true,
    "is_ai_generated": false,
    "approved": "2027-01-02",
-   "video_url": "https://github.com/siva-visa/prompter/releases/download/en-reels-media/en-J3-03d26eee.mp4",
-   "cover_url": "https://github.com/siva-visa/prompter/releases/download/en-reels-media/en-J3-03d26eee-75effd.jpg",
-   "order": 24
+   "video_url": "https://github.com/siva-visa/prompter/releases/download/en-reels-media/en-J3-8573ca29.mp4",
+   "cover_url": "https://github.com/siva-visa/prompter/releases/download/en-reels-media/en-J3-8573ca29-799929.jpg",
+   "order": 28
   },
   {
    "key": "EN Y2",
@@ -302,9 +350,9 @@
    "share_to_feed": true,
    "is_ai_generated": false,
    "approved": "2027-01-02",
-   "video_url": "https://github.com/siva-visa/prompter/releases/download/en-reels-media/en-Y2-30a3e324.mp4",
-   "cover_url": "https://github.com/siva-visa/prompter/releases/download/en-reels-media/en-Y2-30a3e324-d16f6f.jpg",
-   "order": 25
+   "video_url": "https://github.com/siva-visa/prompter/releases/download/en-reels-media/en-Y2-c39bddb7.mp4",
+   "cover_url": "https://github.com/siva-visa/prompter/releases/download/en-reels-media/en-Y2-c39bddb7-d9488f.jpg",
+   "order": 29
   },
   {
    "key": "EN T09",
@@ -314,9 +362,9 @@
    "share_to_feed": true,
    "is_ai_generated": false,
    "approved": "2027-01-02",
-   "video_url": "https://github.com/siva-visa/prompter/releases/download/en-reels-media/en-T09-95a790c4.mp4",
-   "cover_url": "https://github.com/siva-visa/prompter/releases/download/en-reels-media/en-T09-95a790c4-ac300a.jpg",
-   "order": 26
+   "video_url": "https://github.com/siva-visa/prompter/releases/download/en-reels-media/en-T09-8b0f1878.mp4",
+   "cover_url": "https://github.com/siva-visa/prompter/releases/download/en-reels-media/en-T09-8b0f1878-15f546.jpg",
+   "order": 30
   },
   {
    "key": "EN J5",
@@ -326,9 +374,9 @@
    "share_to_feed": true,
    "is_ai_generated": false,
    "approved": "2027-01-02",
-   "video_url": "https://github.com/siva-visa/prompter/releases/download/en-reels-media/en-J5-85306805.mp4",
-   "cover_url": "https://github.com/siva-visa/prompter/releases/download/en-reels-media/en-J5-85306805-9f900b.jpg",
-   "order": 27
+   "video_url": "https://github.com/siva-visa/prompter/releases/download/en-reels-media/en-J5-29de4548.mp4",
+   "cover_url": "https://github.com/siva-visa/prompter/releases/download/en-reels-media/en-J5-29de4548-6c8774.jpg",
+   "order": 31
   },
   {
    "key": "EN Y5",
@@ -338,9 +386,9 @@
    "share_to_feed": true,
    "is_ai_generated": false,
    "approved": "2027-01-02",
-   "video_url": "https://github.com/siva-visa/prompter/releases/download/en-reels-media/en-Y5-3238b764.mp4",
-   "cover_url": "https://github.com/siva-visa/prompter/releases/download/en-reels-media/en-Y5-3238b764-acfdf0.jpg",
-   "order": 28
+   "video_url": "https://github.com/siva-visa/prompter/releases/download/en-reels-media/en-Y5-a9630321.mp4",
+   "cover_url": "https://github.com/siva-visa/prompter/releases/download/en-reels-media/en-Y5-a9630321-76bc0f.jpg",
+   "order": 32
   },
   {
    "key": "EN C1",
@@ -350,9 +398,21 @@
    "share_to_feed": true,
    "is_ai_generated": false,
    "approved": "2027-01-02",
-   "video_url": "https://github.com/siva-visa/prompter/releases/download/en-reels-media/en-C1-a8b95ad3.mp4",
-   "cover_url": "https://github.com/siva-visa/prompter/releases/download/en-reels-media/en-C1-a8b95ad3-885c8b.jpg",
-   "order": 29
+   "video_url": "https://github.com/siva-visa/prompter/releases/download/en-reels-media/en-C1-9f00f189.mp4",
+   "cover_url": "https://github.com/siva-visa/prompter/releases/download/en-reels-media/en-C1-9f00f189-7bc85b.jpg",
+   "order": 33
+  },
+  {
+   "key": "EN T08",
+   "status": "queued",
+   "title": "In December we had summer, the ocean and sunscreen 😍",
+   "caption": "In December we had summer, the ocean and sunscreen 😍\n\nI filmed all of it this December. It was my first December in Australia, and I liked it a lot!\n\nWhat was the weather like where you live? Write the city and the degrees. Tell me in the comments 👇\n\nFollow @emilia.australia for more about moving to Australia and life here 🇦🇺\n\n#australia #movingtoaustralia #lifeinaustralia",
+   "share_to_feed": true,
+   "is_ai_generated": false,
+   "approved": "2027-01-02",
+   "video_url": "https://github.com/siva-visa/prompter/releases/download/en-reels-media/en-T08-150a4db6.mp4",
+   "cover_url": "https://github.com/siva-visa/prompter/releases/download/en-reels-media/en-T08-150a4db6-b980de.jpg",
+   "order": 34
   },
   {
    "key": "EN J8",
@@ -362,9 +422,21 @@
    "share_to_feed": true,
    "is_ai_generated": false,
    "approved": "2027-01-02",
-   "video_url": "https://github.com/siva-visa/prompter/releases/download/en-reels-media/en-J8-14920f99.mp4",
-   "cover_url": "https://github.com/siva-visa/prompter/releases/download/en-reels-media/en-J8-14920f99-3e3449.jpg",
-   "order": 30
+   "video_url": "https://github.com/siva-visa/prompter/releases/download/en-reels-media/en-J8-d580b4e7.mp4",
+   "cover_url": "https://github.com/siva-visa/prompter/releases/download/en-reels-media/en-J8-d580b4e7-ba495a.jpg",
+   "order": 35
+  },
+  {
+   "key": "EN H4",
+   "status": "queued",
+   "title": "Flying to Australia on holiday? I did warn you 😄",
+   "caption": "Flying to Australia on holiday? I did warn you 😄\n\nWe also came just to have a look. We met a quokka, stood above the ocean and understood that we wanted to live here. It took three years, and it was worth it 😍\n\nHave you been to Australia, or is it still a dream? Tell me in the comments 👇\n\nFollow @emilia.australia for more about moving to Australia and life here 🇦🇺\n\n#australia #movingtoaustralia #lifeinaustralia",
+   "share_to_feed": true,
+   "is_ai_generated": false,
+   "approved": "2027-01-02",
+   "video_url": "https://github.com/siva-visa/prompter/releases/download/en-reels-media/en-H4-6a5e5079.mp4",
+   "cover_url": "https://github.com/siva-visa/prompter/releases/download/en-reels-media/en-H4-6a5e5079-411957.jpg",
+   "order": 36
   },
   {
    "key": "EN Y3",
@@ -374,9 +446,9 @@
    "share_to_feed": true,
    "is_ai_generated": false,
    "approved": "2027-01-02",
-   "video_url": "https://github.com/siva-visa/prompter/releases/download/en-reels-media/en-Y3-149ec855.mp4",
-   "cover_url": "https://github.com/siva-visa/prompter/releases/download/en-reels-media/en-Y3-149ec855-6763fd.jpg",
-   "order": 31
+   "video_url": "https://github.com/siva-visa/prompter/releases/download/en-reels-media/en-Y3-ea557de6.mp4",
+   "cover_url": "https://github.com/siva-visa/prompter/releases/download/en-reels-media/en-Y3-ea557de6-cbf8d3.jpg",
+   "order": 37
   },
   {
    "key": "EN J6",
@@ -386,9 +458,9 @@
    "share_to_feed": true,
    "is_ai_generated": false,
    "approved": "2027-01-02",
-   "video_url": "https://github.com/siva-visa/prompter/releases/download/en-reels-media/en-J6-eecaed2d.mp4",
-   "cover_url": "https://github.com/siva-visa/prompter/releases/download/en-reels-media/en-J6-eecaed2d-04b92c.jpg",
-   "order": 32
+   "video_url": "https://github.com/siva-visa/prompter/releases/download/en-reels-media/en-J6-d20987b8.mp4",
+   "cover_url": "https://github.com/siva-visa/prompter/releases/download/en-reels-media/en-J6-d20987b8-49a957.jpg",
+   "order": 38
   },
   {
    "key": "EN H6",
@@ -398,9 +470,9 @@
    "share_to_feed": true,
    "is_ai_generated": false,
    "approved": "2027-01-02",
-   "video_url": "https://github.com/siva-visa/prompter/releases/download/en-reels-media/en-H6-cd4eb992.mp4",
-   "cover_url": "https://github.com/siva-visa/prompter/releases/download/en-reels-media/en-H6-cd4eb992-36cdc6.jpg",
-   "order": 33
+   "video_url": "https://github.com/siva-visa/prompter/releases/download/en-reels-media/en-H6-0aa78a29.mp4",
+   "cover_url": "https://github.com/siva-visa/prompter/releases/download/en-reels-media/en-H6-0aa78a29-cd1ac7.jpg",
+   "order": 39
   },
   {
    "key": "EN J7",
@@ -410,13 +482,13 @@
    "share_to_feed": true,
    "is_ai_generated": false,
    "approved": "2027-01-02",
-   "video_url": "https://github.com/siva-visa/prompter/releases/download/en-reels-media/en-J7-241a5bab.mp4",
-   "cover_url": "https://github.com/siva-visa/prompter/releases/download/en-reels-media/en-J7-241a5bab-0e3ff9.jpg",
-   "order": 34
+   "video_url": "https://github.com/siva-visa/prompter/releases/download/en-reels-media/en-J7-9c45af12.mp4",
+   "cover_url": "https://github.com/siva-visa/prompter/releases/download/en-reels-media/en-J7-9c45af12-efb411.jpg",
+   "order": 40
   },
   {
    "key": "122 Cartoon Tennis Coach vs Lecturer EN",
-   "order": 35,
+   "order": 41,
    "status": "queued",
    "title": "Tennis Coach vs Lecturer",
    "caption": "Scandal in Australia: the lecturer is upset with the tennis coach 🎾\n\nThe coach was invited with 65 points, the lecturer needed 90. In August 2025 the coach needed 95.\n\nSource: Home Affairs, visa 189 invitation round of 15 October 2026 (and earlier rounds on the same page). An invitation lets you apply for the visa, it is not the visa itself. The next round can be different.\n\nTell me your occupation in the comments 👇\n\nGeneral information only, not migration advice. More about moving to Australia and living here on my blog @emilia.australia",
@@ -428,7 +500,7 @@
   },
   {
    "key": "129 Cartoon Heavy Bag EN",
-   "order": 36,
+   "order": 42,
    "status": "queued",
    "title": "Heavy Bag",
    "caption": "Why is Kevin the kangaroo's bag so heavy? ✉️\n\nIt holds 20,000 invitations to Australia. In June there were 10,000, and the record of 35,000 was in December 2022.\n\nSource: Home Affairs, visa 189 invitation round of 15 October 2026 (and earlier rounds on the same page). An invitation lets you apply for the visa, it is not the visa itself. The next round can be different.\n\nTell me your occupation in the comments 👇\n\nGeneral information only, not migration advice. More about moving to Australia and living here on my blog @emilia.australia",
@@ -440,7 +512,7 @@
   },
   {
    "key": "147 Cartoon Musician Good News EN",
-   "order": 37,
+   "order": 43,
    "status": "queued",
    "title": "Musician Good News",
    "caption": "Good news for musicians from Australia 🎶\n\nA year ago it took 90 points, in June 80, and in October 65.\n\nSource: Home Affairs, visa 189 invitation round of 15 October 2026 (and earlier rounds on the same page). An invitation lets you apply for the visa, it is not the visa itself. The next round can be different.\n\nTell me your occupation in the comments 👇\n\nGeneral information only, not migration advice. More about moving to Australia and living here on my blog @emilia.australia",
