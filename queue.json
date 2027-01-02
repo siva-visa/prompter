@@ -3504,7 +3504,7 @@
    "source_video": "187 My Attempts 0 to 10 1.1.mp4",
    "source_caption": "My Attempts Caption 1.1.txt",
    "source_cover": "My Attempts cover 1.0.png",
-   "status": "queued",
+   "status": "publishing",
    "frame_url": "https://github.com/siva-visa/prompter/releases/download/reels/reel-187-04ccc4fe-frame.jpg",
    "key": "187 My Attempts 0 to 10",
    "order": [
@@ -3516,7 +3516,8 @@
    "account": "instagram_adital-cane",
    "ig_username": "emiliiazemskova",
    "format": "talking",
-   "priority": true
+   "priority": true,
+   "locked_at": "2027-01-02 17:11"
   },
   {
    "video_url": "https://github.com/siva-visa/prompter/releases/download/reels/mem-01-48b02166.mp4",
