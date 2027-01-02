@@ -794,9 +794,9 @@
    "published_at_melbourne": "2026-12-30 17:13",
    "instagram_url": "https://www.instagram.com/reel/Dhj-n5FKiW4/",
    "instagram_media_id": "18027247391730768",
-   "youtube_note": "Shorts after 19:00",
    "mac_synced": true,
-   "shorts_locked_at": "2027-01-02 20:12"
+   "youtube_url": "https://youtube.com/shorts/tvy4CW8Vwc4",
+   "shorts_published_at": "2027-01-02 20:14"
   },
   {
    "video_url": "https://github.com/siva-visa/prompter/releases/download/reels/reel-31-018f1e2b.mp4",
@@ -3364,7 +3364,8 @@
    "instagram_url": "https://www.instagram.com/reel/Dhj5_CLhwMt/",
    "instagram_media_id": "17957227908445290",
    "youtube_note": "Shorts after 19:00",
-   "mac_synced": true
+   "mac_synced": true,
+   "shorts_locked_at": "2027-01-02 20:15"
   },
   {
    "video_url": "https://github.com/siva-visa/prompter/releases/download/reels/reel-164-77ea0844.mp4",
